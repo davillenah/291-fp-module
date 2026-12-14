@@ -1,4 +1,205 @@
 {
  "description": "Research knowledge base. Consult it BEFORE launching any research agent; research only what is missing, unverified or outdated, and record every result here.",
- "entries": []
+ "entries": [
+  {
+   "id": "R-001",
+   "date": "2026-12-08",
+   "topic": "detection coverage",
+   "question": "What are the nominal spacing and the maximum distance of NFPA 72 point smoke detectors on a smooth flat ceiling?",
+   "finding": "Nominal spacing 30 ft (9.1 m); maximum distance from any point to a detector 0.7 times the spacing; about 900 sq ft per detector. The clause numbers quoted by the snippets disagree and the table was not found.",
+   "status": "secondary",
+   "sources": [
+    "ECMag articles (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-002",
+   "date": "2026-12-08",
+   "topic": "detection coverage",
+   "question": "What are the BS 5839-1 horizontal radii of point smoke and heat detectors and the maximum ceiling height of heat detectors?",
+   "finding": "Smoke radius 7.5 m (about 112 sq m as a square); heat radius 5.3 m (about 56 sq m); maximum ceiling height of a heat detector 9.0 m for class A1 and 7.5 m for other fixed-temperature classes. Older editions; classes A2 and B were not found.",
+   "status": "secondary",
+   "sources": [
+    "Installer guide and manufacturer pocket guide of older editions (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-003",
+   "date": "2026-12-08",
+   "topic": "detection standards",
+   "question": "Which edition of BS 5839-1 is in force?",
+   "finding": "The 2025 edition is reported in force since 30 April 2025 by a secondary source; it was not read.",
+   "status": "secondary",
+   "sources": [
+    "IET Wiring Matters (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-004",
+   "date": "2026-12-08",
+   "topic": "detection standards",
+   "question": "What is the status of EN 54-14?",
+   "finding": "It is now CEN/TS 54-14:2018, guidance and not a certifiable product standard, and it does not set test frequencies (search snippets).",
+   "status": "secondary",
+   "sources": [
+    "Search snippets (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-005",
+   "date": "2026-12-08",
+   "topic": "detection coverage",
+   "question": "Is the coverage of a smoke detector under EN 54-14 80 sq m?",
+   "finding": "A claimed 80 sq m was not confirmed and conflicts with the 112 sq m of the BS 5839-1 guides.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-006",
+   "date": "2026-12-08",
+   "topic": "manual call points",
+   "question": "What are the BS 5839-1 travel distance and mounting height of manual call points?",
+   "finding": "Maximum travel 45 m, 25 m in high-hazard areas and where a wheelchair user may operate it; frangible element at 1.4 m plus or minus 200 mm. The NFPA 72 values were not found.",
+   "status": "secondary",
+   "sources": [
+    "Older BS 5839-1 guide (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-007",
+   "date": "2026-12-08",
+   "topic": "power supply",
+   "question": "What standby and alarm durations does NFPA 72 ask of the secondary power supply of a fire alarm system?",
+   "finding": "24 h of standby followed by 5 min of alarm (15 min for voice systems); older editions 60 h of standby.",
+   "status": "secondary",
+   "sources": [
+    "Trade articles and a state specification (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-008",
+   "date": "2026-12-08",
+   "topic": "power supply",
+   "question": "What are the EN 54-4 and BS 5839-1 standby and alarm durations and the ageing and temperature factor of the battery?",
+   "finding": "Not obtained: no source gave a value for the factor or the durations.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-009",
+   "date": "2026-12-08",
+   "topic": "notification circuits",
+   "question": "What voltage budget does a notification circuit have?",
+   "finding": "One hospital authority example: 20.4 V at the panel output with a depleted battery, 16.0 V minimum at the appliance, 4.4 V allowable, 10 % spare; another state rule asks for under 3 V at the end of the line. The usual NFPA 72 allowable drop was not stated.",
+   "status": "secondary",
+   "sources": [
+    "Hospital authority guidance example (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-010",
+   "date": "2026-12-08",
+   "topic": "audibility",
+   "question": "What audible level does NFPA 72 ask in sleeping areas?",
+   "finding": "Older edition: at least 15 dB above the average ambient, or 5 dB above the maximum ambient, or 75 dBA, whichever is greater, at the pillow, with the 520 Hz low-frequency signal. A 90 dBA maximum was not confirmed.",
+   "status": "secondary",
+   "sources": [
+    "Fire department bulletin and accessibility board overview (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-011",
+   "date": "2026-12-08",
+   "topic": "audibility",
+   "question": "What audible level does BS 5839-1 ask?",
+   "finding": "Rule of thumb 65 dB(A) minimum, 60 dB(A) in small spaces and stairwells; the 75 dB(A) at the bed head and the 5 dB above ambient were not confirmed.",
+   "status": "secondary",
+   "sources": [
+    "Fire authority guide (secondary); Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-012",
+   "date": "2026-12-08",
+   "topic": "documentation",
+   "question": "What documentation does NFPA 72 chapter 7 require of a fire alarm system?",
+   "finding": "Battery and voltage drop calculations, record of completion, record of inspection and testing, as-built drawings, the designer named, NFPA 170 symbols. Where the records are stored (panel or cabinet) is contradictory in the snippets.",
+   "status": "secondary",
+   "sources": [
+    "NFPA 72 chapter 7 as described by secondary pages; Research record of the EPC-291 repository, 2026-11-30 (two low-effort passes; no primary standard could be read)"
+   ]
+  },
+  {
+   "id": "R-013",
+   "date": "2026-12-08",
+   "topic": "detection coverage",
+   "question": "What are the EN 54-14 coverage areas and radii by ceiling height and slope, the heat classes A2 and B and smoke detectors above 10 m?",
+   "finding": "Not obtained.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-014",
+   "date": "2026-12-08",
+   "topic": "detection coverage",
+   "question": "What are the NFPA 72 heat detector listed spacing and its reduction with ceiling height, beam, joist, sloped, peaked and high ceilings, corridors and aspirating detector spacing?",
+   "finding": "Not obtained.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-015",
+   "date": "2026-12-08",
+   "topic": "notification",
+   "question": "What are the strobe candela tables of NFPA 72 and the EN 54-23 categories W, C and O?",
+   "finding": "Not obtained.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-016",
+   "date": "2026-12-08",
+   "topic": "zoning",
+   "question": "What are the maximum area and search distance of a detection zone?",
+   "finding": "Not confirmed by any source read: the limit is an input of the project.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-017",
+   "date": "2026-12-08",
+   "topic": "maintenance",
+   "question": "What are the inspection, testing and servicing intervals of NFPA 72 chapter 14 and BS 5839-1 as numbers?",
+   "finding": "Not obtained as numbers.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-018",
+   "date": "2026-12-08",
+   "topic": "loops",
+   "question": "What are the addressable loop length, capacitance, resistance and devices per loop?",
+   "finding": "Vendor-specific and not found: inputs from the manufacturer's data sheet.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-019",
+   "date": "2026-12-08",
+   "topic": "argentine rules",
+   "question": "Which Argentine rules apply specifically to fire detection?",
+   "finding": "Decreto 351/79 Annex VII (fire protection, articles 160 to 187) was located but its detection content was not read; tenders commonly cite NFPA 72 and EN 54; IRAM 3501, 3619 and 3597 appear in secondary sources only and were not verified.",
+   "status": "not_found",
+   "sources": []
+  },
+  {
+   "id": "R-020",
+   "date": "2026-12-08",
+   "topic": "detection standards",
+   "question": "What do ISO 7240, IEC 60839 and FM Global say about detection design?",
+   "finding": "Not verified.",
+   "status": "not_found",
+   "sources": []
+  }
+ ]
 }

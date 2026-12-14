@@ -1,0 +1,5 @@
+{
+  "none": "none", "area": "Area", "ambient": "Ambient (dB)", "required": "Required (dB)", "level": "Level at the listener (dB)",
+  "margin": "Margin (dB)", "max_distance": "Distance for the required level (m)", "verdict": "Verdict", "complies": "complies", "fails": "does not comply",
+  "below": "the level at the farthest listener is below the required level"
+}

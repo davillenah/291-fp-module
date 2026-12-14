@@ -1,0 +1,10 @@
+{
+ "consumer": "drawing",
+ "description": "Detector positions, zones and spaces for the device layouts on the plans of the drawing harness.",
+ "outputs": [
+  "spaces.list",
+  "detectors.schedule",
+  "detectors.totals",
+  "zones.schedule"
+ ]
+}

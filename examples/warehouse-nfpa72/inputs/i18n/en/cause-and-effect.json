@@ -1,0 +1,16 @@
+{
+ "interfaces": [
+  {
+   "owner": "Fire alarm",
+   "description": "Sounders of the hall"
+  },
+  {
+   "owner": "Fire alarm",
+   "description": "Sounders of the office"
+  },
+  {
+   "owner": "Security",
+   "description": "Release the hall gates"
+  }
+ ]
+}

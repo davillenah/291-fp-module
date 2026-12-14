@@ -1,0 +1,37 @@
+{
+ "id": "bs5839-smoke-coverage",
+ "title": "BS 5839-1 smoke detector horizontal coverage radius",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "siting of point smoke detectors (clause not confirmed)"
+ },
+ "read_from": "horizontal radius 7.5 m on a flat ceiling (about 112 sq m as a square): an installer guide and a manufacturer pocket guide of older editions (secondary); the 2025 edition is in force since 30 April 2025 per a secondary source and was not read",
+ "status": "pending review",
+ "keywords": [
+  "smoke",
+  "radius",
+  "coverage",
+  "bs 5839"
+ ],
+ "grids": [
+  {
+   "name": "smoke",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "radius_m",
+     7.5
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard.",
+  "Area one detector may cover: the square inscribed in the radius."
+ ]
+}

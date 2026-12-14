@@ -1,0 +1,11 @@
+{
+ "areas": [
+  {
+   "id": "Nave",
+   "level_at_1m_db": 115,
+   "farthest_listener_m": 25,
+   "ambient_db": 70,
+   "extra_attenuation_db": 0
+  }
+ ]
+}

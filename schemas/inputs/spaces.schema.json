@@ -1,0 +1,77 @@
+{
+ "title": "Inputs of spaces",
+ "type": "object",
+ "properties": {
+  "floors": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "spaces": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "ceiling_height_m": {
+         "type": "number"
+        },
+        "ceiling_type": {
+         "type": "string"
+        },
+        "environment": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "heat_class": {
+         "type": "string"
+        },
+        "id": {
+         "type": "string"
+        },
+        "length_m": {
+         "type": "number"
+        },
+        "name": {
+         "type": "string"
+        },
+        "use": {
+         "type": "string"
+        },
+        "width_m": {
+         "type": "number"
+        },
+        "zone": {
+         "type": "string"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "ceiling_height_m",
+        "id",
+        "length_m",
+        "name",
+        "use",
+        "width_m",
+        "zone"
+       ]
+      }
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "spaces"
+    ]
+   }
+  }
+ },
+ "required": [
+  "floors"
+ ],
+ "additionalProperties": false
+}

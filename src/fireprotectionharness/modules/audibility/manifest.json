@@ -1,0 +1,14 @@
+{
+  "id": "audibility",
+  "version": "1.0.0",
+  "title": "Audibility of the alarm (PCI-MC-04)",
+  "question": "Does each sounder reach the level the design basis requires at the farthest listener of its area?",
+  "entry_point": "fireprotectionharness.modules.audibility.module:AudibilityModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["04_Audibilidad", "PCI-MC-04_Audibilidad"],
+    "en": ["04_Audibility", "FP-MC-04_Audibility"]
+  },
+  "requires": ["design.criteria"],
+  "publishes": ["audibility.areas", "audibility.worst_margin_db"]
+}

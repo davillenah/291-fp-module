@@ -2,4 +2,14 @@
 
 Internal technical findings. External facts with sources go to `knowledge/research.json` instead.
 
-None yet.
+## FND-001 (2026-12-08): a coverage value the research did not obtain stopped the whole run in EPC-291
+`coverage_rule` refused NFPA 72 heat detectors (no value obtained) and the pipeline stage was blocked. Here the space
+becomes an open matter of `detector-layout` (`no_coverage`) and the project gives the coverage of the detector
+listing in `spaces.<space>.coverage`. No value of another standard is borrowed (rule 19). Paths: `modules/detector_layout/domain.py`.
+
+## FND-002 (2026-12-08): the notification voltage allowance is derived, not defaulted
+EPC-291 derived the percentage limit of the circuits from the panel and appliance voltages of the project. The design basis
+publishes both (`design.criteria.notification`), including `allowable_drop_pct`, so that no study repeats the derivation.
+
+## FND-003 (2026-12-08): device tags and space identifiers share a letter
+A smoke detector is `<floor>-S<nnn>` and a space is `S<nn>`: the tags are unique but easy to misread. Kept as in EPC-291; decide the project nomenclature with the user before the drawings (CHG-006).

@@ -1,0 +1,8 @@
+{
+  "dash": "–", "space": "Espacio", "name": "Nombre", "size": "Largo × ancho (m)", "height": "Altura de cielorraso (m)",
+  "ceiling": "Cielorraso", "zone": "Zona", "environment": "Ambiente", "floor": "Piso", "area": "Superficie (m²)",
+  "ceiling_type": {"flat": "plano", "sloped": "inclinado", "beamed": "con vigas", "coffered": "casetonado"},
+  "tag": {"cooking": "cocción", "steam": "vapor", "dust": "polvo", "vehicle_exhaust": "escape de vehículos",
+          "high_temperature": "alta temperatura", "smoking": "fumadores", "high_airflow": "fuerte flujo de aire",
+          "hazardous_area": "área peligrosa", "humid": "húmedo", "corrosive": "corrosivo"}
+}

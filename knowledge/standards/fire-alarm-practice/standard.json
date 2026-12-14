@@ -1,0 +1,27 @@
+{
+ "id": "fire-alarm-practice",
+ "title": "Fire alarm practice found by research (authority examples, not a standard)",
+ "issuer": "various authorities",
+ "jurisdiction": "various",
+ "source_file": "library/standards/ (not read yet: no primary document was available to the source project)",
+ "note": "Extracted data only, ported once from EPC-291 (docs/adr/0006-port-from-epc-291.md). Every value is pending review: it comes from secondary pages (trade articles, installer and manufacturer guides, authority bulletins), not from the standard itself.",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Addressable loop length, capacitance, resistance and devices per loop: vendor-specific and not found; inputs from the manufacturer's data sheet.",
+   "pages": []
+  },
+  {
+   "content": "The maximum area and search distance of a detection zone: not confirmed by any source read.",
+   "pages": []
+  },
+  {
+   "content": "Argentine detection-specific rules: Decreto 351/79 Annex VII (fire protection, articles 160 to 187) was located but its detection content was not read; tenders commonly cite NFPA 72 and EN 54; IRAM standards named in secondary sources (3501, 3619, 3597) were not verified.",
+   "pages": []
+  },
+  {
+   "content": "The battery ageing and temperature factor: no value was found, it is an input of the calculation.",
+   "pages": []
+  }
+ ]
+}

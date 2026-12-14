@@ -1,0 +1,8 @@
+{
+  "dash": "–", "no_circuits": "El proyecto no lista circuitos de notificación.", "no_loops": "El proyecto no lista lazos direccionables.",
+  "circuit": "Circuito", "current": "Corriente (A)", "length": "Longitud (m)", "section": "Sección (mm²)", "drop": "Caída (V)",
+  "end_voltage": "Tensión final (V)", "max_length": "Longitud máxima (m)", "verdict": "Veredicto", "complies": "cumple", "fails": "no cumple",
+  "loop": "Lazo", "devices": "Dispositivos (valor / límite)", "resistance": "Resistencia (Ω, valor / límite)",
+  "circuit_fails": "la caída de tensión supera la admisible de las bases de diseño",
+  "loop_fails": "se supera un límite del fabricante"
+}

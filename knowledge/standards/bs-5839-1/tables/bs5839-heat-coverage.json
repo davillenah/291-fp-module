@@ -1,0 +1,55 @@
+{
+ "id": "bs5839-heat-coverage",
+ "title": "BS 5839-1 heat detector horizontal coverage radius and maximum ceiling height",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "siting of point heat detectors (clause not confirmed)"
+ },
+ "read_from": "horizontal radius 5.3 m (about 56 sq m as a square); maximum ceiling height 9.0 m for class A1 and 7.5 m for other fixed-temperature classes: the same secondary guides; classes A2 and B areas were not found",
+ "status": "pending review",
+ "keywords": [
+  "heat",
+  "radius",
+  "coverage",
+  "ceiling height",
+  "bs 5839"
+ ],
+ "grids": [
+  {
+   "name": "heat",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "radius_m",
+     5.3
+    ]
+   ]
+  },
+  {
+   "name": "max_ceiling_height_m",
+   "columns": [
+    "class",
+    "value"
+   ],
+   "rows": [
+    [
+     "A1",
+     9.0
+    ],
+    [
+     "other",
+     7.5
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard.",
+  "Heat classes A2 and B were not found."
+ ]
+}

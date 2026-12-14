@@ -10,8 +10,23 @@ Scope: fire protection engineering harness. One discipline is finished before th
 | ID | Epic | Goal | PRD | Priority | Status |
 |---|---|---|---|---|---|
 | EP-001 | Foundation | Engine ready and the shared facts of every fire-protection study in one design basis, fed by standards data. | `docs/specs/epics/EP-001-foundation.md` | 1 | in progress |
-| EP-002 | Detection and alarm | Design the detection and alarm system of every space. | `docs/specs/epics/EP-002-detection-and-alarm.md` | 1 | open |
-| EP-003 | Cause-and-effect and evacuation | Define what each alarm triggers and how people leave. | `docs/specs/epics/EP-003-cause-and-effect-and-evacuation.md` | 2 | open |
+| EP-002 | Detection and alarm | Design the detection and alarm system of every space. | `docs/specs/epics/EP-002-detection-and-alarm.md` | 1 | in progress |
+| EP-003 | Cause-and-effect and evacuation | Define what each alarm triggers and how people leave. | `docs/specs/epics/EP-003-cause-and-effect-and-evacuation.md` | 2 | in progress |
 | EP-004 | Suppression | Size water and gas suppression systems (later workstream). | `docs/specs/epics/EP-004-suppression.md` | 2 | open |
 | EP-005 | Deliverables | Issue the documents of the discipline in Spanish and English, rebuilt from templates on every run. | `docs/specs/epics/EP-005-deliverables.md` | 3 | open |
 | EP-006 | Contracts and integration | Exchange data with the other harnesses only through the versioned communication contract. | `docs/specs/epics/EP-006-contracts-and-integration.md` | 2 | open |
+
+## Changes left open (CHG)
+Stories with Given / When / Then: `docs/agile/stories/fire-detection-open-items.md`. Origin: the port of the fire detection work of EPC-291 (`docs/adr/0006-port-from-epc-291.md`, 2026-12-08). The `FDA-nn` items are the ones of that repository, kept only to trace the origin.
+
+| ID | Change | Impact | Affected paths | Priority | Status |
+|---|---|---|---|---|---|
+| CHG-001 | The six ported modules (`design-basis`, `spaces`, `detector-layout`, `loop-and-battery`, `audibility`, `cause-and-effect`) have an English and a Spanish template written for the port, not by the user. A person must review the wording. | Documents of the modules carry unreviewed wording. | `src/fireprotectionharness/modules/*/template.*.md`, `words.*.json` | 1 | open |
+| CHG-002 | Every value in `knowledge/standards/{nfpa-72,bs-5839-1,fire-alarm-practice}` comes from secondary pages (FDA-05, FDA-17): no clause, file or page. Read the standards from `library/`, complete each table with its page and approve the values. | Nothing is verified; results are preliminary. | `knowledge/standards/`, `knowledge/research.json` | 1 | open |
+| CHG-003 | Layout of special spaces: corridors, sloped, peaked, high, beam and joist ceilings, voids, air flow (FDA-06); other technologies (FDA-18). Today these spaces are an open matter. | Spaces `sloped`, `beamed`, `coffered`, hazardous, high air flow and corrosive are not designed. | `modules/detector_layout`, `modules/detector_layout/selection_rules.json` | 2 | open |
+| CHG-004 | Manual call point placement along the escape routes (FDA-08), notification design with strobes and voice (FDA-09), loop and panel design with isolators and networking (FDA-10), zoning plan with search distance (FDA-12). | The reference values of manual call points are stored but no module uses them. | `modules/` (new), `knowledge/standards/bs-5839-1` | 2 | open |
+| CHG-005 | `evacuation` module (escape routes, signage) and the evacuation sequence by zone that a phased or staged strategy needs (FDA-19 for the suppression signals). | A phased or staged evacuation is an open matter of `cause-and-effect`. | `modules/cause_and_effect`, `modules/` (new) | 2 | open |
+| CHG-006 | Device layouts on plans and the symbols (FDA-07): through the communication contract to the drawing harness, never by drawing here. Equipment catalogues (FDA-13) as data. | The positions are published (`detectors.schedule`) but no drawing consumes them. | `handoffs/`, `docs/communication-contract.md` | 3 | open |
+| CHG-007 | Commissioning and acceptance forms, handover and maintenance plans (FDA-15, FDA-16). The interface list already carries an empty test record per line. | No commissioning document yet. | `docs/specs/epics/EP-005-deliverables.md` | 3 | open |
+| CHG-009 | Facts that EPC-291 asks before designing detection and that are not inputs here yet: occupancy classification, fire compartments, fire authority, fire hazard assessment study (FDA-01; `docs/fire-facts.md`). | The design basis does not record the authority or the compartments. | `modules/design_basis`, `docs/fire-facts.md` | 2 | open |
+| CHG-008 | A golden report set built from `examples/office-building` (goldens are private and not versioned, see `docs/testing.md`): create `projects/reference-project` from the example and run `python -m tests.golden.update` on purpose. | The golden tests are skipped without it. | `tests/golden/`, `tests/support.py` | 3 | open |

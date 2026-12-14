@@ -1,0 +1,14 @@
+{
+  "id": "detector-layout",
+  "version": "1.0.0",
+  "title": "Detector layout (PCI-MC-02)",
+  "question": "How many detectors of which type does each space need, where do they go and do the zones respect the limit?",
+  "entry_point": "fireprotectionharness.modules.detector_layout.module:DetectorLayoutModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["02_Deteccion", "PCI-MC-02_Distribucion_de_Detectores"],
+    "en": ["02_Detection", "FP-MC-02_Detector_Layout"]
+  },
+  "requires": ["design.standard", "design.criteria", "spaces.list"],
+  "publishes": ["detectors.layout", "detectors.schedule", "detectors.totals", "detectors.boq", "zones.schedule", "zones.check"]
+}

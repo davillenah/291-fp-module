@@ -1,5 +1,5 @@
 # EP-002 Detection and alarm
-Harness: `291-fp-module` · Priority: 1 · Status: open
+Harness: `291-fp-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Design the detection and alarm system of every space.
@@ -13,9 +13,10 @@ Design the detection and alarm system of every space.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `spaces` module.
-- [ ] `detector-layout` module.
-- [ ] `loop-and-battery` module.
+- [x] `spaces` module.
+- [x] `detector-layout` module (selection, coverage, grid, zones, device schedule, quantities).
+- [x] `loop-and-battery` module (battery, notification circuits, loops).
+- [ ] Special spaces (corridors, sloped, beam, high ceilings), manual call points, loop and panel design (CHG-003, CHG-004).
 
 ## Source in EPC-291
 calculation/fire_detection. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

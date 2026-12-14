@@ -1,0 +1,65 @@
+{
+ "none": "none",
+ "dash": "–",
+ "cause": "Cause",
+ "no_interfaces": "The project lists no interface: the matrix holds only the alarms and the indication on the panel.",
+ "id": "Id",
+ "system": "System",
+ "direction": "Direction",
+ "signal": "Signal",
+ "owner": "Owner",
+ "trigger": "Trigger",
+ "zones": "Zones",
+ "confirmation_label": "Confirmation",
+ "description": "Description",
+ "test": "Test record",
+ "to_test": "to test at commissioning",
+ "issue": "{id}: a {strategy} evacuation needs the zone sequence of the fire strategy and this notification interface lists none: it is not derived from the zones",
+ "strategy": {
+  "simultaneous": "simultaneous",
+  "phased": "phased",
+  "staged": "staged"
+ },
+ "action": {
+  "activate": "activate",
+  "indicate": "indicate"
+ },
+ "confirmation": {
+  "single": "single",
+  "coincidence": "coincidence",
+  "verification_delay": "verification delay",
+  "investigation": "investigation"
+ },
+ "direction_name": {
+  "output": "output",
+  "input": "input"
+ },
+ "signal_name": {
+  "relay": "relay",
+  "loop_module": "loop module",
+  "network": "network",
+  "dry_contact": "dry contact"
+ },
+ "trigger_name": {
+  "any_alarm": "any alarm",
+  "zones": "zones",
+  "manual": "manual",
+  "fault": "fault"
+ },
+ "system_name": {
+  "notification": "notification",
+  "hvac_shutdown": "HVAC shutdown",
+  "smoke_damper": "smoke damper",
+  "door_release": "door release",
+  "lift_recall": "lift recall",
+  "access_control": "access control",
+  "pressurisation": "pressurisation",
+  "smoke_extraction": "smoke extraction",
+  "bms": "BMS",
+  "voice_evacuation": "voice evacuation",
+  "arc_transmission": "alarm receiving centre",
+  "suppression_signal": "suppression signal",
+  "process_shutdown": "process shutdown",
+  "other": "other"
+ }
+}

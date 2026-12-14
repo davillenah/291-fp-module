@@ -1,0 +1,23 @@
+{
+ "id": "bs-5839-1",
+ "title": "BS 5839-1, fire detection and fire alarm systems for buildings (values found by research, older editions)",
+ "issuer": "BSI",
+ "jurisdiction": "United Kingdom",
+ "source_file": "library/standards/ (not read yet: no primary document was available to the source project)",
+ "note": "Extracted data only, ported once from EPC-291 (docs/adr/0006-port-from-epc-291.md). Every value is pending review: it comes from secondary pages (trade articles, installer and manufacturer guides, authority bulletins), not from the standard itself.",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "The coverage areas and radii of EN 54-14 / CEN/TS 54-14:2018 by ceiling height and slope, heat classes A2 and B, and smoke detectors above 10 m: not obtained (a claimed 80 sq m for smoke was not confirmed and conflicts with the 112 sq m of the BS guides).",
+   "pages": []
+  },
+  {
+   "content": "The ageing and temperature factor of the battery, and the EN 54-4 / BS 5839-1 standby and alarm durations: not obtained.",
+   "pages": []
+  },
+  {
+   "content": "The 2025 edition, in force since 30 April 2025 per a secondary source, was not read: every value below is of older editions.",
+   "pages": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "none": "ninguna",
+ "dash": "–",
+ "cause": "Causa",
+ "no_interfaces": "El proyecto no lista interfaces: la matriz solo contiene las alarmas y la indicación en el panel.",
+ "id": "Id",
+ "system": "Sistema",
+ "direction": "Sentido",
+ "signal": "Señal",
+ "owner": "Responsable",
+ "trigger": "Disparo",
+ "zones": "Zonas",
+ "confirmation_label": "Confirmación",
+ "description": "Descripción",
+ "test": "Registro de ensayo",
+ "to_test": "a ensayar en la puesta en marcha",
+ "issue": "{id}: una evacuación {strategy} necesita la secuencia de zonas de la estrategia de incendio y esta interfaz de notificación no lista ninguna: no se deriva de las zonas",
+ "strategy": {
+  "simultaneous": "simultánea",
+  "phased": "por fases",
+  "staged": "por etapas"
+ },
+ "action": {
+  "activate": "activar",
+  "indicate": "indicar"
+ },
+ "confirmation": {
+  "single": "simple",
+  "coincidence": "coincidencia",
+  "verification_delay": "demora de verificación",
+  "investigation": "investigación"
+ },
+ "direction_name": {
+  "output": "salida",
+  "input": "entrada"
+ },
+ "signal_name": {
+  "relay": "relé",
+  "loop_module": "módulo de lazo",
+  "network": "red",
+  "dry_contact": "contacto seco"
+ },
+ "trigger_name": {
+  "any_alarm": "cualquier alarma",
+  "zones": "zonas",
+  "manual": "manual",
+  "fault": "falla"
+ },
+ "system_name": {
+  "notification": "notificación",
+  "hvac_shutdown": "parada de climatización",
+  "smoke_damper": "compuerta de humo",
+  "door_release": "liberación de puertas",
+  "lift_recall": "llamada de ascensores",
+  "access_control": "control de accesos",
+  "pressurisation": "presurización",
+  "smoke_extraction": "extracción de humo",
+  "bms": "BMS",
+  "voice_evacuation": "evacuación por voz",
+  "arc_transmission": "central receptora de alarmas",
+  "suppression_signal": "señal de extinción",
+  "process_shutdown": "parada de proceso",
+  "other": "otro"
+ }
+}

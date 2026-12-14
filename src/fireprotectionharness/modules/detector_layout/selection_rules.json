@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "topic": "detector_selection",
+  "status": "pending review",
+  "label": "Research-Derived, Pending Verification",
+  "basis": "Selection practice of EPC-291 (docs/FIRE_DETECTION_ENGINEERING_PROCEDURE.md, section B4, established engineering practice written from general knowledge): smoke detectors by default; heat detectors where the environment would give false alarms to smoke detectors. It is not a code requirement: the fire strategy, the risk assessment and the authority decide the protection level and the detector types, and a person verifies this rule.",
+  "default_detector": "smoke",
+  "heat_environments": ["cooking", "steam", "dust", "vehicle_exhaust", "high_temperature"],
+  "not_designed": {
+    "ceiling_types": ["sloped", "beamed", "coffered"],
+    "environments": ["hazardous_area", "high_airflow", "corrosive"]
+  }
+}

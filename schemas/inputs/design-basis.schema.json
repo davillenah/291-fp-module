@@ -1,0 +1,106 @@
+{
+ "title": "Inputs of design-basis",
+ "type": "object",
+ "properties": {
+  "audibility": {
+   "type": "object",
+   "properties": {
+    "margin_above_ambient_db": {
+     "type": "number"
+    },
+    "minimum_db": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "margin_above_ambient_db",
+    "minimum_db"
+   ],
+   "additionalProperties": false
+  },
+  "battery": {
+   "type": "object",
+   "properties": {
+    "ageing_factor": {
+     "type": "number"
+    },
+    "alarm_h": {
+     "type": "number"
+    },
+    "standby_h": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "ageing_factor",
+    "alarm_h",
+    "standby_h"
+   ],
+   "additionalProperties": false
+  },
+  "evacuation_strategy": {
+   "type": "string"
+  },
+  "notification": {
+   "type": "object",
+   "properties": {
+    "appliance_min_voltage_v": {
+     "type": "number"
+    },
+    "panel_voltage_v": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "appliance_min_voltage_v",
+    "panel_voltage_v"
+   ],
+   "additionalProperties": false
+  },
+  "project": {
+   "type": "object",
+   "properties": {
+    "client": {
+     "type": "string"
+    },
+    "locality": {
+     "type": "string"
+    },
+    "site": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "client",
+    "locality",
+    "site"
+   ],
+   "additionalProperties": false
+  },
+  "standard": {
+   "type": "string"
+  },
+  "zones": {
+   "type": "object",
+   "properties": {
+    "max_area_m2": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "max_area_m2"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "audibility",
+  "battery",
+  "evacuation_strategy",
+  "notification",
+  "project",
+  "standard",
+  "zones"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,38 @@
+{
+ "interfaces": [
+  {
+   "id": "NAC1",
+   "system": "notification",
+   "signal": "relay",
+   "direction": "output",
+   "owner": "Alarma de incendio",
+   "trigger": "zones",
+   "zones": [
+    "Z1",
+    "Z2"
+   ],
+   "description": "Avisadores de la nave"
+  },
+  {
+   "id": "NAC2",
+   "system": "notification",
+   "signal": "relay",
+   "direction": "output",
+   "owner": "Alarma de incendio",
+   "trigger": "zones",
+   "zones": [
+    "Z3"
+   ],
+   "description": "Avisadores de la oficina"
+  },
+  {
+   "id": "PORT1",
+   "system": "door_release",
+   "signal": "relay",
+   "direction": "output",
+   "owner": "Seguridad",
+   "trigger": "any_alarm",
+   "description": "Liberar los portones de la nave"
+  }
+ ]
+}

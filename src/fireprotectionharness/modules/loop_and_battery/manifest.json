@@ -1,0 +1,14 @@
+{
+  "id": "loop-and-battery",
+  "version": "1.0.0",
+  "title": "Battery, circuits and loops (PCI-MC-03)",
+  "question": "Which battery does the alarm system need, and do its notification circuits and loops stay within their limits?",
+  "entry_point": "fireprotectionharness.modules.loop_and_battery.module:LoopAndBatteryModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["03_Energia", "PCI-MC-03_Bateria_Circuitos_y_Lazos"],
+    "en": ["03_Power", "FP-MC-03_Battery_Circuits_and_Loops"]
+  },
+  "requires": ["design.criteria"],
+  "publishes": ["battery.capacity_ah", "notification.circuits", "loops.checks"]
+}

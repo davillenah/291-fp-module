@@ -1,0 +1,94 @@
+{
+ "title": "Inputs of loop-and-battery",
+ "type": "object",
+ "properties": {
+  "loads": {
+   "type": "object",
+   "properties": {
+    "alarm_a": {
+     "type": "number"
+    },
+    "standby_a": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "alarm_a",
+    "standby_a"
+   ],
+   "additionalProperties": false
+  },
+  "loops": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "devices": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "max_devices": {
+      "type": "number"
+     },
+     "max_length_m": {
+      "type": "number"
+     },
+     "max_resistance_ohm": {
+      "type": "number"
+     },
+     "resistance_ohm": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "devices",
+     "id",
+     "length_m",
+     "max_devices",
+     "max_length_m",
+     "max_resistance_ohm",
+     "resistance_ohm"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "notification_circuits": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "current_a": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "section_mm2": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "current_a",
+     "id",
+     "length_m",
+     "section_mm2"
+    ]
+   }
+  }
+ },
+ "required": [
+  "loads",
+  "loops",
+  "notification_circuits"
+ ],
+ "additionalProperties": false
+}

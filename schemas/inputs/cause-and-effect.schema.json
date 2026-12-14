@@ -1,0 +1,61 @@
+{
+ "title": "Inputs of cause-and-effect",
+ "type": "object",
+ "properties": {
+  "interfaces": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "confirmation": {
+      "type": "string"
+     },
+     "delay_s": {
+      "type": "number"
+     },
+     "description": {
+      "type": "string"
+     },
+     "direction": {
+      "type": "string"
+     },
+     "id": {
+      "type": "string"
+     },
+     "owner": {
+      "type": "string"
+     },
+     "signal": {
+      "type": "string"
+     },
+     "system": {
+      "type": "string"
+     },
+     "trigger": {
+      "type": "string"
+     },
+     "zones": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "description",
+     "direction",
+     "id",
+     "owner",
+     "signal",
+     "system",
+     "trigger"
+    ]
+   }
+  }
+ },
+ "required": [
+  "interfaces"
+ ],
+ "additionalProperties": false
+}

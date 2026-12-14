@@ -1,0 +1,6 @@
+{
+  "dash": "–",
+  "none": "not required",
+  "standard": {"nfpa72": "NFPA 72", "bs5839_1": "BS 5839-1"},
+  "strategy": {"simultaneous": "simultaneous", "phased": "phased", "staged": "staged"}
+}

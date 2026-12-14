@@ -1,0 +1,8 @@
+{
+  "dash": "–", "space": "Space", "name": "Name", "size": "Length × width (m)", "height": "Ceiling height (m)",
+  "ceiling": "Ceiling", "zone": "Zone", "environment": "Environment", "floor": "Floor", "area": "Area (m²)",
+  "ceiling_type": {"flat": "flat", "sloped": "sloped", "beamed": "with beams", "coffered": "coffered"},
+  "tag": {"cooking": "cooking", "steam": "steam", "dust": "dust", "vehicle_exhaust": "vehicle exhaust",
+          "high_temperature": "high temperature", "smoking": "smoking", "high_airflow": "high air flow",
+          "hazardous_area": "hazardous area", "humid": "humid", "corrosive": "corrosive"}
+}

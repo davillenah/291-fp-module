@@ -1,0 +1,54 @@
+{
+ "none": "ninguno",
+ "space": "Espacio",
+ "detector": "Detector",
+ "reason": "Elegido por",
+ "radius": "Radio (m)",
+ "grid": "Grilla",
+ "count": "Detectores",
+ "max_distance": "Punto más lejano (m)",
+ "zone": "Zona",
+ "area": "Superficie (m²)",
+ "devices": "Detectores",
+ "verdict": "Veredicto",
+ "complies": "cumple",
+ "fails": "supera el límite",
+ "item": "Ítem",
+ "description": "Descripción",
+ "unit": "Unidad",
+ "quantity": "Cantidad",
+ "standard": {
+  "nfpa72": "NFPA 72",
+  "bs5839_1": "BS 5839-1"
+ },
+ "type": {
+  "smoke": "humo",
+  "heat": "calor"
+ },
+ "why": {
+  "designer": "indicación del proyectista",
+  "environment": "ambiente",
+  "default": "regla por defecto"
+ },
+ "boq": {
+  "smoke": "Detector puntual de humo",
+  "heat": "Detector puntual de calor"
+ },
+ "excluded": {
+  "special_space": "sin proyectar: cielorraso o ambiente especial, lo debe distribuir un proyectista",
+  "no_coverage": "sin proyectar: no se obtuvo un valor de cobertura de este detector para la norma, indique la cobertura del listado del detector"
+ },
+ "over_height": "la altura del cielorraso supera el límite de este tipo de detector: se necesita otra tecnología",
+ "zone_over": "la superficie de la zona supera el límite de las bases de diseño",
+ "tag": "Código",
+ "tags": {
+  "sloped": "cielorraso inclinado",
+  "beamed": "cielorraso con vigas",
+  "coffered": "cielorraso casetonado",
+  "hazardous_area": "área peligrosa",
+  "high_airflow": "fuerte flujo de aire",
+  "corrosive": "ambiente corrosivo",
+  "smoke": "detector de humo",
+  "heat": "detector de calor"
+ }
+}

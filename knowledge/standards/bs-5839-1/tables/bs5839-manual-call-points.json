@@ -1,0 +1,48 @@
+{
+ "id": "bs5839-manual-call-points",
+ "title": "BS 5839-1 manual call point travel distance and mounting height",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "manual call points (clause not confirmed)"
+ },
+ "read_from": "an older BS 5839-1 guide (secondary): 45 m travel, 25 m in high-hazard areas and where a wheelchair user may operate it; frangible element at 1.4 m +/- 200 mm",
+ "status": "pending review",
+ "keywords": [
+  "manual call point",
+  "travel",
+  "mounting height",
+  "bs 5839"
+ ],
+ "grids": [
+  {
+   "name": "points",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "max_travel_m",
+     45.0
+    ],
+    [
+     "max_travel_high_hazard_m",
+     25.0
+    ],
+    [
+     "mounting_height_m",
+     1.4
+    ],
+    [
+     "mounting_tolerance_m",
+     0.2
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard."
+ ]
+}

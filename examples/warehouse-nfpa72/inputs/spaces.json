@@ -1,0 +1,40 @@
+{
+ "floors": [
+  {
+   "id": "PB",
+   "spaces": [
+    {
+     "id": "N01",
+     "name": "Nave de almacenaje",
+     "use": "almacén",
+     "length_m": 60,
+     "width_m": 30,
+     "ceiling_height_m": 7,
+     "zone": "Z1"
+    },
+    {
+     "id": "N02",
+     "name": "Zona de carga",
+     "use": "carga",
+     "length_m": 20,
+     "width_m": 15,
+     "ceiling_height_m": 6,
+     "zone": "Z2",
+     "environment": [
+      "vehicle_exhaust"
+     ],
+     "detector": "smoke"
+    },
+    {
+     "id": "O01",
+     "name": "Oficina de planta",
+     "use": "oficina",
+     "length_m": 10,
+     "width_m": 6,
+     "ceiling_height_m": 2.8,
+     "zone": "Z3"
+    }
+   ]
+  }
+ ]
+}

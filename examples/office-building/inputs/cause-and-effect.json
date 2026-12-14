@@ -1,0 +1,74 @@
+{
+ "interfaces": [
+  {
+   "id": "NAC1",
+   "system": "notification",
+   "signal": "relay",
+   "direction": "output",
+   "owner": "Alarma de incendio",
+   "trigger": "any_alarm",
+   "description": "Avisadores acústicos y balizas del edificio"
+  },
+  {
+   "id": "HVAC1",
+   "system": "hvac_shutdown",
+   "signal": "relay",
+   "direction": "output",
+   "owner": "Climatización",
+   "trigger": "any_alarm",
+   "confirmation": "single",
+   "description": "Detener las unidades de tratamiento de aire"
+  },
+  {
+   "id": "DOOR1",
+   "system": "door_release",
+   "signal": "relay",
+   "direction": "output",
+   "owner": "Seguridad",
+   "trigger": "zones",
+   "zones": [
+    "Z1",
+    "Z3"
+   ],
+   "confirmation": "verification_delay",
+   "delay_s": 30,
+   "description": "Liberar las cerraduras magnéticas de los pisos de oficinas"
+  },
+  {
+   "id": "LIFT1",
+   "system": "lift_recall",
+   "signal": "dry_contact",
+   "direction": "output",
+   "owner": "Ascensores",
+   "trigger": "any_alarm",
+   "description": "Llamar los ascensores a planta baja"
+  },
+  {
+   "id": "ARC1",
+   "system": "arc_transmission",
+   "signal": "network",
+   "direction": "output",
+   "owner": "Seguridad",
+   "trigger": "any_alarm",
+   "description": "Señal de incendio a la central receptora de alarmas"
+  },
+  {
+   "id": "FLT1",
+   "system": "arc_transmission",
+   "signal": "network",
+   "direction": "output",
+   "owner": "Seguridad",
+   "trigger": "fault",
+   "description": "Señal de falla a la central de monitoreo"
+  },
+  {
+   "id": "SPK1",
+   "system": "suppression_signal",
+   "signal": "dry_contact",
+   "direction": "input",
+   "owner": "Rociadores",
+   "trigger": "any_alarm",
+   "description": "Estado del interruptor de flujo de rociadores (solo señal)"
+  }
+ ]
+}

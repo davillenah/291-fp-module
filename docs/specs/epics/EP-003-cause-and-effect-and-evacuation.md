@@ -1,5 +1,5 @@
 # EP-003 Cause-and-effect and evacuation
-Harness: `291-fp-module` · Priority: 2 · Status: open
+Harness: `291-fp-module` · Priority: 2 · Status: in progress
 
 ## Goal
 Define what each alarm triggers and how people leave.
@@ -12,8 +12,9 @@ Define what each alarm triggers and how people leave.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `cause-effect` module.
-- [ ] `evacuation` module.
+- [x] `cause-and-effect` module.
+- [x] `audibility` module (sounder level at the farthest listener).
+- [ ] `evacuation` module: escape routes, signage, sounder and voice design (CHG-005).
 
 ## Source in EPC-291
 disciplines/fire_protection/cause_effect.py. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

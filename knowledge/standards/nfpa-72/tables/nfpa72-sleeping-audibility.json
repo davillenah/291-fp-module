@@ -1,0 +1,50 @@
+{
+ "id": "nfpa72-sleeping-audibility",
+ "title": "NFPA 72 sleeping area audible level",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "audible notification in sleeping areas (clause not confirmed)"
+ },
+ "read_from": "a fire department bulletin and an accessibility board overview of an older edition (secondary): at least 15 dB above the average ambient, 5 dB above the maximum ambient or 75 dBA, whichever is greater, at the pillow, with the 520 Hz low-frequency signal",
+ "status": "pending review",
+ "keywords": [
+  "audibility",
+  "sleeping",
+  "sounder",
+  "dba",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "levels",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "above_average_ambient_db",
+     15.0
+    ],
+    [
+     "above_maximum_ambient_db",
+     5.0
+    ],
+    [
+     "minimum_dba",
+     75.0
+    ],
+    [
+     "low_frequency_hz",
+     520
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard.",
+  "Measured at pillow height; the greater of the three levels applies."
+ ]
+}

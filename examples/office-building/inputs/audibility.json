@@ -1,0 +1,18 @@
+{
+ "areas": [
+  {
+   "id": "Oficinas",
+   "level_at_1m_db": 100,
+   "farthest_listener_m": 18,
+   "ambient_db": 50,
+   "extra_attenuation_db": 0
+  },
+  {
+   "id": "Cocina",
+   "level_at_1m_db": 100,
+   "farthest_listener_m": 6,
+   "ambient_db": 60,
+   "extra_attenuation_db": 3
+  }
+ ]
+}

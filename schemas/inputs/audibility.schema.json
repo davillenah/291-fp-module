@@ -1,0 +1,41 @@
+{
+ "title": "Inputs of audibility",
+ "type": "object",
+ "properties": {
+  "areas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "ambient_db": {
+      "type": "number"
+     },
+     "extra_attenuation_db": {
+      "type": "number"
+     },
+     "farthest_listener_m": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "level_at_1m_db": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "ambient_db",
+     "extra_attenuation_db",
+     "farthest_listener_m",
+     "id",
+     "level_at_1m_db"
+    ]
+   }
+  }
+ },
+ "required": [
+  "areas"
+ ],
+ "additionalProperties": false
+}

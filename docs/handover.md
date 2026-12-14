@@ -1,6 +1,6 @@
 # Design handover
 
-This harness resolves the electrical design. Diagrams, plans, 3D and BIM models, and any CAD tool or MCP server belong
+This harness resolves the fire detection and alarm design. Diagrams, plans, 3D and BIM models, and any CAD tool or MCP server belong
 to an independent harness (`modeler3d-harness`), which receives one envelope of the communication contract.
 
 ```
@@ -12,8 +12,12 @@ The result is `.fireprotectionharness/build/handoff/<profile>.json` inside the p
 `handoffs/<profile>.json`; asking for something nobody publishes is an error.
 
 ## Profiles
-None yet. The first one, for the drawing and 3D harness, is defined with the first module that publishes a design
-(see `docs/agile/PRODUCT_BACKLOG.md`).
+| Profile | Consumer | Outputs |
+|---|---|---|
+| `drawing` | drawing harness | `spaces.list`, `detectors.schedule`, `detectors.totals`, `zones.schedule` |
+
+The file is refused for a project with invented data (every example). The symbols and the layers of the plans belong to
+the drawing harness.
 
 ## Limits
 The file holds project data: it stays with the project and is never committed.

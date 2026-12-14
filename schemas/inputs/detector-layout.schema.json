@@ -1,0 +1,7 @@
+{
+ "title": "Inputs of detector-layout",
+ "type": "object",
+ "properties": {},
+ "required": [],
+ "additionalProperties": false
+}

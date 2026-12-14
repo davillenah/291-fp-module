@@ -1,0 +1,14 @@
+{
+ "loads": {
+  "standby_a": 0.5,
+  "alarm_a": 2.4
+ },
+ "notification_circuits": [
+  {
+   "id": "NAC1",
+   "current_a": 1.0,
+   "length_m": 150,
+   "section_mm2": 2.5
+  }
+ ]
+}

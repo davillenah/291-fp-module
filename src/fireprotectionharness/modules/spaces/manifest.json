@@ -1,0 +1,14 @@
+{
+  "id": "spaces",
+  "version": "1.0.0",
+  "title": "Spaces of the building (PCI-MC-01)",
+  "question": "Which spaces does the building have and what does each need to know for its detection design?",
+  "entry_point": "fireprotectionharness.modules.spaces.module:SpacesModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Espacios", "PCI-MC-01_Espacios"],
+    "en": ["01_Spaces", "FP-MC-01_Spaces"]
+  },
+  "requires": [],
+  "publishes": ["spaces.list", "spaces.floor_area_m2"]
+}

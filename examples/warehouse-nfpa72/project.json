@@ -1,0 +1,15 @@
+{
+ "id": "example-warehouse-nfpa72",
+ "discipline": "fire-protection",
+ "system_type": "industrial",
+ "modules": [
+  "design-basis",
+  "spaces",
+  "detector-layout",
+  "loop-and-battery",
+  "audibility",
+  "cause-and-effect"
+ ],
+ "publish": {},
+ "synthetic_data": true
+}

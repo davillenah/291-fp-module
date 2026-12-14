@@ -1,0 +1,31 @@
+{
+ "loads": {
+  "standby_a": 0.35,
+  "alarm_a": 1.8
+ },
+ "notification_circuits": [
+  {
+   "id": "NAC1",
+   "current_a": 0.6,
+   "length_m": 120,
+   "section_mm2": 1.5
+  },
+  {
+   "id": "NAC2",
+   "current_a": 0.9,
+   "length_m": 180,
+   "section_mm2": 1.5
+  }
+ ],
+ "loops": [
+  {
+   "id": "LZ1",
+   "devices": 40,
+   "length_m": 900,
+   "resistance_ohm": 40,
+   "max_devices": 127,
+   "max_length_m": 2000,
+   "max_resistance_ohm": 50
+  }
+ ]
+}

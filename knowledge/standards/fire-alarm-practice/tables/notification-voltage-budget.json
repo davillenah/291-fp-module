@@ -1,0 +1,53 @@
+{
+ "id": "notification-voltage-budget",
+ "title": "Notification circuit voltage budget example",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "a hospital authority example (not a standard)"
+ },
+ "read_from": "a hospital authority example of the notification circuit drop (secondary): 20.4 V from a fully depleted battery to a 16.0 V minimum appliance voltage, 10 % spare; another state rule asks under 3 V at the end of the line",
+ "status": "pending review",
+ "keywords": [
+  "notification",
+  "voltage",
+  "drop",
+  "circuit"
+ ],
+ "grids": [
+  {
+   "name": "budget",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "panel_output_depleted_v",
+     20.4
+    ],
+    [
+     "appliance_min_v",
+     16.0
+    ],
+    [
+     "allowable_drop_v",
+     4.4
+    ],
+    [
+     "spare_margin_pct",
+     10.0
+    ],
+    [
+     "stricter_local_end_of_line_drop_v",
+     3.0
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard.",
+  "An example of one authority: the project gives its own panel and appliance voltages."
+ ]
+}

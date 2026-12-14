@@ -1,0 +1,54 @@
+{
+ "none": "none",
+ "space": "Space",
+ "detector": "Detector",
+ "reason": "Chosen because",
+ "radius": "Radius (m)",
+ "grid": "Grid",
+ "count": "Detectors",
+ "max_distance": "Farthest point (m)",
+ "zone": "Zone",
+ "area": "Area (m²)",
+ "devices": "Detectors",
+ "verdict": "Verdict",
+ "complies": "complies",
+ "fails": "above the limit",
+ "item": "Item",
+ "description": "Description",
+ "unit": "Unit",
+ "quantity": "Quantity",
+ "standard": {
+  "nfpa72": "NFPA 72",
+  "bs5839_1": "BS 5839-1"
+ },
+ "type": {
+  "smoke": "smoke",
+  "heat": "heat"
+ },
+ "why": {
+  "designer": "given by the designer",
+  "environment": "environment",
+  "default": "default of the rule"
+ },
+ "boq": {
+  "smoke": "Point smoke detector",
+  "heat": "Point heat detector"
+ },
+ "excluded": {
+  "special_space": "not designed: special ceiling or environment, a designer must lay it out",
+  "no_coverage": "not designed: no coverage value was obtained for this detector under the standard, give the coverage of the detector listing"
+ },
+ "over_height": "the ceiling height is above the limit of this detector type: another technology is needed",
+ "zone_over": "the zone area is above the limit of the design basis",
+ "tag": "Tag",
+ "tags": {
+  "sloped": "sloped ceiling",
+  "beamed": "ceiling with beams",
+  "coffered": "coffered ceiling",
+  "hazardous_area": "hazardous area",
+  "high_airflow": "high air flow",
+  "corrosive": "corrosive environment",
+  "smoke": "smoke detector",
+  "heat": "heat detector"
+ }
+}

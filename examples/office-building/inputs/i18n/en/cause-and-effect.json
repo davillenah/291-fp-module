@@ -1,0 +1,32 @@
+{
+ "interfaces": [
+  {
+   "owner": "Fire alarm",
+   "description": "Sounders and beacons of the building"
+  },
+  {
+   "owner": "HVAC",
+   "description": "Stop the air-handling units"
+  },
+  {
+   "owner": "Security",
+   "description": "Release the magnetic locks of the office floors"
+  },
+  {
+   "owner": "Lifts",
+   "description": "Recall the lifts to the ground floor"
+  },
+  {
+   "owner": "Security",
+   "description": "Fire signal to the alarm receiving centre"
+  },
+  {
+   "owner": "Security",
+   "description": "Fault signal to the monitoring centre"
+  },
+  {
+   "owner": "Sprinklers",
+   "description": "Sprinkler flow switch status (signal only)"
+  }
+ ]
+}

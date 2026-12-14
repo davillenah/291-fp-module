@@ -1,0 +1,40 @@
+{
+ "id": "bs5839-audibility",
+ "title": "BS 5839-1 audible level rule of thumb",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "audibility of sounders (clause not confirmed)"
+ },
+ "read_from": "a fire authority guide (secondary): 65 dB(A) minimum, 60 dB(A) in small spaces and stairwells; the 75 dB(A) at the bed head and the 5 dB above ambient were not confirmed",
+ "status": "pending review",
+ "keywords": [
+  "audibility",
+  "sounder",
+  "dba",
+  "bs 5839"
+ ],
+ "grids": [
+  {
+   "name": "levels",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "rule_of_thumb_dba",
+     65.0
+    ],
+    [
+     "small_space_dba",
+     60.0
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard."
+ ]
+}

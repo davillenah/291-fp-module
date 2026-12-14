@@ -35,7 +35,7 @@ Requires Python 3.11+, numpy and matplotlib. `pip install -e .` also provides th
 [Backlog](docs/agile/PRODUCT_BACKLOG.md) · [Decisions](docs/adr)
 
 ## Status
-Phase E0: the engine is in place and there is no calculation module yet. The macro plan is
+Phase E1: the engine is in place and six modules were ported from EPC-291 (`design-basis`, `spaces`, `detector-layout`, `loop-and-battery`, `audibility`, `cause-and-effect`), with the example `examples/office-building`. Every norm value is `pending review`. The macro plan is
 `docs/agile/PRODUCT_BACKLOG.md`; each epic has its PRD in `docs/specs/epics/`. Results will be preliminary until a
 licensed professional reviews and signs them.
 

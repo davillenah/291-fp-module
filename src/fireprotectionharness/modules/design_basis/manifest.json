@@ -1,0 +1,14 @@
+{
+  "id": "design-basis",
+  "version": "1.0.0",
+  "title": "Design basis (PCI-MC-00)",
+  "question": "Which standard, evacuation strategy and criteria must the fire detection and alarm design meet?",
+  "entry_point": "fireprotectionharness.modules.design_basis.module:DesignBasisModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["00_Bases_de_Diseno", "PCI-MC-00_Bases_de_Diseno"],
+    "en": ["00_Design_Basis", "FP-MC-00_Design_Basis"]
+  },
+  "requires": [],
+  "publishes": ["design.standard", "design.evacuation_strategy", "design.criteria"]
+}

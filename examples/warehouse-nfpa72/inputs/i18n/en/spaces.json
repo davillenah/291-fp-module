@@ -1,0 +1,20 @@
+{
+ "floors": [
+  {
+   "spaces": [
+    {
+     "name": "Storage hall",
+     "use": "storage"
+    },
+    {
+     "name": "Loading area",
+     "use": "loading"
+    },
+    {
+     "name": "Plant office",
+     "use": "office"
+    }
+   ]
+  }
+ ]
+}

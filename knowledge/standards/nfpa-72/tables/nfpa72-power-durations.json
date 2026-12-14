@@ -1,0 +1,50 @@
+{
+ "id": "nfpa72-power-durations",
+ "title": "NFPA 72 standby and alarm durations",
+ "source": {
+  "file": "not read: secondary pages recorded by the source project",
+  "pages": [],
+  "clause": "secondary power supply (clause not confirmed)"
+ },
+ "read_from": "24 h standby followed by 5 min of alarm (15 min for voice systems); older editions 60 h: trade articles and a state specification (secondary)",
+ "status": "pending review",
+ "keywords": [
+  "standby",
+  "alarm",
+  "battery",
+  "duration",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "durations",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "standby_h",
+     24.0
+    ],
+    [
+     "alarm_min",
+     5.0
+    ],
+    [
+     "alarm_min_voice",
+     15.0
+    ],
+    [
+     "older_standby_h",
+     60.0
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The clause and the page were not confirmed: find them in the standard.",
+  "The alarm durations are in minutes."
+ ]
+}

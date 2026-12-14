@@ -1,0 +1,25 @@
+{
+ "project": {
+  "client": "Cliente de ejemplo",
+  "site": "Edificio de oficinas de ejemplo",
+  "locality": "Ciudad de ejemplo"
+ },
+ "standard": "bs5839_1",
+ "evacuation_strategy": "simultaneous",
+ "zones": {
+  "max_area_m2": 2000
+ },
+ "battery": {
+  "standby_h": 24,
+  "alarm_h": 0.5,
+  "ageing_factor": 1.25
+ },
+ "notification": {
+  "panel_voltage_v": 24,
+  "appliance_min_voltage_v": 18
+ },
+ "audibility": {
+  "margin_above_ambient_db": 5,
+  "minimum_db": 65
+ }
+}

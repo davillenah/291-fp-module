@@ -1,0 +1,36 @@
+{
+ "floors": [
+  {
+   "spaces": [
+    {
+     "name": "Open office",
+     "use": "office"
+    },
+    {
+     "name": "Meeting room",
+     "use": "meeting"
+    },
+    {
+     "name": "Kitchen",
+     "use": "kitchen"
+    },
+    {
+     "name": "Atrium",
+     "use": "circulation"
+    }
+   ]
+  },
+  {
+   "spaces": [
+    {
+     "name": "Open office",
+     "use": "office"
+    },
+    {
+     "name": "Plant room",
+     "use": "plant"
+    }
+   ]
+  }
+ ]
+}

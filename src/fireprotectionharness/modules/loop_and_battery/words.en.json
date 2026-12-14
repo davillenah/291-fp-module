@@ -1,0 +1,8 @@
+{
+  "dash": "–", "no_circuits": "The project lists no notification circuit.", "no_loops": "The project lists no addressable loop.",
+  "circuit": "Circuit", "current": "Current (A)", "length": "Length (m)", "section": "Section (mm²)", "drop": "Drop (V)",
+  "end_voltage": "End voltage (V)", "max_length": "Maximum length (m)", "verdict": "Verdict", "complies": "complies", "fails": "does not comply",
+  "loop": "Loop", "devices": "Devices (value / limit)", "resistance": "Resistance (Ω, value / limit)",
+  "circuit_fails": "the voltage drop is above the allowance of the design basis",
+  "loop_fails": "a limit of the manufacturer is exceeded"
+}

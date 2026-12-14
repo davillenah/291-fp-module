@@ -1,0 +1,27 @@
+{
+ "id": "nfpa-72",
+ "title": "NFPA 72, National Fire Alarm and Signaling Code (detection, power and audibility values found by research)",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/ (not read yet: no primary document was available to the source project)",
+ "note": "Extracted data only, ported once from EPC-291 (docs/adr/0006-port-from-epc-291.md). Every value is pending review: it comes from secondary pages (trade articles, installer and manufacturer guides, authority bulletins), not from the standard itself.",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "NFPA 72 heat detector listed spacing and its reduction with ceiling height, beam, joist, sloped, peaked and high ceilings, corridors and ASD spacing: not obtained.",
+   "pages": []
+  },
+  {
+   "content": "Strobe candela tables (NFPA 72) and the EN 54-23 categories W, C, O: not obtained.",
+   "pages": []
+  },
+  {
+   "content": "The inspection, testing and servicing intervals of NFPA 72 chapter 14 and BS 5839-1: not obtained as numbers.",
+   "pages": []
+  },
+  {
+   "content": "Edition adopted by the project and the clause numbers of every value below.",
+   "pages": []
+  }
+ ]
+}

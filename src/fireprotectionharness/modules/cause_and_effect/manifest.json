@@ -1,0 +1,14 @@
+{
+  "id": "cause-and-effect",
+  "version": "1.0.0",
+  "title": "Cause and effect (PCI-MC-05)",
+  "question": "What does each alarm, manual call point and fault trigger, and through which interface?",
+  "entry_point": "fireprotectionharness.modules.cause_and_effect.module:CauseAndEffectModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["05_Causa_y_Efecto", "PCI-MC-05_Causa_y_Efecto"],
+    "en": ["05_Cause_and_Effect", "FP-MC-05_Cause_and_Effect"]
+  },
+  "requires": ["design.evacuation_strategy", "zones.schedule"],
+  "publishes": ["cause_effect.matrix", "cause_effect.interface_list", "cause_effect.issues"]
+}
