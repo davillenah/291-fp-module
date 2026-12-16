@@ -1,0 +1,33 @@
+{
+ "hazards": {
+  "light": "Light hazard",
+  "ordinary": "Ordinary hazard",
+  "extra": "Extra hazard"
+ },
+ "dash": "–",
+ "complies": "complies",
+ "fails": "fails",
+ "a_headers": [
+  "Floor",
+  "Hazard",
+  "Floor area (m²)",
+  "Area per extinguisher (m²)",
+  "Extinguishers",
+  "Minimum rating",
+  "Maximum travel (m, measured / limit)"
+ ],
+ "b_headers": [
+  "Point",
+  "Hazard",
+  "Travel (m)",
+  "Rating adopted",
+  "Minimum rating",
+  "Verdict"
+ ],
+ "no_class_b": "The project declares no Class B hazards.",
+ "travel_open": "to be measured on plans",
+ "travel_note": "The travel distance to the nearest extinguisher is checked on the location plans: where it exceeds the limit, extinguishers are added even if the number by floor area is already met.",
+ "rating_blocker": "the rating of the extinguisher adopted is lower than the minimum of the standard for the hazard",
+ "travel_blocker": "the travel distance to the extinguisher exceeds the maximum",
+ "b_blocker": "the Class B rating is not enough for the declared travel distance"
+}

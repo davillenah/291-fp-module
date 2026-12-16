@@ -15,3 +15,5 @@
   60 min (137.6 m3), supply margin 1.45 bar.
 - Fire pump selection PCI-MC-07 by NFPA 20 (2025), fed by the sprinkler demand (CHG-011). Office example: 1,136 L/min
   rated, 5.79 bar minimum rated net pressure, shutoff 8.71 bar within the 12.1 bar rating.
+- Portable extinguishers PCI-MC-08 by NFPA 10 (2026), CHG-012. Office example: one 3-A per floor (837 m2 each), the generator
+  room with 20-B at 12 m.

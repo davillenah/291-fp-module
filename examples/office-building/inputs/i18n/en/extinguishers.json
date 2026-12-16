@@ -1,0 +1,13 @@
+{
+ "class_a": {
+  "source": "5 kg ABC dry chemical extinguisher, invented example data"
+ },
+ "class_b": [
+  {
+   "id": "Generator room",
+   "hazard": "ordinary",
+   "rating_b": 20,
+   "travel_m": 12
+  }
+ ]
+}

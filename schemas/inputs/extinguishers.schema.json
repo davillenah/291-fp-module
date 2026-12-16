@@ -1,0 +1,78 @@
+{
+ "title": "Inputs of extinguishers",
+ "type": "object",
+ "properties": {
+  "class_a": {
+   "type": "object",
+   "properties": {
+    "hazard": {
+     "type": "string"
+    },
+    "rating_a": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "hazard",
+    "rating_a",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "class_b": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "hazard": {
+      "type": "string"
+     },
+     "id": {
+      "type": "string"
+     },
+     "rating_b": {
+      "type": "number"
+     },
+     "travel_m": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "hazard",
+     "id",
+     "rating_b",
+     "travel_m"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "floors": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "max_travel_m": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "id",
+     "max_travel_m"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "class_a",
+  "class_b",
+  "floors"
+ ],
+ "additionalProperties": false
+}

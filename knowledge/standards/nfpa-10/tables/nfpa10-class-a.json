@@ -1,0 +1,61 @@
+{
+ "id": "nfpa10-class-a",
+ "title": "NFPA 10 fire extinguisher size and placement for Class A hazards (Table 6.2.1.1)",
+ "source": {
+  "file": "library/standards/NFPA-0010-2026-EN-v0.pdf",
+  "pages": [
+   35
+  ],
+  "clause": "6.2.1.1 to 6.2.1.6"
+ },
+ "read_from": "page text of the clauses; Table 6.2.1.1 from the Word version of the same file, NFPA-0010-2026-EN-v0.docx, kept by the owner next to the PDF",
+ "status": "pending review",
+ "keywords": [
+  "extinguisher",
+  "class a",
+  "travel distance",
+  "nfpa 10"
+ ],
+ "grids": [
+  {
+   "name": "class_a",
+   "columns": [
+    "hazard",
+    "min_rating_a",
+    "area_per_unit_a_m2",
+    "max_area_per_extinguisher_m2",
+    "max_travel_m"
+   ],
+   "rows": [
+    [
+     "light",
+     2,
+     279,
+     1045,
+     22.9
+    ],
+    [
+     "ordinary",
+     2,
+     139,
+     1045,
+     22.9
+    ],
+    [
+     "extra",
+     4,
+     92.9,
+     1045,
+     22.9
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The number per floor is the floor area divided by the area protected per extinguisher (6.2.1.2.1); more are added where the travel distance requires (6.2.1.2.3).",
+  "A floor smaller than the table area still takes one extinguisher (6.2.1.5).",
+  "Higher ratings are allowed if the travel distance and the area per unit of A are kept (6.2.1.6).",
+  "Verified on 2026-12-16 against the 2026 edition (EP-004); a licensed professional still approves it."
+ ]
+}

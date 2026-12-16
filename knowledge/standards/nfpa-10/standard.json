@@ -1,0 +1,15 @@
+{
+ "id": "nfpa-10",
+ "title": "NFPA 10, Standard for Portable Fire Extinguishers, 2026 edition (size and placement)",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/NFPA-0010-2026-EN-v0.pdf",
+ "note": "Extracted on 2026-12-16 for the extinguisher memo (EP-004). Table 6.2.1.1 is cut at the right margin of the PDF and was read from the Word version of the same file, NFPA-0010-2026-EN-v0.docx, kept by the owner next to the PDF.",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Class B obstacle and appreciable depth fires (6.3.2, 6.3.3), Class C, D and K (6.4 to 6.6), selection by agent (chapter 5), inspection and maintenance (chapter 7): not stored.",
+   "pages": []
+  }
+ ]
+}

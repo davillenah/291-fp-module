@@ -1,0 +1,14 @@
+{
+  "id": "extinguishers",
+  "version": "1.0.0",
+  "title": "Portable fire extinguishers (PCI-MC-08)",
+  "question": "How many portable extinguishers, of which rating, does every floor need, and do the Class B hazards have the right ones?",
+  "entry_point": "fireprotectionharness.modules.extinguishers.module:ExtinguishersModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["08_Extintores", "PCI-MC-08_Extintores_Portatiles"],
+    "en": ["08_Extinguishers", "FP-MC-08_Portable_Extinguishers"]
+  },
+  "requires": ["spaces.list"],
+  "publishes": ["extinguishers.count"]
+}

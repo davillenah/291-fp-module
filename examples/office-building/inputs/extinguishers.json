@@ -1,0 +1,21 @@
+{
+ "class_a": {
+  "hazard": "light",
+  "rating_a": 3,
+  "source": "extintor de polvo ABC de 5 kg, dato inventado del ejemplo"
+ },
+ "floors": [
+  {
+   "id": "L01",
+   "max_travel_m": 18.5
+  }
+ ],
+ "class_b": [
+  {
+   "id": "Sala de grupo electrógeno",
+   "hazard": "ordinary",
+   "rating_b": 20,
+   "travel_m": 12
+  }
+ ]
+}

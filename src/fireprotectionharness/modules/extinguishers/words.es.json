@@ -1,0 +1,33 @@
+{
+ "hazards": {
+  "light": "Riesgo leve",
+  "ordinary": "Riesgo ordinario",
+  "extra": "Riesgo extra"
+ },
+ "dash": "–",
+ "complies": "cumple",
+ "fails": "no cumple",
+ "a_headers": [
+  "Planta",
+  "Riesgo",
+  "Superficie (m²)",
+  "Superficie por extintor (m²)",
+  "Extintores",
+  "Potencial mínimo",
+  "Recorrido máximo (m, medido / límite)"
+ ],
+ "b_headers": [
+  "Punto",
+  "Riesgo",
+  "Recorrido (m)",
+  "Potencial adoptado",
+  "Potencial mínimo",
+  "Veredicto"
+ ],
+ "no_class_b": "El proyecto no declara riesgos de clase B.",
+ "travel_open": "a medir en planos",
+ "travel_note": "El recorrido hasta el extintor más cercano se verifica en los planos de ubicación: donde supere el límite se agregan extintores, aunque la cantidad por superficie ya se cumpla.",
+ "rating_blocker": "el potencial del extintor adoptado es menor que el mínimo de la norma para el riesgo",
+ "travel_blocker": "el recorrido hasta el extintor supera el máximo",
+ "b_blocker": "el potencial de clase B no alcanza para el recorrido declarado"
+}

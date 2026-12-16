@@ -1,0 +1,66 @@
+{
+ "id": "nfpa10-class-b",
+ "title": "NFPA 10 fire extinguisher size and placement for Class B hazards (Table 6.3.1.1)",
+ "source": {
+  "file": "library/standards/NFPA-0010-2026-EN-v0.pdf",
+  "pages": [
+   37
+  ],
+  "clause": "6.3.1.1"
+ },
+ "read_from": "page text of Table 6.3.1.1",
+ "status": "pending review",
+ "keywords": [
+  "extinguisher",
+  "class b",
+  "spill",
+  "nfpa 10"
+ ],
+ "grids": [
+  {
+   "name": "class_b",
+   "columns": [
+    "hazard",
+    "min_rating_b",
+    "max_travel_m"
+   ],
+   "rows": [
+    [
+     "light",
+     5,
+     9.14
+    ],
+    [
+     "light",
+     10,
+     15.25
+    ],
+    [
+     "ordinary",
+     10,
+     9.14
+    ],
+    [
+     "ordinary",
+     20,
+     15.25
+    ],
+    [
+     "extra",
+     40,
+     9.14
+    ],
+    [
+     "extra",
+     80,
+     15.25
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Two or more extinguishers of lower rating do not fulfil the requirement (6.3.1.1.1), except for foam extinguishers (6.3.1.1.1.1).",
+  "Verified on 2026-12-16 against the 2026 edition (EP-004); a licensed professional still approves it."
+ ]
+}
