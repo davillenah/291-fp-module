@@ -1,0 +1,124 @@
+{
+ "id": "nfpa72-ceiling-visual-spacing",
+ "title": "NFPA 72 room spacing for ceiling-mounted visual notification appliances (Table 18.5.5.7.1(b))",
+ "source": {
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   244,
+   245
+  ],
+  "clause": "18.5.5.7.1"
+ },
+ "read_from": "page image for the room sizes and lens heights; the intensity column is cut off on the pages and was read from the Word version of the same file, NFPA-0072-2025-EN-v0.docx, kept by the owner next to the PDF",
+ "status": "pending review",
+ "keywords": [
+  "visual",
+  "strobe",
+  "candela",
+  "ceiling",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "ceiling",
+   "columns": [
+    "max_lens_height_m",
+    "room_side_m",
+    "one_appliance_cd"
+   ],
+   "rows": [
+    [
+     3.0,
+     6.1,
+     15
+    ],
+    [
+     3.0,
+     9.1,
+     30
+    ],
+    [
+     3.0,
+     12.2,
+     60
+    ],
+    [
+     3.0,
+     13.4,
+     75
+    ],
+    [
+     6.1,
+     6.1,
+     30
+    ],
+    [
+     6.1,
+     9.1,
+     45
+    ],
+    [
+     6.1,
+     13.4,
+     75
+    ],
+    [
+     6.1,
+     14.0,
+     80
+    ],
+    [
+     9.1,
+     6.1,
+     55
+    ],
+    [
+     9.1,
+     9.1,
+     75
+    ],
+    [
+     9.1,
+     15.2,
+     95
+    ],
+    [
+     9.1,
+     16.2,
+     110
+    ],
+    [
+     9.1,
+     16.8,
+     115
+    ],
+    [
+     9.1,
+     18.0,
+     135
+    ],
+    [
+     9.1,
+     19.2,
+     150
+    ],
+    [
+     9.1,
+     20.7,
+     177
+    ],
+    [
+     9.1,
+     21.3,
+     185
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "One appliance per room, square rooms.",
+  "A lower mounting of the lens is not precluded.",
+  "Verified on 2026-12-16 (CHG-002); a licensed professional still approves it."
+ ]
+}

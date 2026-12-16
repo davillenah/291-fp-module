@@ -2,11 +2,13 @@
  "id": "nfpa72-sleeping-audibility",
  "title": "NFPA 72 sleeping area audible level",
  "source": {
-  "file": "not read: secondary pages recorded by the source project",
-  "pages": [],
-  "clause": "audible notification in sleeping areas (clause not confirmed)"
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   238
+  ],
+  "clause": "18.4.6.1 and 18.4.6.3"
  },
- "read_from": "a fire department bulletin and an accessibility board overview of an older edition (secondary): at least 15 dB above the average ambient, 5 dB above the maximum ambient or 75 dBA, whichever is greater, at the pillow, with the 520 Hz low-frequency signal",
+ "read_from": "NFPA 72 (2025), 18.4.6.1: at least 15 dB above the average ambient, 5 dB above the maximum sound level lasting at least 60 s, or 75 dBA, whichever is greater, at pillow level; 18.4.6.3: low-frequency signal of 520 Hz +/- 10 %",
  "status": "pending review",
  "keywords": [
   "audibility",
@@ -44,7 +46,8 @@
  ],
  "formulas": [],
  "notes": [
-  "The clause and the page were not confirmed: find them in the standard.",
-  "Measured at pillow height; the greater of the three levels applies."
+  "Measured at pillow level; the greater of the three levels applies.",
+  "The 520 Hz fundamental has a tolerance of +/- 10 % and the appliance must be listed for it (18.4.6.3).",
+  "Verified against the text of the 2025 edition on 2026-12-16 (CHG-002); a licensed professional still approves it."
  ]
 }

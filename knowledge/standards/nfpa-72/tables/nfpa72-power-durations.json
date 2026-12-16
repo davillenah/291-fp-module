@@ -2,11 +2,13 @@
  "id": "nfpa72-power-durations",
  "title": "NFPA 72 standby and alarm durations",
  "source": {
-  "file": "not read: secondary pages recorded by the source project",
-  "pages": [],
-  "clause": "secondary power supply (clause not confirmed)"
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   116
+  ],
+  "clause": "10.6.7.2.1 to 10.6.7.2.4"
  },
- "read_from": "24 h standby followed by 5 min of alarm (15 min for voice systems); older editions 60 h: trade articles and a state specification (secondary)",
+ "read_from": "NFPA 72 (2025), 10.6.7.2: 24 h quiescent load, then 5 min of all evacuation notification appliances; voice/alarm communications 24 h then 15 min at maximum connected load",
  "status": "pending review",
  "keywords": [
   "standby",
@@ -34,17 +36,14 @@
     [
      "alarm_min_voice",
      15.0
-    ],
-    [
-     "older_standby_h",
-     60.0
     ]
    ]
   }
  ],
  "formulas": [],
  "notes": [
-  "The clause and the page were not confirmed: find them in the standard.",
-  "The alarm durations are in minutes."
+  "The alarm durations are in minutes.",
+  "The 60 h of older editions recorded by the source project is not in the 2025 edition and was removed.",
+  "Verified against the text of the 2025 edition on 2026-12-16 (CHG-002); a licensed professional still approves it."
  ]
 }

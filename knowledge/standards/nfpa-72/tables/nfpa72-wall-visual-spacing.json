@@ -1,0 +1,128 @@
+{
+ "id": "nfpa72-wall-visual-spacing",
+ "title": "NFPA 72 room spacing for wall-mounted visual notification appliances (Table 18.5.5.7.1(a))",
+ "source": {
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   244
+  ],
+  "clause": "18.5.5.7.1"
+ },
+ "read_from": "page image for the room size and the one-appliance column; the column of four appliances is cut off on the page and was read from the Word version of the same file, NFPA-0072-2025-EN-v0.docx, kept by the owner next to the PDF",
+ "status": "pending review",
+ "keywords": [
+  "visual",
+  "strobe",
+  "candela",
+  "wall",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "wall",
+   "columns": [
+    "room_side_m",
+    "one_per_room_cd",
+    "four_per_room_cd"
+   ],
+   "rows": [
+    [
+     6.1,
+     15,
+     null
+    ],
+    [
+     8.53,
+     30,
+     null
+    ],
+    [
+     9.14,
+     34,
+     null
+    ],
+    [
+     12.2,
+     60,
+     15
+    ],
+    [
+     13.7,
+     75,
+     19
+    ],
+    [
+     15.2,
+     94,
+     30
+    ],
+    [
+     16.5,
+     110,
+     30
+    ],
+    [
+     16.8,
+     115,
+     30
+    ],
+    [
+     18.3,
+     135,
+     30
+    ],
+    [
+     19.2,
+     150,
+     37
+    ],
+    [
+     20.7,
+     177,
+     43
+    ],
+    [
+     21.3,
+     184,
+     60
+    ],
+    [
+     24.4,
+     240,
+     60
+    ],
+    [
+     27.4,
+     304,
+     95
+    ],
+    [
+     30.5,
+     375,
+     95
+    ],
+    [
+     33.5,
+     455,
+     135
+    ],
+    [
+     36.6,
+     540,
+     135
+    ],
+    [
+     39.6,
+     635,
+     185
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Square rooms: the side is the maximum room size.",
+  "null in the column of four appliances (one per wall) means not allowable (NA).",
+  "Verified on 2026-12-16 (CHG-002); a licensed professional still approves it."
+ ]
+}

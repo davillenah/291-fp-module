@@ -2,11 +2,13 @@
  "id": "nfpa72-smoke-coverage",
  "title": "NFPA 72 smoke detector nominal spacing and maximum distance factor",
  "source": {
-  "file": "not read: secondary pages recorded by the source project",
-  "pages": [],
-  "clause": "spacing of smoke detectors (clause not confirmed)"
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   193
+  ],
+  "clause": "17.7.4.2.3.1"
  },
- "read_from": "nominal spacing 30 ft (9.1 m) and a maximum distance from any point to a detector of 0.7 times the spacing on a smooth flat ceiling (about 900 sq ft per detector): ECMag articles (secondary); the clause numbers quoted by the snippets disagree, the table was not found",
+ "read_from": "NFPA 72 (2025), 17.7.4.2.3.1: on smooth ceilings up to 40 ft (12.2 m), a nominal spacing of 30 ft (9.1 m) with detectors within half the spacing from walls, or every point of the ceiling within 0.7 times the nominal spacing (0.7S)",
  "status": "pending review",
  "keywords": [
   "smoke",
@@ -35,7 +37,8 @@
  ],
  "formulas": [],
  "notes": [
-  "The clause and the page were not confirmed: find them in the standard.",
-  "Radius = max_distance_factor x spacing; area = spacing squared."
+  "Radius = max_distance_factor x spacing; area = spacing squared.",
+  "Valid for smooth ceilings up to 12.2 m high; other spacing is permitted by ceiling height, conditions or response (17.7.4.2.3.3) and the manufacturer's instructions always apply (17.7.4.2.3.2).",
+  "Verified against the text of the 2025 edition on 2026-12-16 (CHG-002); a licensed professional still approves it."
  ]
 }

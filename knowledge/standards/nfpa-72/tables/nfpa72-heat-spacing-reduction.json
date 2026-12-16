@@ -1,0 +1,93 @@
+{
+ "id": "nfpa72-heat-spacing-reduction",
+ "title": "NFPA 72 heat detector spacing reduction based on ceiling height (Table 17.6.3.5.1)",
+ "source": {
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   188
+  ],
+  "clause": "17.6.3.5.1"
+ },
+ "read_from": "page image of Table 17.6.3.5.1",
+ "status": "pending review",
+ "keywords": [
+  "heat",
+  "spacing",
+  "ceiling height",
+  "reduction",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "reduction",
+   "columns": [
+    "above_m",
+    "up_to_m",
+    "factor"
+   ],
+   "rows": [
+    [
+     0,
+     3.0,
+     1.0
+    ],
+    [
+     3.0,
+     3.7,
+     0.91
+    ],
+    [
+     3.7,
+     4.3,
+     0.84
+    ],
+    [
+     4.3,
+     4.9,
+     0.77
+    ],
+    [
+     4.9,
+     5.5,
+     0.71
+    ],
+    [
+     5.5,
+     6.1,
+     0.64
+    ],
+    [
+     6.1,
+     6.7,
+     0.58
+    ],
+    [
+     6.7,
+     7.3,
+     0.52
+    ],
+    [
+     7.3,
+     7.9,
+     0.46
+    ],
+    [
+     7.9,
+     8.5,
+     0.4
+    ],
+    [
+     8.5,
+     9.1,
+     0.34
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Applies to spot-type heat detectors on ceilings 3.0 m to 9.1 m high, before any reduction for beams, joists or slope.",
+  "Not for line-type or pneumatic rate-of-rise detectors that rely on integration (17.6.3.5.2): the manufacturer's instructions apply.",
+  "Verified on 2026-12-16 (CHG-002); a licensed professional still approves it."
+ ]
+}
