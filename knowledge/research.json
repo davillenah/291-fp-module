@@ -200,6 +200,83 @@
    "finding": "Not verified.",
    "status": "not_found",
    "sources": []
+  },
+  {
+   "id": "R-021",
+   "date": "2026-12-16",
+   "topic": "worldwide fire protection practice",
+   "question": "What does worldwide practice (NFPA, EN, ISO, FM Global, Argentine regulation) expect of a fire protection design workflow, compared with this harness?",
+   "finding": "Secondary web sources: design basis and fire risk assessment (NFPA 850), hydraulics, pump, water reserve, clean agent, detection, listing (UL, FM, EN 54), NFPA 25 maintenance, acceptance tests, authority filing; BESS by NFPA 855 and FM Global DS 5-33. Gaps logged as CHG-015 to CHG-024. Clauses and values not verified there: those used here were read from the library standards.",
+   "status": "secondary",
+   "sources": [
+    "web search, secondary sources only"
+   ]
+  },
+  {
+   "id": "R-022",
+   "date": "2026-12-16",
+   "topic": "water supply",
+   "question": "Which tank capacities, filling time and private main sizes apply?",
+   "finding": "NFPA 22 (2023) 4.1.4, 4.1.6, 4.2.1.4 and 5.1.3.1; NFPA 24 (2025) 5.2.1.2 and 7.1.1.1; NFPA 14 (2024) 5.2. Stored in nfpa22-tank-capacity, nfpa24-mains and nfpa14-supply-and-acceptance.",
+   "status": "verified",
+   "sources": [
+    "library/standards/NFPA-0022-2023-EN-v0.pdf",
+    "library/standards/NFPA-0024-2025-EN-v0.pdf",
+    "library/standards/NFPA-0014-2024-EN-v0.pdf"
+   ]
+  },
+  {
+   "id": "R-023",
+   "date": "2026-12-16",
+   "topic": "fire pump assembly",
+   "question": "Which pipe sizes and jockey pump rules does NFPA 20 set?",
+   "finding": "Table 4.28(b), 4.27.1 to 4.27.4, A.4.27.2.2 and A.14.2.6(4) of NFPA 20 (2025). Stored in nfpa20-pump-data and nfpa20-pressure-maintenance.",
+   "status": "verified",
+   "sources": [
+    "library/standards/NFPA-0020-2025-EN-v0.pdf"
+   ]
+  },
+  {
+   "id": "R-024",
+   "date": "2026-12-16",
+   "topic": "acceptance tests",
+   "question": "Which acceptance test values do NFPA 13, 14, 20, 24, 2001 and 72 set?",
+   "finding": "NFPA 13 29.2.1 and 29.2.2; NFPA 14 12.4.1; NFPA 24 10.10.2.1.3 and 10.10.2.2; NFPA 20 14.2.6.3, 14.2.7 and 14.2.11; NFPA 2001 7.4.1, 10.4.14 and 10.5.3; NFPA 72 7.5.6 and 14.4.1. Stored in the *-acceptance tables.",
+   "status": "verified",
+   "sources": [
+    "library/standards/"
+   ]
+  },
+  {
+   "id": "R-025",
+   "date": "2026-12-16",
+   "topic": "inspection, testing and maintenance",
+   "question": "Which minimum frequencies does NFPA 25 (2026) set for water-based systems?",
+   "finding": "Tables 5.1.1.2, 6.1.1.2, 7.1.1.2, 8.1.1.2, 9.1.1.2 and 13.1.1.2, stored in nfpa25-itm.",
+   "status": "verified",
+   "sources": [
+    "library/standards/NFPA-0025-2026-EN-v0.pdf"
+   ]
+  },
+  {
+   "id": "R-026",
+   "date": "2026-12-16",
+   "topic": "listing",
+   "question": "Which equipment must be listed by each standard?",
+   "finding": "NFPA 13 7.1.1.2; NFPA 14 7.1.2, 7.7.1, 7.9.1; NFPA 20 4.7.1, 4.27.2, 4.27.8, 10.1.2.1, 11.2.1; NFPA 24 5.4.2, 6.1.1, 7.1.1; NFPA 2001 4.2.1.1, 5.2.4.1, 5.2.5.1; NFPA 72 10.3.1, 18.3.1. Stored in the *-listing tables.",
+   "status": "verified",
+   "sources": [
+    "library/standards/"
+   ]
+  },
+  {
+   "id": "R-027",
+   "date": "2026-12-16",
+   "topic": "BESS, PV, foam, Argentina, EN",
+   "question": "Are NFPA 11, 16, 850, 855, FM Global data sheets, Decreto 351/79, IRAM and EN 12845/54 in the library?",
+   "finding": "Not in the library on 2026-12-16: CHG-018 to CHG-022 and CHG-024 stay blocked.",
+   "status": "not_found",
+   "sources": []
   }
  ]
 }
