@@ -21,3 +21,6 @@
   room 79.3 kg.
 - Standpipe hydraulics PCI-MC-10 by NFPA 14 (2024), CHG-014; Hazen-Williams moved to `shared/hydraulics.py`. Office example:
   2,850 L/min at 8.32 bar with two standpipes.
+- The owner's NFPA files were restyled (tables fitted to the page, 10.5 pt text, list marks joined to their text, bookmarks)
+  and replace the old Word and PDF; the private library copies were refreshed and the pages cited by the 19 stored
+  NFPA tables were updated to the new PDFs (table captions and clause headings searched, every one found).
