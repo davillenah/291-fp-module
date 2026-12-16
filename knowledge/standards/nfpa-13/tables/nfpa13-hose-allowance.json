@@ -2,13 +2,14 @@
  "id": "nfpa13-hose-allowance",
  "title": "NFPA 13 hose stream allowance and water supply duration (Table 19.2.3.1.2)",
  "source": {
-  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "file": "library/standards/NFPA-0013-2025-EN-v1.pdf",
   "pages": [
-   351
+   203,
+   204
   ],
   "clause": "19.2.3.1.2 and 19.2.3.1.3"
  },
- "read_from": "page text and the Word version of the same file, NFPA-0013-2025-EN-v0.docx, kept by the owner next to the PDF",
+ "read_from": "page text and the Word version of the same file, NFPA-0013-2025-EN-v1.docx, kept by the owner next to the PDF",
  "status": "pending review",
  "keywords": [
   "hose",

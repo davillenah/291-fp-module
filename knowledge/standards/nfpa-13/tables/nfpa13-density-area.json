@@ -2,13 +2,13 @@
  "id": "nfpa13-density-area",
  "title": "NFPA 13 density/area criteria (Table 19.2.3.1.1)",
  "source": {
-  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "file": "library/standards/NFPA-0013-2025-EN-v1.pdf",
   "pages": [
-   351
+   203
   ],
   "clause": "19.2.3.1.1"
  },
- "read_from": "page text for the first column; the column of the 280 m2 design area is cut off on the page and was read from the Word version of the same file, NFPA-0013-2025-EN-v0.docx, kept by the owner next to the PDF",
+ "read_from": "page text for the first column; the column of the 280 m2 design area is cut off on the page and was read from the Word version of the same file, NFPA-0013-2025-EN-v1.docx, kept by the owner next to the PDF",
  "status": "pending review",
  "keywords": [
   "density",

@@ -2,10 +2,10 @@
  "id": "nfpa13-hydraulics",
  "title": "NFPA 13 friction loss formula in SI units and minimum sprinkler pressure",
  "source": {
-  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "file": "library/standards/NFPA-0013-2025-EN-v1.pdf",
   "pages": [
-   581,
-   591
+   354,
+   359
   ],
   "clause": "28.2.2.1.2 and 28.2.4.11.1"
  },

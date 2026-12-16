@@ -2,10 +2,10 @@
  "id": "nfpa13-hazen-williams-c",
  "title": "NFPA 13 Hazen-Williams C values (Table 28.2.4.8.1)",
  "source": {
-  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "file": "library/standards/NFPA-0013-2025-EN-v1.pdf",
   "pages": [
-   589,
-   590
+   358,
+   359
   ],
   "clause": "28.2.4.8.1"
  },

@@ -3,8 +3,8 @@
  "title": "NFPA 13, Standard for the Installation of Sprinkler Systems, 2025 edition (hydraulic design values)",
  "issuer": "NFPA",
  "jurisdiction": "United States",
- "source_file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
- "note": "Extracted on 2026-12-16 for the sprinkler hydraulics (EP-004). Tables the PDF cuts at the right margin were completed from the Word version of the same file, NFPA-0013-2025-EN-v0.docx, kept by the owner next to the PDF.",
+ "source_file": "library/standards/NFPA-0013-2025-EN-v1.pdf",
+ "note": "Extracted on 2026-12-16 for the sprinkler hydraulics (EP-004). Tables the PDF cuts at the right margin were completed from the Word version of the same file, NFPA-0013-2025-EN-v1.docx, kept by the owner next to the PDF.",
  "status": "pending review",
  "pending": [
   {
