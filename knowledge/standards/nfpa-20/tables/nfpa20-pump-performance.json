@@ -1,0 +1,58 @@
+{
+ "id": "nfpa20-pump-performance",
+ "title": "NFPA 20 centrifugal pump performance limits",
+ "source": {
+  "file": "library/standards/NFPA-0020-2025-EN-v0.pdf",
+  "pages": [
+   27,
+   62
+  ],
+  "clause": "4.10.1, 4.10.2, 6.2.1 and 6.2.2"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "fire pump",
+  "shutoff",
+  "churn",
+  "150 percent",
+  "nfpa 20"
+ ],
+ "grids": [
+  {
+   "name": "performance",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "max_demand_to_rated_flow",
+     1.5
+    ],
+    [
+     "min_rated_net_pressure_bar",
+     2.7
+    ],
+    [
+     "overload_flow_ratio",
+     1.5
+    ],
+    [
+     "min_head_ratio_at_overload",
+     0.65
+    ],
+    [
+     "max_shutoff_head_ratio",
+     1.4
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Pumps furnish not less than 150 percent of rated capacity at not less than 65 percent of total rated head (6.2.1).",
+  "The shutoff head does not exceed 140 percent of rated head (6.2.2).",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

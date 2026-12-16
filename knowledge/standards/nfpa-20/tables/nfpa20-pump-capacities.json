@@ -1,0 +1,122 @@
+{
+ "id": "nfpa20-pump-capacities",
+ "title": "NFPA 20 centrifugal fire pump capacities (Table 4.10.2)",
+ "source": {
+  "file": "library/standards/NFPA-0020-2025-EN-v0.pdf",
+  "pages": [
+   27,
+   28
+  ],
+  "clause": "4.10.1, 4.10.2 and 4.10.3"
+ },
+ "read_from": "page text of Table 4.10.2, which continues on page 28",
+ "status": "pending review",
+ "keywords": [
+  "fire pump",
+  "capacity",
+  "rated flow",
+  "nfpa 20"
+ ],
+ "grids": [
+  {
+   "name": "capacities",
+   "columns": [
+    "gpm",
+    "l_min"
+   ],
+   "rows": [
+    [
+     25,
+     95
+    ],
+    [
+     50,
+     189
+    ],
+    [
+     100,
+     379
+    ],
+    [
+     150,
+     568
+    ],
+    [
+     200,
+     757
+    ],
+    [
+     250,
+     946
+    ],
+    [
+     300,
+     1136
+    ],
+    [
+     400,
+     1514
+    ],
+    [
+     450,
+     1703
+    ],
+    [
+     500,
+     1892
+    ],
+    [
+     750,
+     2839
+    ],
+    [
+     1000,
+     3785
+    ],
+    [
+     1250,
+     4731
+    ],
+    [
+     1500,
+     5677
+    ],
+    [
+     2000,
+     7570
+    ],
+    [
+     2500,
+     9462
+    ],
+    [
+     3000,
+     11355
+    ],
+    [
+     3500,
+     13247
+    ],
+    [
+     4000,
+     15140
+    ],
+    [
+     4500,
+     17032
+    ],
+    [
+     5000,
+     18925
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The greatest single demand of a system connected to the pump shall not exceed 150 percent of the rated capacity (4.10.1).",
+  "Rated net pressure of 2.7 bar or more (4.10.2).",
+  "Above 18,925 L/min the pump is reviewed individually (4.10.3).",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

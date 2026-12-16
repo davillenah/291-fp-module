@@ -1,0 +1,55 @@
+{
+ "title": "Inputs of fire-pump",
+ "type": "object",
+ "properties": {
+  "discharge_losses_bar": {
+   "type": "number"
+  },
+  "serves_inside_hose": {
+   "type": "boolean"
+  },
+  "suction": {
+   "type": "object",
+   "properties": {
+    "max_bar": {
+     "type": "number"
+    },
+    "min_bar": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "max_bar",
+    "min_bar",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "system_rating": {
+   "type": "object",
+   "properties": {
+    "bar": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "bar",
+    "source"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "discharge_losses_bar",
+  "serves_inside_hose",
+  "suction",
+  "system_rating"
+ ],
+ "additionalProperties": false
+}

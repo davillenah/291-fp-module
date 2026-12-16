@@ -1,0 +1,9 @@
+{
+ "with_hose": "La bomba abastece también las mangueras interiores.",
+ "without_hose": "Las mangueras interiores no se abastecen con la bomba.",
+ "selection": "Se adopta la capacidad normalizada de **{rated} L/min**: la demanda es el {ratio} % de ella, y a ese caudal una bomba listada garantiza al menos el {fraction} % de su presión neta nominal. La presión neta nominal mínima resulta **{pressure} bar**.",
+ "none_fits": "Ninguna capacidad normalizada de la tabla cubre la demanda: corresponde una revisión individual de la autoridad o del laboratorio que lista la bomba, o varias bombas.",
+ "shutoff_ok": "Con la bomba a caudal nulo, la presión en el sistema llega a lo sumo a {churn} bar, dentro de los {rating} bar de sus componentes ({source}).",
+ "shutoff_fails": "Con la bomba a caudal nulo, la presión en el sistema puede llegar a {churn} bar y supera los {rating} bar de sus componentes ({source}): hace falta una válvula de alivio, componentes de mayor presión o un variador de velocidad.",
+ "shutoff_blocker": "la presión a caudal nulo de la bomba supera la presión nominal de los componentes del sistema"
+}

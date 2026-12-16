@@ -13,3 +13,5 @@
 - First suppression memo PCI-MC-06, sprinkler hydraulics by the density/area method of NFPA 13 (2025), with its tables
   stored with file and page (EP-004, CHG-010). In the office example: 1,344 L/min at 4.27 bar, 2,294 L/min total for
   60 min (137.6 m3), supply margin 1.45 bar.
+- Fire pump selection PCI-MC-07 by NFPA 20 (2025), fed by the sprinkler demand (CHG-011). Office example: 1,136 L/min
+  rated, 5.79 bar minimum rated net pressure, shutoff 8.71 bar within the 12.1 bar rating.

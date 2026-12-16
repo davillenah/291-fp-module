@@ -1,0 +1,14 @@
+{
+  "id": "fire-pump",
+  "version": "1.0.0",
+  "title": "Fire pump selection (PCI-MC-07)",
+  "question": "Which rated flow and net pressure does the fire pump need for the sprinkler demand, and does the system stand its shutoff pressure?",
+  "entry_point": "fireprotectionharness.modules.fire_pump.module:FirePumpModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["07_Bomba_de_Incendio", "PCI-MC-07_Seleccion_de_Bomba"],
+    "en": ["07_Fire_Pump", "FP-MC-07_Fire_Pump_Selection"]
+  },
+  "requires": ["sprinklers.demand", "water.demand"],
+  "publishes": ["pump.selection"]
+}

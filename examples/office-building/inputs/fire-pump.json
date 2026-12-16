@@ -1,0 +1,13 @@
+{
+ "suction": {
+  "min_bar": 0.2,
+  "max_bar": 0.6,
+  "source": "cisterna inventada del ejemplo, nivel mínimo y máximo"
+ },
+ "discharge_losses_bar": 0.3,
+ "serves_inside_hose": true,
+ "system_rating": {
+  "bar": 12.1,
+  "source": "componentes listados para 175 psi, dato inventado del ejemplo"
+ }
+}

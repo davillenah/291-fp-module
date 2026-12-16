@@ -48,7 +48,7 @@ class SprinklerHydraulicsModule(Module):
         return [Output("sprinklers.demand", dict(flow_l_min=r["path"]["flow_l_min"], pressure_bar=r["path"]["pressure_bar"],
                                                  operating=r["path"]["operating"]), "-", "calculated"),
                 Output("water.demand", dict(flow_l_min=r["demand_l_min"], duration_min=r["duration_min"],
-                                            volume_m3=r["volume_m3"]), "-", "calculated")]
+                                            volume_m3=r["volume_m3"], inside_hose_l_min=p.inside_hose_l_min), "-", "calculated")]
 
     def markers(self, p, r):
         w, remote = words(), r["remote"]

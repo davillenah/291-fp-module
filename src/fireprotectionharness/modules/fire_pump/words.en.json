@@ -1,0 +1,9 @@
+{
+ "with_hose": "The pump also supplies the inside hose.",
+ "without_hose": "The inside hose is not supplied by the pump.",
+ "selection": "The standard capacity of **{rated} L/min** is adopted: the demand is {ratio} % of it, and at that flow a listed pump guarantees at least {fraction} % of its rated net pressure. The minimum rated net pressure is **{pressure} bar**.",
+ "none_fits": "No standard capacity of the table covers the demand: the pump needs an individual review by the authority or the listing laboratory, or several pumps.",
+ "shutoff_ok": "With the pump at zero flow, the pressure in the system reaches at most {churn} bar, within the {rating} bar of its components ({source}).",
+ "shutoff_fails": "With the pump at zero flow, the pressure in the system may reach {churn} bar and exceeds the {rating} bar of its components ({source}): a relief valve, higher rated components or a variable speed drive is needed.",
+ "shutoff_blocker": "the shutoff pressure of the pump exceeds the pressure rating of the system components"
+}

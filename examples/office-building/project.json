@@ -9,7 +9,8 @@
   "loop-and-battery",
   "audibility",
   "cause-and-effect",
-  "sprinkler-hydraulics"
+  "sprinkler-hydraulics",
+  "fire-pump"
  ],
  "publish": {},
  "synthetic_data": true
