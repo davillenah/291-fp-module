@@ -12,7 +12,8 @@
   "sprinkler-hydraulics",
   "fire-pump",
   "extinguishers",
-  "clean-agent"
+  "clean-agent",
+  "standpipe"
  ],
  "publish": {},
  "synthetic_data": true

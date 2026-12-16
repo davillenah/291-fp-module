@@ -1,0 +1,21 @@
+{
+ "sprinklered": "The building is sprinklered throughout according to NFPA 13.",
+ "not_sprinklered": "The building is not sprinklered throughout according to NFPA 13.",
+ "headers": [
+  "Segment",
+  "Flow (L/min)",
+  "Internal diameter (mm)",
+  "C",
+  "Length with fittings (m)",
+  "Loss (bar/100 m)",
+  "Friction (bar)",
+  "Elevation (bar)",
+  "Upstream pressure (bar)",
+  "Joins at the node"
+ ],
+ "adds": {
+  "none": "–",
+  "second_outlet": "second outlet",
+  "standpipe": "another standpipe"
+ }
+}

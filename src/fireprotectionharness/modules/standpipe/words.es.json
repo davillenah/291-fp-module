@@ -1,0 +1,21 @@
+{
+ "sprinklered": "El edificio está totalmente protegido con rociadores según NFPA 13.",
+ "not_sprinklered": "El edificio no está totalmente protegido con rociadores según NFPA 13.",
+ "headers": [
+  "Tramo",
+  "Caudal (L/min)",
+  "Diámetro interior (mm)",
+  "C",
+  "Longitud con accesorios (m)",
+  "Pérdida (bar/100 m)",
+  "Fricción (bar)",
+  "Desnivel (bar)",
+  "Presión aguas arriba (bar)",
+  "Se suma en el nodo"
+ ],
+ "adds": {
+  "none": "–",
+  "second_outlet": "segunda boca",
+  "standpipe": "otra columna"
+ }
+}

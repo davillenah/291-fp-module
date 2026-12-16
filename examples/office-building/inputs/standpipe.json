@@ -1,0 +1,37 @@
+{
+ "sprinklered": true,
+ "floor_area_m2": 418,
+ "hose_valve": {
+  "loss_bar": 0.3,
+  "source": "dato inventado del fabricante del ejemplo"
+ },
+ "critical_path": [
+  {
+   "id": "B2-B1",
+   "length_m": 3.5,
+   "equivalent_length_m": 0,
+   "internal_diameter_mm": 102.3,
+   "pipe": "black_steel_wet",
+   "rise_m": 3.5,
+   "adds": "second_outlet"
+  },
+  {
+   "id": "B1-PB",
+   "length_m": 4.0,
+   "equivalent_length_m": 3.0,
+   "internal_diameter_mm": 102.3,
+   "pipe": "black_steel_wet",
+   "rise_m": 4.0,
+   "adds": "standpipe"
+  },
+  {
+   "id": "PB-ALIM",
+   "length_m": 25.0,
+   "equivalent_length_m": 8.0,
+   "internal_diameter_mm": 154.1,
+   "pipe": "black_steel_wet",
+   "rise_m": 1.0,
+   "adds": "none"
+  }
+ ]
+}

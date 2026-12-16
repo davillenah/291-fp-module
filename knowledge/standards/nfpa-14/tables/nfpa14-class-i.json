@@ -1,0 +1,72 @@
+{
+ "id": "nfpa14-class-i",
+ "title": "NFPA 14 Class I and III standpipe flow and pressure",
+ "source": {
+  "file": "library/standards/NFPA-0014-2024-EN-v0.pdf",
+  "pages": [
+   62,
+   67
+  ],
+  "clause": "10.2.6.1, 10.6.1.1.1, 10.6.1.1.4, 10.6.1.1.4.1 and 10.6.1.1.6"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "standpipe",
+  "class i",
+  "hose connection",
+  "flow",
+  "pressure",
+  "nfpa 14"
+ ],
+ "grids": [
+  {
+   "name": "class_i",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "outlet_flow_l_min",
+     950
+    ],
+    [
+     "remote_outlets",
+     2
+    ],
+    [
+     "min_outlet_pressure_bar",
+     6.9
+    ],
+    [
+     "additional_standpipe_l_min",
+     950
+    ],
+    [
+     "large_floor_area_m2",
+     7430
+    ],
+    [
+     "second_standpipe_large_unsprinklered_l_min",
+     1900
+    ],
+    [
+     "max_flow_sprinklered_l_min",
+     3800
+    ],
+    [
+     "max_flow_unsprinklered_l_min",
+     4750
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "250 gpm (950 L/min) through each of the two hydraulically most remote 65 mm hose connections of the most remote standpipe (10.6.1.1.1), at 6.9 bar residual at the most remote 65 mm outlet (10.2.6.1).",
+  "Each additional standpipe adds 950 L/min; above 7430 m2 per floor in a building not sprinklered throughout, the second standpipe adds 1900 L/min (10.6.1.1.4.1).",
+  "The total does not exceed 3800 L/min if sprinklered throughout, 4750 L/min otherwise (10.6.1.1.6).",
+  "Verified on 2026-12-16 against the 2024 edition (EP-004); a licensed professional still approves it."
+ ]
+}

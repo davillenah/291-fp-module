@@ -1,0 +1,14 @@
+{
+  "id": "standpipe",
+  "version": "1.0.0",
+  "title": "Standpipe hydraulics, Class I (PCI-MC-10)",
+  "question": "Which flow and pressure does the Class I standpipe system need at its supply?",
+  "entry_point": "fireprotectionharness.modules.standpipe.module:StandpipeModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["10_Columnas_Humedas", "PCI-MC-10_Calculo_Hidraulico_de_Columnas"],
+    "en": ["10_Standpipes", "FP-MC-10_Standpipe_Hydraulic_Calculation"]
+  },
+  "requires": [],
+  "publishes": ["standpipe.demand"]
+}

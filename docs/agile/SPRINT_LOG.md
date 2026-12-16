@@ -19,3 +19,5 @@
   room with 20-B at 12 m.
 - Clean agent PCI-MC-09 by NFPA 2001 (2025), CHG-013. Office example: server room 120.0 kg at 5.40 % (5.63 % at 30 C), electrical
   room 79.3 kg.
+- Standpipe hydraulics PCI-MC-10 by NFPA 14 (2024), CHG-014; Hazen-Williams moved to `shared/hydraulics.py`. Office example:
+  2,850 L/min at 8.32 bar with two standpipes.

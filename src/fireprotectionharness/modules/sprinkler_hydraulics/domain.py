@@ -1,12 +1,7 @@
 """Hydraulics of the critical path by the density/area method. Pure functions: numbers in, numbers out."""
 import math
 
-WATER_BAR_PER_M = 1000 * 9.80665 / 1e5  # pressure of a metre of water column
-
-
-def friction_bar_per_m(flow_l_min, c, diameter_mm, constant):
-    """Hazen-Williams in SI units: constant * Q^1.85 / (C^1.85 * d^4.87)."""
-    return constant * flow_l_min ** 1.85 / (c ** 1.85 * diameter_mm ** 4.87)
+from fireprotectionharness.shared.hydraulics import WATER_BAR_PER_M, friction_bar_per_m, velocity_m_s
 
 
 def remote_sprinkler(density_mm_min, coverage_m2, k_factor, min_pressure_bar):
@@ -27,7 +22,7 @@ def critical_path(segments, remote, k_factor, c_values, constant):
         elevation = s.rise_m * WATER_BAR_PER_M
         upstream = pressure + friction + elevation
         added = s.sprinklers * k_factor * math.sqrt(upstream)
-        velocity = flow / 60000 / (math.pi * (s.diameter_mm / 1000) ** 2 / 4)
+        velocity = velocity_m_s(flow, s.diameter_mm)
         rows.append(dict(id=s.id, flow_l_min=flow, c=c, diameter_mm=s.diameter_mm,
                          length_m=s.length_m + s.equivalent_length_m, friction_bar_per_m=per_m, friction_bar=friction,
                          elevation_bar=elevation, pressure_in_bar=pressure, pressure_out_bar=upstream,

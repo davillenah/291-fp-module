@@ -1,0 +1,15 @@
+{
+ "id": "nfpa-14",
+ "title": "NFPA 14, Standard for the Installation of Standpipe and Hose Systems, 2024 edition (Class I flows and pressures)",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/NFPA-0014-2024-EN-v0.pdf",
+ "note": "Extracted on 2026-12-16 for the standpipe memo (EP-004).",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Horizontal standpipes with three or more connections (10.6.1.1.3, 750 gpm), Class II flows, maximum pressures and pressure-regulating devices (10.2), hose valve losses of Table 11.3.1.3, locations of hose connections (Chapter 7): not stored.",
+   "pages": []
+  }
+ ]
+}

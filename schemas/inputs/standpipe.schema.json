@@ -1,0 +1,74 @@
+{
+ "title": "Inputs of standpipe",
+ "type": "object",
+ "properties": {
+  "critical_path": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "adds": {
+      "type": "string"
+     },
+     "equivalent_length_m": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "internal_diameter_mm": {
+      "type": "number"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "pipe": {
+      "type": "string"
+     },
+     "rise_m": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "adds",
+     "equivalent_length_m",
+     "id",
+     "internal_diameter_mm",
+     "length_m",
+     "pipe",
+     "rise_m"
+    ]
+   }
+  },
+  "floor_area_m2": {
+   "type": "number"
+  },
+  "hose_valve": {
+   "type": "object",
+   "properties": {
+    "loss_bar": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "loss_bar",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "sprinklered": {
+   "type": "boolean"
+  }
+ },
+ "required": [
+  "critical_path",
+  "floor_area_m2",
+  "hose_valve",
+  "sprinklered"
+ ],
+ "additionalProperties": false
+}

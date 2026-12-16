@@ -9,7 +9,7 @@ from fireprotectionharness.core.errors import KnowledgeError
 from fireprotectionharness.knowledge.standards import Standards
 
 STANDARDS_ROOT = Path(__file__).resolve().parents[3] / "knowledge" / "standards"
-USED = ("nfpa-72", "nfpa-13", "nfpa-20", "nfpa-10", "nfpa-2001", "bs-5839-1", "fire-alarm-practice")
+USED = ("nfpa-72", "nfpa-13", "nfpa-20", "nfpa-10", "nfpa-2001", "nfpa-14", "bs-5839-1", "fire-alarm-practice")
 
 
 class NormTables:
