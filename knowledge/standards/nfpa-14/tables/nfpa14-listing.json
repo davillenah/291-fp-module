@@ -1,0 +1,53 @@
+{
+ "id": "nfpa14-listing",
+ "title": "NFPA 14 components that are listed",
+ "source": {
+  "file": "library/standards/NFPA-0014-2024-EN-v0.pdf",
+  "pages": [
+   19,
+   27
+  ],
+  "clause": "7.1.2, 7.7.1 and 7.9.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "listing",
+  "listed",
+  "hose valve",
+  "standpipe",
+  "nfpa 14"
+ ],
+ "grids": [
+  {
+   "name": "listing",
+   "columns": [
+    "kind",
+    "requirement",
+    "clause"
+   ],
+   "rows": [
+    [
+     "hose_valve",
+     "listed to UL 668",
+     "7.7.1"
+    ],
+    [
+     "fire_department_connection",
+     "listed",
+     "7.9.1"
+    ],
+    [
+     "control_valve",
+     "listed",
+     "7.1.2"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "All devices and materials used in standpipe systems are listed, except as permitted (7.1.2); hose valves to UL 668 (7.7.1); fire department connections are listed (7.9.1).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

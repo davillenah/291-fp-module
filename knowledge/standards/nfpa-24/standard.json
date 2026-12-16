@@ -1,0 +1,15 @@
+{
+ "id": "nfpa-24",
+ "title": "NFPA 24, Standard for the Installation of Private Fire Service Mains and Their Appurtenances, 2025 edition",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/NFPA-0024-2025-EN-v0.pdf",
+ "note": "Extracted on 2026-12-16 for the water supply and acceptance memos (CHG-015, CHG-017).",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Pipe materials, joints, restraint and burial depth (chapter 10), hydrant spacing (set by the authority): not stored.",
+   "pages": []
+  }
+ ]
+}

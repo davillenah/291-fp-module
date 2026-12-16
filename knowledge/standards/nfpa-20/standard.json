@@ -4,11 +4,11 @@
  "issuer": "NFPA",
  "jurisdiction": "United States",
  "source_file": "library/standards/NFPA-0020-2025-EN-v0.pdf",
- "note": "Extracted on 2026-12-16 for the fire pump selection (EP-004).",
+ "note": "Extracted on 2026-12-16 for the fire pump selection (EP-004). Pipe sizes, jockey pump and acceptance test added on 2026-12-16 (CHG-011, CHG-017).",
  "status": "pending review",
  "pending": [
   {
-   "content": "Suction pipe sizes and velocities (4.16), positive displacement and vertical turbine pumps, drivers (chapters 9 to 12), acceptance test (chapter 14): not stored.",
+   "content": "Suction pipe arrangement (4.16), positive displacement and vertical turbine pumps, driver and controller selection (chapters 9 to 12): not stored; the manufacturer selects the driver for the certified curve.",
    "pages": []
   }
  ]

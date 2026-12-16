@@ -1,0 +1,18 @@
+{
+ "reserve_headers": ["Demand", "Flow (L/min)", "Duration (min)", "Volume (m³)"],
+ "demands": {"sprinklers": "Sprinklers with hoses (NFPA 13)", "standpipes": "Standpipes (NFPA 14)"},
+ "declared": "The project declares a tank of {capacity} m³ net capacity.",
+ "standard": "The project does not declare the tank capacity: the smallest standard size that suffices is adopted.",
+ "no_standard": "none of the table suffices",
+ "tank_ok": "A tank of **{adopted} m³** net capacity is adopted, not less than the {net} m³ needed.",
+ "tank_short": "The adopted net capacity ({adopted} m³) is less than the {net} m³ needed: the tank does not suffice.",
+ "fill_ok": "The source fills the needed volume in {hours} h, within the {limit} h the standard allows.",
+ "fill_slow": "The source takes {hours} h to fill the needed volume, beyond the {limit} h the standard allows: a larger filling source is needed.",
+ "no_main": "The project has no private main: the supply reaches the base of the systems directly.",
+ "main": "Private main of {nominal} mm nominal size (internal diameter {diameter} mm, C = {c}) with {length} m length including fittings, at {flow} L/min: friction {friction} bar, elevation {elevation} bar, total loss **{loss} bar**, velocity {velocity} m/s.",
+ "hydrant_ok": "As it supplies hydrants, its nominal size is not less than {minimum} mm.",
+ "hydrant_small": "It supplies hydrants and its nominal size is less than the {minimum} mm required.",
+ "tank_blocker": "the net capacity of the tank is less than the reserve needed",
+ "fill_blocker": "the filling source does not refill the reserve within the time NFPA 22 allows",
+ "hydrant_blocker": "the private main that supplies hydrants is smaller than the minimum size of NFPA 24"
+}

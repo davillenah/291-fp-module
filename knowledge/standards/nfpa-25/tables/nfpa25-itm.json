@@ -1,0 +1,1002 @@
+{
+ "id": "nfpa25-itm",
+ "title": "NFPA 25 minimum frequencies of inspection, testing and maintenance",
+ "source": {
+  "file": "library/standards/NFPA-0025-2026-EN-v0.pdf",
+  "pages": [
+   23,
+   24,
+   35,
+   36,
+   42,
+   47,
+   48,
+   67,
+   68,
+   120,
+   121,
+   122
+  ],
+  "clause": "Tables 5.1.1.2, 6.1.1.2, 7.1.1.2, 8.1.1.2, 9.1.1.2 and 13.1.1.2"
+ },
+ "read_from": "table extraction of the pages (PyMuPDF); the sprinkler rows of page 23 checked against the page image",
+ "status": "pending review",
+ "keywords": [
+  "inspection",
+  "testing",
+  "maintenance",
+  "itm",
+  "frequency",
+  "nfpa 25"
+ ],
+ "grids": [
+  {
+   "name": "sprinklers",
+   "columns": [
+    "activity",
+    "item",
+    "frequency",
+    "clause",
+    "applies"
+   ],
+   "rows": [
+    [
+     "inspection",
+     "Hangers, braces and supports",
+     "Annually",
+     "5.2.3",
+     "all"
+    ],
+    [
+     "inspection",
+     "Hydraulic design information sign",
+     "Annually",
+     "5.2.5",
+     "all"
+    ],
+    [
+     "inspection",
+     "Information signs",
+     "Annually",
+     "5.2.7, 5.2.8",
+     "all"
+    ],
+    [
+     "inspection",
+     "Pipe and fittings",
+     "Annually",
+     "5.2.2",
+     "all"
+    ],
+    [
+     "inspection",
+     "Sprinklers",
+     "Annually",
+     "5.2.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Sprinklers (spare)",
+     "Annually",
+     "5.2.1.4",
+     "all"
+    ],
+    [
+     "inspection",
+     "Sprinkler guards",
+     "Annually",
+     "5.2.1.1.7",
+     "all"
+    ],
+    [
+     "test",
+     "Antifreeze solution",
+     "Annually",
+     "5.3.4",
+     "antifreeze"
+    ],
+    [
+     "test",
+     "Sprinklers (all)",
+     "At 50 years and every 10 years thereafter",
+     "5.3.1",
+     "all"
+    ],
+    [
+     "test",
+     "Sprinklers (all), from 75 years",
+     "At 75 years and every 5 years thereafter",
+     "5.3.1",
+     "all"
+    ],
+    [
+     "test",
+     "Sprinklers (dry)",
+     "At 20 years and every 10 years thereafter",
+     "5.3.1",
+     "dry"
+    ],
+    [
+     "test",
+     "Sprinklers (extra-high or greater temperature solder type)",
+     "Every 5 years",
+     "5.3.1",
+     "extra_high_solder"
+    ],
+    [
+     "test",
+     "Sprinklers (fast-response, except ESFR and CMSA)",
+     "At 25 years and every 10 years thereafter",
+     "5.3.1",
+     "fast_response"
+    ],
+    [
+     "test",
+     "Sprinklers (ESFR and CMSA with fast-response elements)",
+     "At 20 years and every 10 years thereafter",
+     "5.3.1",
+     "esfr"
+    ],
+    [
+     "test",
+     "Sprinklers (harsh environments)",
+     "Every 5 years",
+     "5.3.1",
+     "harsh"
+    ],
+    [
+     "maintenance",
+     "Sprinklers protecting commercial cooking equipment",
+     "Annually",
+     "5.4.1.8",
+     "cooking"
+    ]
+   ]
+  },
+  {
+   "name": "standpipes",
+   "columns": [
+    "activity",
+    "item",
+    "frequency",
+    "clause",
+    "applies"
+   ],
+   "rows": [
+    [
+     "inspection",
+     "Cabinet",
+     "Annually",
+     "6.2.9",
+     "all"
+    ],
+    [
+     "inspection",
+     "Hose",
+     "Annually",
+     "6.2.6",
+     "hose"
+    ],
+    [
+     "inspection",
+     "Hose nozzle",
+     "Annually and after each use",
+     "6.2.7",
+     "hose"
+    ],
+    [
+     "inspection",
+     "Hose storage device",
+     "Annually",
+     "6.2.8",
+     "hose"
+    ],
+    [
+     "inspection",
+     "Hydraulic design information sign",
+     "Annually",
+     "6.2.2",
+     "all"
+    ],
+    [
+     "inspection",
+     "Piping",
+     "Annually",
+     "6.2.4",
+     "all"
+    ],
+    [
+     "test",
+     "Flow test",
+     "Every 5 years",
+     "6.3.1",
+     "all"
+    ],
+    [
+     "test",
+     "Hydrostatic test (manual and semiautomatic dry standpipes)",
+     "Every 5 years",
+     "6.3.2",
+     "dry"
+    ]
+   ]
+  },
+  {
+   "name": "private_mains",
+   "columns": [
+    "activity",
+    "item",
+    "frequency",
+    "clause",
+    "applies"
+   ],
+   "rows": [
+    [
+     "inspection",
+     "Hose houses",
+     "Quarterly",
+     "7.2.2.8",
+     "all"
+    ],
+    [
+     "inspection",
+     "Hydrants (dry barrel and wall)",
+     "Annually and after each operation",
+     "7.2.2.4",
+     "all"
+    ],
+    [
+     "inspection",
+     "Mainline strainers",
+     "Annually and after each significant flow",
+     "7.2.2.3",
+     "all"
+    ],
+    [
+     "inspection",
+     "Monitor nozzles",
+     "Semiannually",
+     "7.2.2.7",
+     "all"
+    ],
+    [
+     "inspection",
+     "Pipe and fittings (exposed)",
+     "Annually",
+     "7.2.2.1",
+     "all"
+    ],
+    [
+     "test",
+     "Hydrants (flow test)",
+     "Annually",
+     "7.3.2, 7.2.2.6.5",
+     "all"
+    ],
+    [
+     "test",
+     "Monitor nozzles (flow test, range, operation)",
+     "Annually",
+     "7.3.3",
+     "all"
+    ],
+    [
+     "test",
+     "Piping, exposed and underground (flow test)",
+     "Every 5 years",
+     "7.3.1",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Hydrants",
+     "Annually",
+     "7.4.2",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Monitor nozzles",
+     "Annually",
+     "7.4.3",
+     "all"
+    ]
+   ]
+  },
+  {
+   "name": "fire_pump",
+   "columns": [
+    "activity",
+    "item",
+    "frequency",
+    "clause",
+    "applies"
+   ],
+   "rows": [
+    [
+     "inspection",
+     "Alignment",
+     "Annually",
+     "8.3.6.4",
+     "all"
+    ],
+    [
+     "inspection",
+     "Cable and wire insulation",
+     "Annually",
+     "8.1.1.2.5",
+     "all"
+    ],
+    [
+     "inspection",
+     "Diesel engine system",
+     "Weekly",
+     "8.2.2(4)",
+     "diesel"
+    ],
+    [
+     "inspection",
+     "Electric system",
+     "Weekly",
+     "8.2.2(3)",
+     "electric"
+    ],
+    [
+     "inspection",
+     "Engine crankcase breather",
+     "Quarterly",
+     "8.1.1.2.12",
+     "diesel"
+    ],
+    [
+     "inspection",
+     "Exhaust system, drain condensate trap and silencers",
+     "Annually",
+     "8.1.1.2.13",
+     "diesel"
+    ],
+    [
+     "inspection",
+     "Flexible hoses and connections",
+     "Annually",
+     "8.1.1.2.11",
+     "all"
+    ],
+    [
+     "inspection",
+     "Fuel tank vents and overflow",
+     "Annually",
+     "8.1.1.2.10",
+     "diesel"
+    ],
+    [
+     "inspection",
+     "Plumbing parts inside and outside of panels",
+     "Annually",
+     "8.1.1.2.6",
+     "all"
+    ],
+    [
+     "inspection",
+     "Printed circuit board corrosion",
+     "Annually",
+     "8.1.1.2.4",
+     "all"
+    ],
+    [
+     "inspection",
+     "Pump",
+     "Weekly",
+     "8.2.2(2)",
+     "all"
+    ],
+    [
+     "inspection",
+     "Pump house or room",
+     "Weekly",
+     "8.2.2(1)",
+     "all"
+    ],
+    [
+     "inspection",
+     "Shaft movement or endplay while running",
+     "Annually",
+     "8.1.1.2.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Suction screens",
+     "Annually",
+     "8.3.3.16",
+     "all"
+    ],
+    [
+     "test",
+     "Diesel engine-driven fire pump (no flow)",
+     "Weekly",
+     "8.3.1.1",
+     "diesel"
+    ],
+    [
+     "test",
+     "Diesel fuel testing",
+     "Annually",
+     "8.3.4.1",
+     "diesel"
+    ],
+    [
+     "test",
+     "Electric motor-driven fire pump (no flow)",
+     "Weekly/monthly",
+     "8.3.1.2",
+     "electric"
+    ],
+    [
+     "test",
+     "Electronic control module (ECM)",
+     "Annually",
+     "8.3.3.17",
+     "diesel"
+    ],
+    [
+     "test",
+     "Fire pump alarm signals",
+     "Annually",
+     "8.3.3.14",
+     "all"
+    ],
+    [
+     "test",
+     "Flow meters",
+     "Annually",
+     "8.3.3.5.3",
+     "all"
+    ],
+    [
+     "test",
+     "Fuel tank float switch and interstitial space supervisory signal",
+     "Quarterly",
+     "8.1.1.2.7",
+     "diesel"
+    ],
+    [
+     "test",
+     "Gauges, transducers and other devices used for testing",
+     "Annually",
+     "8.3.3.5.2",
+     "all"
+    ],
+    [
+     "test",
+     "Main pressure relief valve",
+     "Annually",
+     "8.3.3.12, 13.5.6.2.3",
+     "all"
+    ],
+    [
+     "test",
+     "Pump performance (flow)",
+     "Annually",
+     "8.3.3, 8.3.5",
+     "all"
+    ],
+    [
+     "test",
+     "High cooling water temperature supervisory signal",
+     "Annually",
+     "8.1.1.2.8",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Batteries",
+     "Annually",
+     "8.1.1.2.15",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Circulating water filter",
+     "Annually",
+     "8.1.1.2.22",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Control and power wiring connections",
+     "Annually",
+     "8.1.1.2.16",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Controller and all other components of the pump assembly",
+     "Per manufacturer",
+     "8.5",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Electric motor and power system",
+     "Per manufacturer",
+     "8.5",
+     "electric"
+    ],
+    [
+     "maintenance",
+     "Diesel engine system",
+     "Per manufacturer",
+     "8.5",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Electrical connections",
+     "Annually",
+     "8.1.1.2.2",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Engine lubricating oil",
+     "50 operating hours or annually",
+     "8.1.1.2.17",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Engine oil filter",
+     "50 operating hours or annually",
+     "8.1.1.2.18",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Fuel filter",
+     "50 operating hours or annually",
+     "8.1.1.2.19",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Fuel tank, check for water and foreign materials",
+     "Annually",
+     "8.1.1.2.9",
+     "diesel"
+    ],
+    [
+     "maintenance",
+     "Power transmission components with elastomeric materials",
+     "5 years or per manufacturer",
+     "8.1.1.2.24",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Pressure gauges and sensors",
+     "Annually",
+     "8.1.1.2.23",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Pump and motor bearings and coupling",
+     "Annually or as required",
+     "8.1.1.2.3",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Sacrificial anode",
+     "Annually",
+     "8.1.1.2.21",
+     "diesel"
+    ]
+   ]
+  },
+  {
+   "name": "water_tank",
+   "columns": [
+    "activity",
+    "item",
+    "frequency",
+    "clause",
+    "applies"
+   ],
+   "rows": [
+    [
+     "inspection",
+     "Catwalks and ladders",
+     "Quarterly",
+     "9.2.4.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Expansion joints",
+     "Annually",
+     "9.2.4.3",
+     "all"
+    ],
+    [
+     "inspection",
+     "Foundation",
+     "Quarterly",
+     "9.2.4.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Hoops and grillage",
+     "Annually",
+     "9.2.4.4",
+     "wood"
+    ],
+    [
+     "inspection",
+     "Interior, steel tanks without corrosion protection",
+     "Every 3 years",
+     "9.2.5.1.1",
+     "unprotected_steel"
+    ],
+    [
+     "inspection",
+     "Interior, all other tanks",
+     "Every 5 years",
+     "9.2.5.1.2",
+     "other_interior"
+    ],
+    [
+     "inspection",
+     "Painted, coated or insulated surfaces",
+     "Annually",
+     "9.2.4.5",
+     "all"
+    ],
+    [
+     "inspection",
+     "Support structure",
+     "Quarterly",
+     "9.2.4.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Surrounding area",
+     "Quarterly",
+     "9.2.4.2",
+     "all"
+    ],
+    [
+     "inspection",
+     "Tank exterior",
+     "Quarterly",
+     "9.2.4.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Vents",
+     "Quarterly",
+     "9.2.4.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Water level, supervised alarms to a constantly attended location",
+     "Quarterly",
+     "9.2.1.1",
+     "supervised_level"
+    ],
+    [
+     "inspection",
+     "Water level, without supervised alarms",
+     "Monthly",
+     "9.2.1.2",
+     "unsupervised_level"
+    ],
+    [
+     "test",
+     "Level indicators",
+     "Every 5 years",
+     "9.3.1",
+     "all"
+    ],
+    [
+     "test",
+     "Water-level signals (high and low)",
+     "Annually",
+     "9.3.5",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Embankment-supported coated fabric (ESCF)",
+     "2 years or per manufacturer",
+     "9.4.6.2",
+     "escf"
+    ]
+   ]
+  },
+  {
+   "name": "valves",
+   "columns": [
+    "activity",
+    "item",
+    "frequency",
+    "clause",
+    "applies"
+   ],
+   "rows": [
+    [
+     "inspection",
+     "Alarm valves, exterior",
+     "Quarterly",
+     "13.4.1.1",
+     "wet"
+    ],
+    [
+     "inspection",
+     "Alarm valves, interior",
+     "Every 5 years",
+     "13.4.1.2",
+     "wet"
+    ],
+    [
+     "inspection",
+     "Backflow prevention assemblies (reduced pressure)",
+     "Weekly",
+     "13.7.1",
+     "backflow"
+    ],
+    [
+     "inspection",
+     "Backflow prevention assemblies, interior",
+     "Every 5 years",
+     "13.7.1.3",
+     "backflow"
+    ],
+    [
+     "inspection",
+     "Check valves, interior",
+     "Every 5 years",
+     "13.4.2.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Control valves, not locked or supervised",
+     "Weekly",
+     "13.3.2.1",
+     "unsupervised_valves"
+    ],
+    [
+     "inspection",
+     "Control valves, locked or supervised",
+     "Monthly",
+     "13.3.2.1.1",
+     "locked_valves"
+    ],
+    [
+     "inspection",
+     "Control valves, electrically supervised",
+     "Quarterly",
+     "13.3.2.1.2",
+     "supervised_valves"
+    ],
+    [
+     "inspection",
+     "Dry pipe valves and quick-opening devices, exterior",
+     "Monthly",
+     "13.4.5.1.2",
+     "dry"
+    ],
+    [
+     "inspection",
+     "Dry pipe valves and quick-opening devices, interior",
+     "Annually",
+     "13.4.5.1.3",
+     "dry"
+    ],
+    [
+     "inspection",
+     "Fire department connections",
+     "Quarterly",
+     "13.8.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Gauges",
+     "Monthly/quarterly",
+     "13.2.4",
+     "all"
+    ],
+    [
+     "inspection",
+     "Hose valves and hose connections",
+     "Quarterly",
+     "13.6.1",
+     "hose_valves"
+    ],
+    [
+     "inspection",
+     "Pressure-reducing valves",
+     "Quarterly",
+     "13.5.1.1",
+     "pressure_reducing"
+    ],
+    [
+     "inspection",
+     "Valve supervisory signal initiating devices",
+     "Quarterly",
+     "13.3.2.1.3",
+     "supervised_valves"
+    ],
+    [
+     "inspection",
+     "Supervisory signal devices (except valve supervisory switches)",
+     "Quarterly",
+     "13.2.5.1",
+     "all"
+    ],
+    [
+     "inspection",
+     "Waterflow alarms",
+     "Quarterly",
+     "13.2.3",
+     "all"
+    ],
+    [
+     "test",
+     "Backflow prevention assemblies",
+     "Annually",
+     "13.7.2",
+     "backflow"
+    ],
+    [
+     "test",
+     "Control valves, operation and position",
+     "Annually",
+     "13.3.3.1",
+     "all"
+    ],
+    [
+     "test",
+     "Valve status test",
+     "After a control valve is closed and reopened",
+     "13.3.3.4",
+     "all"
+    ],
+    [
+     "test",
+     "Valve supervisory signal initiating devices",
+     "Semiannually",
+     "13.3.3.5.1",
+     "supervised_valves"
+    ],
+    [
+     "test",
+     "Dry pipe valves, trip test",
+     "Annually",
+     "13.4.5.2.2",
+     "dry"
+    ],
+    [
+     "test",
+     "Dry pipe valves, full-flow trip test",
+     "Every 3 years",
+     "13.4.5.2.2.2",
+     "dry"
+    ],
+    [
+     "test",
+     "Dry pipe valves, air leakage",
+     "Every 3 years",
+     "13.4.5.2.9",
+     "dry"
+    ],
+    [
+     "test",
+     "Dry pipe valves, priming water",
+     "Quarterly",
+     "13.4.5.2.1",
+     "dry"
+    ],
+    [
+     "test",
+     "Gauges",
+     "Every 5 years",
+     "13.2.4.2",
+     "all"
+    ],
+    [
+     "test",
+     "Main drains",
+     "Annually/quarterly",
+     "13.2.2",
+     "all"
+    ],
+    [
+     "test",
+     "Pressure-reducing valves",
+     "Annually/5 years",
+     "13.5.1.3, 13.5.1.2",
+     "pressure_reducing"
+    ],
+    [
+     "test",
+     "Hose valves",
+     "Annually/3 years",
+     "13.6.2",
+     "hose_valves"
+    ],
+    [
+     "test",
+     "Waterflow alarms",
+     "Quarterly/semiannually",
+     "13.2.3",
+     "all"
+    ],
+    [
+     "test",
+     "Supervisory signal devices (except valve supervisory switches)",
+     "Annually",
+     "13.2.5.2",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Alarm valves",
+     "Per manufacturer",
+     "13.4.1.3",
+     "wet"
+    ],
+    [
+     "maintenance",
+     "Backflow prevention assemblies",
+     "Per manufacturer",
+     "13.7.3",
+     "backflow"
+    ],
+    [
+     "maintenance",
+     "Check valves",
+     "Per manufacturer",
+     "13.4.2.2",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Control valves (outside screw and yoke)",
+     "Annually",
+     "13.3.4",
+     "all"
+    ],
+    [
+     "maintenance",
+     "Dry pipe valves and quick-opening devices",
+     "Annually",
+     "13.4.5.3",
+     "dry"
+    ],
+    [
+     "maintenance",
+     "Hose valves",
+     "As needed",
+     "13.6.3",
+     "hose_valves"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Rows copied from the summary tables; the column 'applies' is added here to choose the rows of a project (all, or the feature that makes the row apply).",
+  "Rows that send their frequency to Chapter 13 are in the valves grid, taken from Table 13.1.1.2.",
+  "Steam pump, positive displacement, heat tracing, electrically operated sprinkler, deluge and preaction rows are not stored.",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

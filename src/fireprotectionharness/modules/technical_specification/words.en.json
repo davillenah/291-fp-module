@@ -1,0 +1,57 @@
+{
+ "headers": [
+  "Tag",
+  "Equipment",
+  "Description",
+  "Listing required",
+  "Standard",
+  "Listing declared",
+  "Design values",
+  "Check"
+ ],
+ "kinds": {
+  "sprinkler": "Sprinkler",
+  "alarm_valve": "Alarm valve",
+  "control_valve": "Control valve",
+  "hose_valve": "Hose valve",
+  "fire_department_connection": "Fire department connection",
+  "fire_pump": "Fire pump",
+  "pump_controller": "Pump controller",
+  "diesel_engine": "Diesel engine",
+  "jockey_pump": "Jockey pump",
+  "jockey_controller": "Jockey pump controller",
+  "backflow_preventer": "Backflow preventer",
+  "hydrant": "Hydrant",
+  "clean_agent_system": "Clean agent system",
+  "agent_valve": "Agent valve",
+  "discharge_nozzle": "Discharge nozzle",
+  "detector": "Detector",
+  "control_panel": "Fire alarm control panel",
+  "notification_appliance": "Notification appliance",
+  "tank": "Water tank"
+ },
+ "requirements": {
+  "-": "no listing required"
+ },
+ "values": {
+  "rated_l_min": "flow L/min",
+  "rated_bar": "pressure bar",
+  "k_factor": "K",
+  "capacity_m3": "capacity m³",
+  "agent_kg": "agent kg"
+ },
+ "bounds": {
+  "min": "min.",
+  "below": "less than",
+  "equal": "equal to"
+ },
+ "ok": "meets",
+ "fails": "does not meet the design values",
+ "unlisted": "the listing required is missing",
+ "unknown": "kind of equipment with no stored requirement",
+ "tests_memo": "The acceptance tests, their pressures, flows and durations are those of the acceptance test report of the project (FP-MC-12). The contractor carries them out with calibrated instruments, after notice to the authority and in the presence of the owner's representative.",
+ "tests_general": "The contractor carries out the acceptance tests each standard requires, with calibrated instruments, after notice to the authority and in the presence of the owner's representative.",
+ "all_ok": "Every piece of equipment declared has the listing required and meets the design values of the reports.",
+ "some_fail": "Not meeting: {tags}. They are corrected before the specification is issued.",
+ "blocker": "equipment {tag} lacks the listing required, is of an unknown kind or does not meet the design values"
+}

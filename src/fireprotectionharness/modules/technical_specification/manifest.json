@@ -1,0 +1,15 @@
+{
+  "id": "technical-specification",
+  "version": "1.0.0",
+  "title": "Technical specification of the equipment (PCI-ET-14)",
+  "question": "Which listing does each piece of equipment need, and does the equipment declared meet the design values of the reports?",
+  "entry_point": "fireprotectionharness.modules.technical_specification.module:TechnicalSpecificationModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["14_Especificacion_Tecnica", "PCI-ET-14_Especificacion_de_Equipos"],
+    "en": ["14_Technical_Specification", "FP-ET-14_Equipment_Specification"]
+  },
+  "requires": [],
+  "optional": ["sprinklers.demand", "pump.selection", "supply.reserve", "clean_agent.quantities", "acceptance.tests"],
+  "publishes": ["equipment.schedule"]
+}

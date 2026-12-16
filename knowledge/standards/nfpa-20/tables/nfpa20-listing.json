@@ -1,0 +1,68 @@
+{
+ "id": "nfpa20-listing",
+ "title": "NFPA 20 components that are listed",
+ "source": {
+  "file": "library/standards/NFPA-0020-2025-EN-v0.pdf",
+  "pages": [
+   21,
+   44,
+   45,
+   82,
+   110
+  ],
+  "clause": "4.7.1, 4.27.2, 4.27.8, 10.1.2.1 and 11.2.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "listing",
+  "listed",
+  "fire pump",
+  "controller",
+  "jockey",
+  "nfpa 20"
+ ],
+ "grids": [
+  {
+   "name": "listing",
+   "columns": [
+    "kind",
+    "requirement",
+    "clause"
+   ],
+   "rows": [
+    [
+     "fire_pump",
+     "listed for fire protection service",
+     "4.7.1"
+    ],
+    [
+     "pump_controller",
+     "listed for fire pump service",
+     "10.1.2.1"
+    ],
+    [
+     "diesel_engine",
+     "listed for fire pump service",
+     "11.2.1"
+    ],
+    [
+     "jockey_pump",
+     "approved; listing not required",
+     "4.27.2"
+    ],
+    [
+     "jockey_controller",
+     "listed; not required for fire pump service",
+     "4.27.8"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Fire pumps are dedicated to and listed for fire protection service (4.7.1); controllers and transfer switches are specifically listed (10.1.2.1); engines are listed (11.2.1).",
+  "Jockey pumps are approved but need not be listed (4.27.2); their controller is listed (4.27.8).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

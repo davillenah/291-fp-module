@@ -1,0 +1,224 @@
+{
+ "id": "nfpa24-acceptance",
+ "title": "NFPA 24 flushing, hydrostatic test and testing allowance of underground piping",
+ "source": {
+  "file": "library/standards/NFPA-0024-2025-EN-v0.pdf",
+  "pages": [
+   45,
+   46,
+   47
+  ],
+  "clause": "10.10.2.1.3, Table 10.10.2.1.3.2 [20:Table 14.1.1.1], 10.10.2.2.1, 10.10.2.2.2 and Table 10.10.2.2.6"
+ },
+ "read_from": "page text; the metric columns of Table 10.10.2.1.3, misaligned by the text extraction, were matched to the US customary column of the same row",
+ "status": "pending review",
+ "keywords": [
+  "flushing",
+  "hydrostatic",
+  "acceptance",
+  "leakage",
+  "underground",
+  "nfpa 24"
+ ],
+ "grids": [
+  {
+   "name": "flushing",
+   "columns": [
+    "nominal_mm",
+    "l_min"
+   ],
+   "rows": [
+    [
+     50,
+     380
+    ],
+    [
+     65,
+     570
+    ],
+    [
+     75,
+     833
+    ],
+    [
+     100,
+     1500
+    ],
+    [
+     125,
+     2300
+    ],
+    [
+     150,
+     3350
+    ],
+    [
+     200,
+     5900
+    ],
+    [
+     250,
+     9250
+    ],
+    [
+     300,
+     13300
+    ]
+   ]
+  },
+  {
+   "name": "suction_flushing",
+   "columns": [
+    "nominal_mm",
+    "l_min"
+   ],
+   "rows": [
+    [
+     25,
+     140
+    ],
+    [
+     38,
+     330
+    ],
+    [
+     50,
+     570
+    ],
+    [
+     65,
+     870
+    ],
+    [
+     75,
+     1250
+    ],
+    [
+     85,
+     1710
+    ],
+    [
+     100,
+     2240
+    ],
+    [
+     125,
+     3490
+    ],
+    [
+     150,
+     5150
+    ],
+    [
+     200,
+     8900
+    ],
+    [
+     250,
+     13900
+    ],
+    [
+     300,
+     20100
+    ],
+    [
+     350,
+     27300
+    ],
+    [
+     400,
+     35600
+    ]
+   ]
+  },
+  {
+   "name": "allowance",
+   "columns": [
+    "nominal_mm",
+    "l_h_per_100_m"
+   ],
+   "rows": [
+    [
+     50,
+     0.236
+    ],
+    [
+     100,
+     0.472
+    ],
+    [
+     150,
+     0.708
+    ],
+    [
+     200,
+     0.944
+    ],
+    [
+     250,
+     1.19
+    ],
+    [
+     300,
+     1.43
+    ],
+    [
+     350,
+     1.66
+    ],
+    [
+     400,
+     1.9
+    ],
+    [
+     450,
+     2.14
+    ],
+    [
+     500,
+     2.37
+    ],
+    [
+     600,
+     2.84
+    ]
+   ]
+  },
+  {
+   "name": "hydrostatic",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "min_test_bar",
+     14
+    ],
+    [
+     "above_working_bar",
+     3.4
+    ],
+    [
+     "duration_h",
+     2
+    ],
+    [
+     "max_drop_bar",
+     0.3
+    ],
+    [
+     "allowance_test_bar",
+     14
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Flushing flows give 3.0 m/s in the pipe (Table 10.10.2.1.3); suction piping of a fire pump is flushed by Table 14.1.1.1 of NFPA 20 or at the system demand, whichever is greater (10.10.2.1.3.2).",
+  "Hydrostatic test at 14 bar (200 psi) or 3.4 bar (50 psi) above the working pressure, whichever is greater, held within 0.3 bar for 2 hours (10.10.2.2.1, 10.10.2.2.2).",
+  "Makeup water allowed at 14 bar (Table 10.10.2.2.6); at other pressures it varies with the square root of the test pressure (Equation 10.10.2.2.6b).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

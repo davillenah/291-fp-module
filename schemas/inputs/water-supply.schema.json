@@ -1,0 +1,82 @@
+{
+ "title": "Inputs of water-supply",
+ "type": "object",
+ "properties": {
+  "private_main": {
+   "type": "object",
+   "properties": {
+    "equivalent_length_m": {
+     "type": "number"
+    },
+    "internal_diameter_mm": {
+     "type": "number"
+    },
+    "length_m": {
+     "type": "number"
+    },
+    "nominal_mm": {
+     "type": "number"
+    },
+    "pipe": {
+     "type": "string"
+    },
+    "rise_m": {
+     "type": "number"
+    },
+    "supplies_hydrants": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "equivalent_length_m",
+    "internal_diameter_mm",
+    "length_m",
+    "nominal_mm",
+    "pipe",
+    "rise_m",
+    "supplies_hydrants"
+   ],
+   "additionalProperties": false
+  },
+  "refill": {
+   "type": "object",
+   "properties": {
+    "automatic_l_min": {
+     "type": "number"
+    },
+    "fill_l_min": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "automatic_l_min",
+    "fill_l_min",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "tank": {
+   "type": "object",
+   "properties": {
+    "net_capacity_m3": {},
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "net_capacity_m3",
+    "source"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "private_main",
+  "refill",
+  "tank"
+ ],
+ "additionalProperties": false
+}

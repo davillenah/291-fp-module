@@ -1,0 +1,53 @@
+{
+ "id": "nfpa2001-listing",
+ "title": "NFPA 2001 components that are listed",
+ "source": {
+  "file": "library/standards/NFPA-2001-2025-EN-v0.pdf",
+  "pages": [
+   13,
+   27
+  ],
+  "clause": "4.2.1.1, 5.2.4.1 and 5.2.5.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "listing",
+  "listed",
+  "clean agent",
+  "nozzle",
+  "nfpa 2001"
+ ],
+ "grids": [
+  {
+   "name": "listing",
+   "columns": [
+    "kind",
+    "requirement",
+    "clause"
+   ],
+   "rows": [
+    [
+     "clean_agent_system",
+     "listed (pre-engineered) or with listed components",
+     "4.2.1.1"
+    ],
+    [
+     "agent_valve",
+     "listed or approved for the intended use",
+     "5.2.4.1"
+    ],
+    [
+     "discharge_nozzle",
+     "listed for the intended use",
+     "5.2.5.1"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Pre-engineered systems are listed (4.2.1.1); valves are listed or approved (5.2.4.1); nozzles are listed (5.2.5.1).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

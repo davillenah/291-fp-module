@@ -5,6 +5,31 @@
   "discharge_losses_bar": {
    "type": "number"
   },
+  "driver": {
+   "type": "string"
+  },
+  "pressure_maintenance": {
+   "type": "object",
+   "properties": {
+    "certified_churn_net_bar": {},
+    "min_static_suction_bar": {
+     "type": "number"
+    },
+    "normal_leakage_l_min": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "certified_churn_net_bar",
+    "min_static_suction_bar",
+    "normal_leakage_l_min",
+    "source"
+   ],
+   "additionalProperties": false
+  },
   "serves_inside_hose": {
    "type": "boolean"
   },
@@ -47,6 +72,8 @@
  },
  "required": [
   "discharge_losses_bar",
+  "driver",
+  "pressure_maintenance",
   "serves_inside_hose",
   "suction",
   "system_rating"

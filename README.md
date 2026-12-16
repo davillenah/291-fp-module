@@ -35,7 +35,7 @@ Requires Python 3.11+, numpy and matplotlib. `pip install -e .` also provides th
 [Backlog](docs/agile/PRODUCT_BACKLOG.md) · [Decisions](docs/adr)
 
 ## Status
-Phase E1: the engine is in place and six modules were ported from EPC-291 (`design-basis`, `spaces`, `detector-layout`, `loop-and-battery`, `audibility`, `cause-and-effect`), with the example `examples/office-building`. Suppression (EP-004) adds five memos built from the NFPA standards of the private library: `sprinkler-hydraulics` (NFPA 13), `fire-pump` (NFPA 20), `extinguishers` (NFPA 10), `clean-agent` (NFPA 2001) and `standpipe` (NFPA 14). Every norm value is `pending review`. The macro plan is
+Phase E1: the engine is in place and six modules were ported from EPC-291 (`design-basis`, `spaces`, `detector-layout`, `loop-and-battery`, `audibility`, `cause-and-effect`), with the example `examples/office-building`. Suppression (EP-004) adds five memos built from the NFPA standards of the private library: `sprinkler-hydraulics` (NFPA 13), `fire-pump` (NFPA 20), `extinguishers` (NFPA 10), `clean-agent` (NFPA 2001) and `standpipe` (NFPA 14), followed by `water-supply` (NFPA 13, 14, 22, 24), `acceptance-tests` (NFPA 13, 14, 20, 24, 2001, 72), `itm-plan` (NFPA 25) and the equipment `technical-specification`. Every norm value is `pending review`. The macro plan is
 `docs/agile/PRODUCT_BACKLOG.md`; each epic has its PRD in `docs/specs/epics/`. Results will be preliminary until a
 licensed professional reviews and signs them.
 

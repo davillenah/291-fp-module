@@ -12,6 +12,8 @@ Required net pressure: P_net = P_sprinklers + losses − minimum suction pressur
 
 A listed pump delivers at least @@HEAD_OVERLOAD@@ % of its rated pressure at @@OVERLOAD@@ % of its rated flow. A straight line is taken between rated flow and that point, and the minimum rated pressure is the required one divided by the fraction guaranteed at the demand. At zero flow the pressure does not exceed @@SHUTOFF_RATIO@@ % of the rated one, plus the maximum suction.
 
+The minimum sizes of suction, discharge, relief valve and flow meter come from the summary table of centrifugal fire pumps for the adopted capacity. The jockey pump makes up the normal leakage of the system: its flow is not less than that leakage nor @@JOCKEY_MIN@@ L/min and, in an aboveground system only, it is less than the flow of one sprinkler. The jockey stops at the churn pressure plus the lowest static suction, starts @@JOCKEY_STEP@@ bar lower, and the main pump starts @@PUMP_STEP@@ bar below the jockey start.
+
 # Calculation
 
 Pressure at the pump discharge: @@DISCHARGE@@ bar. Required net pressure: @@REQUIRED_NET@@ bar.
@@ -21,6 +23,10 @@ Pressure at the pump discharge: @@DISCHARGE@@ bar. Required net pressure: @@REQU
 # Results
 
 @@SHUTOFF@@
+
+Driver: @@DRIVER@@. @@ASSEMBLY@@
+
+@@JOCKEY@@ (@@LEAKAGE_SOURCE@@)
 
 # Conclusions
 

@@ -1,0 +1,15 @@
+{
+  "id": "acceptance-tests",
+  "version": "1.0.0",
+  "title": "Acceptance tests of the fire protection systems (PCI-MC-12)",
+  "question": "At what pressure, flow and duration is each system tested before it is accepted, and what must each test show?",
+  "entry_point": "fireprotectionharness.modules.acceptance_tests.module:AcceptanceTestsModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["12_Ensayos_de_Aceptacion", "PCI-MC-12_Ensayos_de_Aceptacion"],
+    "en": ["12_Acceptance_Tests", "FP-MC-12_Acceptance_Tests"]
+  },
+  "requires": [],
+  "optional": ["sprinklers.demand", "pump.selection", "standpipe.demand", "clean_agent.quantities", "detectors.totals"],
+  "publishes": ["acceptance.tests"]
+}

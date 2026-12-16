@@ -1,0 +1,56 @@
+{
+ "id": "nfpa24-listing",
+ "title": "NFPA 24 components that are listed",
+ "source": {
+  "file": "library/standards/NFPA-0024-2025-EN-v0.pdf",
+  "pages": [
+   20,
+   22,
+   27
+  ],
+  "clause": "5.4.2, 6.1.1 and 7.1.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "listing",
+  "listed",
+  "valve",
+  "hydrant",
+  "backflow",
+  "nfpa 24"
+ ],
+ "grids": [
+  {
+   "name": "listing",
+   "columns": [
+    "kind",
+    "requirement",
+    "clause"
+   ],
+   "rows": [
+    [
+     "backflow_preventer",
+     "listed for fire protection service",
+     "5.4.2"
+    ],
+    [
+     "control_valve",
+     "listed indicating valve",
+     "6.1.1"
+    ],
+    [
+     "hydrant",
+     "listed and approved",
+     "7.1.1"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Backflow preventers that guard the public water system are listed for fire protection service (5.4.2).",
+  "Valves controlling water supplies are listed indicating valves (6.1.1); hydrants are listed and approved (7.1.1).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

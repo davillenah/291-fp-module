@@ -1,0 +1,4 @@
+{
+ "systems": ["sprinklers", "standpipes", "private_mains", "fire_pump", "water_tank"],
+ "features": ["wet", "fast_response", "other_interior", "supervised_level", "supervised_valves", "hose_valves", "backflow"]
+}

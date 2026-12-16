@@ -1,0 +1,15 @@
+{
+  "id": "water-supply",
+  "version": "1.0.0",
+  "title": "Water supply: reserve, tank and private main (PCI-MC-11)",
+  "question": "How much water must the reserve hold, which tank holds it and can it be refilled in time, and does the private main carry the demand?",
+  "entry_point": "fireprotectionharness.modules.water_supply.module:WaterSupplyModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["11_Abastecimiento_de_Agua", "PCI-MC-11_Reserva_Tanque_y_Red_Exterior"],
+    "en": ["11_Water_Supply", "FP-MC-11_Reserve_Tank_and_Private_Main"]
+  },
+  "requires": ["water.demand"],
+  "optional": ["standpipe.demand"],
+  "publishes": ["supply.reserve"]
+}

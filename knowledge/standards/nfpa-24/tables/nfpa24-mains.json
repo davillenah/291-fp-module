@@ -1,0 +1,47 @@
+{
+ "id": "nfpa24-mains",
+ "title": "NFPA 24 size of private fire service mains",
+ "source": {
+  "file": "library/standards/NFPA-0024-2025-EN-v0.pdf",
+  "pages": [
+   19,
+   27
+  ],
+  "clause": "5.2.1.1, 5.2.1.2, 5.2.2 and 7.1.1.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "private main",
+  "underground",
+  "yard main",
+  "hydrant",
+  "nfpa 24"
+ ],
+ "grids": [
+  {
+   "name": "mains",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "min_hydrant_main_mm",
+     150
+    ],
+    [
+     "min_hydrant_lateral_mm",
+     150
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Hydraulic calculations show that the main supplies the total flow at the required pressure (5.2.1.1).",
+  "Mains that supply hydrants are not smaller than 6 in. (150 mm) nominal (5.2.1.2); so is the hydrant connection (7.1.1.1).",
+  "Mains that supply only sprinkler, spray, foam or standpipe systems may be smaller when calculated (5.2.2).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

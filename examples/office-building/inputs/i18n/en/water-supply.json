@@ -1,0 +1,8 @@
+{
+ "tank": {
+  "source": "steel suction tank of the example, capacity set by the report"
+ },
+ "refill": {
+  "source": "invented public main connection of the example"
+ }
+}

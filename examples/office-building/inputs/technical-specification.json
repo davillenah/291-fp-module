@@ -1,0 +1,15 @@
+{
+ "site": "Edificio de oficinas del ejemplo, con datos inventados: sala de bombas en planta baja junto al tanque de aspiración, temperatura ambiente entre 5 y 40 °C.",
+ "warranty_months": 12,
+ "equipment": [
+  {"tag": "BI-01", "kind": "fire_pump", "description": "Bomba centrífuga horizontal de carcasa partida", "listing": "UL / FM", "rated_l_min": 1136, "rated_bar": 6.0},
+  {"tag": "TB-01", "kind": "pump_controller", "description": "Tablero de arranque a tensión plena", "listing": "UL / FM"},
+  {"tag": "BJ-01", "kind": "jockey_pump", "description": "Bomba jockey multietapa vertical", "listing": "", "rated_l_min": 20},
+  {"tag": "TJ-01", "kind": "jockey_controller", "description": "Tablero de la bomba jockey", "listing": "UL"},
+  {"tag": "RO-01", "kind": "sprinkler", "description": "Rociador colgante de respuesta rápida, 68 °C", "listing": "UL / FM", "k_factor": 80},
+  {"tag": "TK-01", "kind": "tank", "description": "Tanque de aspiración de acero", "listing": "", "capacity_m3": 151.4},
+  {"tag": "VM-01", "kind": "hose_valve", "description": "Válvula de manguera de 65 mm", "listing": "UL 668"},
+  {"tag": "AL-01", "kind": "clean_agent_system", "description": "Sistema de agente limpio de la sala de servidores", "listing": "UL / FM", "agent_kg": 125, "enclosure": "Sala de servidores"},
+  {"tag": "DH-01", "kind": "detector", "description": "Detector de humo fotoeléctrico direccionable", "listing": "UL"}
+ ]
+}

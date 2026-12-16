@@ -13,7 +13,11 @@
   "fire-pump",
   "extinguishers",
   "clean-agent",
-  "standpipe"
+  "standpipe",
+  "water-supply",
+  "acceptance-tests",
+  "itm-plan",
+  "technical-specification"
  ],
  "publish": {},
  "synthetic_data": true

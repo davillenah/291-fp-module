@@ -1,0 +1,14 @@
+{
+ "site": "Office building of the example, with invented data: pump room on the ground floor next to the suction tank, ambient temperature between 5 and 40 °C.",
+ "equipment": [
+  {"description": "Horizontal split-case centrifugal pump"},
+  {"description": "Full voltage starting controller"},
+  {"description": "Vertical multistage jockey pump"},
+  {"description": "Jockey pump controller"},
+  {"description": "Quick-response pendent sprinkler, 68 °C"},
+  {"description": "Steel suction tank"},
+  {"description": "65 mm hose valve"},
+  {"description": "Clean agent system of the server room", "enclosure": "Server room"},
+  {"description": "Addressable photoelectric smoke detector"}
+ ]
+}

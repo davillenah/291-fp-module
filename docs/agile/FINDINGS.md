@@ -13,3 +13,13 @@ publishes both (`design.criteria.notification`), including `allowable_drop_pct`,
 
 ## FND-003 (2026-12-08): device tags and space identifiers share a letter
 A smoke detector is `<floor>-S<nnn>` and a space is `S<nn>`: the tags are unique but easy to misread. Kept as in EPC-291; decide the project nomenclature with the user before the drawings (CHG-006).
+
+## FND-004 (2026-12-16): the page text of NFPA summary tables misaligns columns
+`pdftotext -layout` moves frequencies and clauses of multi-line cells of NFPA 25 Tables 5.1.1.2 to 13.1.1.2 to the
+wrong row, and shifts the metric column of NFPA 24 Table 10.10.2.1.3. The rows stored in `nfpa25-itm` come from a table
+extraction (PyMuPDF), with the sprinkler rows checked against the page image; the NFPA 24 metric flows were matched to
+the US customary column of the same row. Read future tables the same way.
+
+## FND-005 (2026-12-16): an output family belongs to one module
+`water.*` is owned by `sprinkler-hydraulics` (`test_module_ownership`), so the water supply memo publishes
+`supply.reserve`. A new memo picks a family of its own name.

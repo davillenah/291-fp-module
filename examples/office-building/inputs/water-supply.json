@@ -1,0 +1,20 @@
+{
+ "tank": {
+  "net_capacity_m3": null,
+  "source": "tanque de aspiración de acero del ejemplo, capacidad a definir por la memoria"
+ },
+ "refill": {
+  "automatic_l_min": 0,
+  "fill_l_min": 400,
+  "source": "conexión de la red pública inventada del ejemplo"
+ },
+ "private_main": {
+  "supplies_hydrants": true,
+  "nominal_mm": 150,
+  "internal_diameter_mm": 154.1,
+  "length_m": 120,
+  "equivalent_length_m": 25,
+  "pipe": "cement_lined_iron",
+  "rise_m": 1.5
+ }
+}

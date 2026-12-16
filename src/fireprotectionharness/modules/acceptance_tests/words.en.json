@@ -1,0 +1,17 @@
+{
+ "absent": "The project has no such system.",
+ "working_pump": "Working pressure of the system: **{working} bar**, the shutoff pressure of the pump plus the highest static suction.",
+ "working_static": "Working pressure of the system: **{working} bar**, the highest static pressure of the supply ({source}).",
+ "sprinkler_test": "Hydrostatic test of all piping and attached appurtenances at **{pressure} bar** for **{hours} h**, without pressure loss or visible leakage, read at the lowest point of the system. The fire department connection piping is tested the same way.",
+ "air_test": "In addition, an air test at {pressure} bar for {hours} h, losing not more than {loss} bar.",
+ "standpipe_test": "Hydrostatic test of the standpipes, yard piping and fire department connection at **{pressure} bar** for **{hours} h**.",
+ "underground_headers": ["Section", "Nominal size (mm)", "Length (m)", "Working pressure (bar)", "Test pressure (bar)", "Flushing flow (L/min)", "Allowed makeup (L/h)", "Result"],
+ "pump_headers": ["Point", "Flow (L/min)", "Condition", "Net pressure (bar)", "Measured"],
+ "points": {"churn": "Churn", "rated": "Rated (100 %)", "peak": "Peak (150 %)"},
+ "bounds": {"max": "not more than", "min": "not less than"},
+ "controller": "The controller is tested with no fewer than {auto} automatic and {manual} manual starts, and the pump runs not less than {total} min in total during the tests.",
+ "electric_run": "In each start the electric motor runs at least {minutes} min at full speed.",
+ "suction_flush": "Before the hydrostatic test, the suction piping is flushed with at least {flow} L/min.",
+ "clean_agent": "Enclosures: {enclosures}. The piping is pressurized with dry gas to {pipe} bar and keeps at least {hold} % of that pressure after {minutes} min. The enclosure integrity test shows that {retention} % of the minimum design concentration is held at the height of the highest content for {retention_min} min. Detection and actuation have a standby source of at least {standby} h.",
+ "alarm": "The {devices} detectors of the project are tested, with every initiating device, notification appliance and relay, after notice to the authority, and the installer completes the record of completion."
+}

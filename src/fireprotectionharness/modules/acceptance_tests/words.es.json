@@ -1,0 +1,17 @@
+{
+ "absent": "El proyecto no tiene este sistema.",
+ "working_pump": "Presión de trabajo del sistema: **{working} bar**, la presión de la bomba a caudal nulo más la máxima aspiración estática.",
+ "working_static": "Presión de trabajo del sistema: **{working} bar**, la máxima presión estática del abastecimiento ({source}).",
+ "sprinkler_test": "Prueba hidrostática de toda la cañería y sus accesorios a **{pressure} bar** durante **{hours} h**, sin pérdida de presión ni filtraciones visibles, leída en el punto más bajo del sistema. La cañería de la conexión para bomberos se prueba igual.",
+ "air_test": "Además, prueba neumática a {pressure} bar durante {hours} h, con una pérdida no mayor que {loss} bar.",
+ "standpipe_test": "Prueba hidrostática de las columnas, la cañería exterior y la conexión para bomberos a **{pressure} bar** durante **{hours} h**.",
+ "underground_headers": ["Tramo", "DN (mm)", "Longitud (m)", "Presión de trabajo (bar)", "Presión de prueba (bar)", "Caudal de lavado (L/min)", "Reposición admitida (L/h)", "Resultado"],
+ "pump_headers": ["Punto", "Caudal (L/min)", "Condición", "Presión neta (bar)", "Medido"],
+ "points": {"churn": "Caudal nulo", "rated": "Nominal (100 %)", "peak": "Sobrecarga (150 %)"},
+ "bounds": {"max": "no mayor que", "min": "no menor que"},
+ "controller": "El tablero se prueba con no menos de {auto} arranques automáticos y {manual} manuales, y la bomba funciona en total no menos de {total} min durante los ensayos.",
+ "electric_run": "En cada arranque el motor eléctrico funciona al menos {minutes} min a plena velocidad.",
+ "suction_flush": "Antes de la prueba hidrostática, la aspiración se lava con al menos {flow} L/min.",
+ "clean_agent": "Recintos: {enclosures}. La cañería se presuriza con gas seco a {pipe} bar y conserva al menos el {hold} % de esa presión después de {minutes} min. La prueba de estanqueidad del recinto demuestra que se mantiene el {retention} % de la concentración mínima de diseño a la altura del contenido más alto durante {retention_min} min. La detección y el disparo tienen una fuente de reserva de al menos {standby} h.",
+ "alarm": "Se prueban los {devices} detectores del proyecto, todos los dispositivos de iniciación, aparatos de notificación y relés, con aviso previo a la autoridad, y el instalador completa el registro de finalización."
+}

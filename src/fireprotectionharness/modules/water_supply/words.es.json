@@ -1,0 +1,18 @@
+{
+ "reserve_headers": ["Demanda", "Caudal (L/min)", "Duración (min)", "Volumen (m³)"],
+ "demands": {"sprinklers": "Rociadores con mangueras (NFPA 13)", "standpipes": "Columnas húmedas (NFPA 14)"},
+ "declared": "El proyecto declara un tanque de {capacity} m³ de capacidad neta.",
+ "standard": "El proyecto no declara la capacidad del tanque: se adopta el menor tamaño normalizado que alcanza.",
+ "no_standard": "ninguno de la tabla alcanza",
+ "tank_ok": "Se adopta un tanque de **{adopted} m³** de capacidad neta, no menor que los {net} m³ necesarios.",
+ "tank_short": "La capacidad neta adoptada ({adopted} m³) es menor que los {net} m³ necesarios: el tanque no alcanza.",
+ "fill_ok": "La fuente llena el volumen necesario en {hours} h, dentro de las {limit} h que admite la norma.",
+ "fill_slow": "La fuente tarda {hours} h en llenar el volumen necesario y supera las {limit} h que admite la norma: hace falta una fuente de llenado mayor.",
+ "no_main": "El proyecto no tiene red exterior privada: el abastecimiento llega directamente a la base de los sistemas.",
+ "main": "Red exterior de DN {nominal} mm (diámetro interior {diameter} mm, C = {c}) con {length} m de longitud con accesorios, a {flow} L/min: fricción {friction} bar, desnivel {elevation} bar, pérdida total **{loss} bar**, velocidad {velocity} m/s.",
+ "hydrant_ok": "Como alimenta hidrantes, su diámetro nominal no es menor que {minimum} mm.",
+ "hydrant_small": "Alimenta hidrantes y su diámetro nominal es menor que los {minimum} mm exigidos.",
+ "tank_blocker": "la capacidad neta del tanque es menor que la reserva necesaria",
+ "fill_blocker": "la fuente de llenado no repone la reserva en el tiempo que admite NFPA 22",
+ "hydrant_blocker": "la red exterior que alimenta hidrantes es menor que el diámetro mínimo de NFPA 24"
+}

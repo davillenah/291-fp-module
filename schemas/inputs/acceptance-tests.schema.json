@@ -1,0 +1,49 @@
+{
+ "title": "Inputs of acceptance-tests",
+ "type": "object",
+ "properties": {
+  "max_static_bar": {
+   "type": "number"
+  },
+  "sprinkler_system": {
+   "type": "string"
+  },
+  "static_source": {
+   "type": "string"
+  },
+  "underground": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "nominal_mm": {
+      "type": "number"
+     },
+     "pumped": {
+      "type": "boolean"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "length_m",
+     "nominal_mm",
+     "pumped"
+    ]
+   }
+  }
+ },
+ "required": [
+  "max_static_bar",
+  "sprinkler_system",
+  "static_source",
+  "underground"
+ ],
+ "additionalProperties": false
+}

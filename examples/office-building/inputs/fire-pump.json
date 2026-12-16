@@ -9,5 +9,12 @@
  "system_rating": {
   "bar": 12.1,
   "source": "componentes listados para 175 psi, dato inventado del ejemplo"
+ },
+ "driver": "electric",
+ "pressure_maintenance": {
+  "normal_leakage_l_min": 2,
+  "min_static_suction_bar": 0.2,
+  "certified_churn_net_bar": null,
+  "source": "fuga normal y aspiración estática inventadas del ejemplo"
  }
 }

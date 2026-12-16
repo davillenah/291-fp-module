@@ -1,0 +1,63 @@
+{
+ "id": "nfpa14-supply-and-acceptance",
+ "title": "NFPA 14 supply duration and hydrostatic test",
+ "source": {
+  "file": "library/standards/NFPA-0014-2024-EN-v0.pdf",
+  "pages": [
+   18,
+   63
+  ],
+  "clause": "5.2 and 12.4.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "duration",
+  "hydrostatic",
+  "acceptance",
+  "standpipe",
+  "nfpa 14"
+ ],
+ "grids": [
+  {
+   "name": "supply",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "duration_min",
+     30
+    ]
+   ]
+  },
+  {
+   "name": "hydrostatic",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "min_test_bar",
+     14
+    ],
+    [
+     "above_working_bar",
+     3.4
+    ],
+    [
+     "duration_h",
+     2
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The supply gives the standpipe demand for at least 30 minutes (5.2).",
+  "New systems are tested at not less than 14 bar (200 psi) or 3.4 bar (50 psi) above the working pressure, whichever is greater, for 2 hours (12.4.1).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

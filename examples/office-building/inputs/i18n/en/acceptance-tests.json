@@ -1,0 +1,7 @@
+{
+ "static_source": "highest level of the invented tank of the example",
+ "underground": [
+  {"id": "Tank-Pump"},
+  {"id": "Yard loop"}
+ ]
+}

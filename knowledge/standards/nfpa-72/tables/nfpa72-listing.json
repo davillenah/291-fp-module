@@ -1,0 +1,53 @@
+{
+ "id": "nfpa72-listing",
+ "title": "NFPA 72 components that are listed",
+ "source": {
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   94,
+   189
+  ],
+  "clause": "10.3.1 and 18.3.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "listing",
+  "listed",
+  "detector",
+  "notification",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "listing",
+   "columns": [
+    "kind",
+    "requirement",
+    "clause"
+   ],
+   "rows": [
+    [
+     "detector",
+     "listed for the purpose",
+     "10.3.1"
+    ],
+    [
+     "control_panel",
+     "listed for the purpose",
+     "10.3.1"
+    ],
+    [
+     "notification_appliance",
+     "listed for the purpose",
+     "18.3.1"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Equipment is listed for the purpose for which it is used (10.3.1); notification appliances too (18.3.1).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

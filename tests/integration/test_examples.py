@@ -10,7 +10,7 @@ from fireprotectionharness.core.registry import Registry
 from fireprotectionharness.core.simulation import simulate
 from tests.support import EXAMPLES, MODULES
 
-EXPECTED = {"office-building": set(MODULES) | {"sprinkler-hydraulics", "fire-pump", "extinguishers", "clean-agent", "standpipe"}, "warehouse-nfpa72": set(MODULES)}  # example: modules calculated
+EXPECTED = {"office-building": set(MODULES) | {"sprinkler-hydraulics", "fire-pump", "extinguishers", "clean-agent", "standpipe", "water-supply", "acceptance-tests", "itm-plan", "technical-specification"}, "warehouse-nfpa72": set(MODULES)}  # example: modules calculated
 
 
 def copy_example(name, directory):

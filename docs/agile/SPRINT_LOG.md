@@ -24,3 +24,17 @@
 - The owner's NFPA files were restyled (tables fitted to the page, 10.5 pt text, list marks joined to their text, bookmarks)
   and replace the old Word and PDF; the private library copies were refreshed and the pages cited by the 19 stored
   NFPA tables were updated to the new PDFs (table captions and clause headings searched, every one found).
+
+## 2026-12-16
+- Worldwide practice compared with the harness (two research agents): gaps logged as CHG-015 to CHG-024 with stories in
+  `docs/agile/stories/worldwide-practice-gaps.md`; the ones with no standard in the library stay blocked.
+- NFPA 22, 24 and 25 added to `knowledge/standards`; acceptance and listing tables for NFPA 13, 14, 20, 24, 2001 and 72;
+  NFPA 20 pipe sizes and jockey pump. Every value `pending review`, with file, page and clause.
+- Fire pump extended (CHG-011). Office example: 100 mm suction and discharge, jockey 3.8 L/min, stop 8.31 bar,
+  start 7.63 bar, main pump start 6.95 bar (on the 140 % churn bound until a certified curve is declared).
+- Water supply PCI-MC-11 (CHG-015). Office example: sprinklers govern with 137.6 m3, 151.4 m3 standard tank, 5.7 h
+  filling at 400 L/min, private main 0.66 bar at 2,850 L/min.
+- Acceptance tests PCI-MC-12 (CHG-017). Office example: working pressure 8.71 bar, 14.0 bar hydrostatic tests for 2 h,
+  pump points 0 / 1,136 / 1,704 L/min, suction flushing 2,240 L/min.
+- Maintenance plan PCI-MC-13 by NFPA 25 (CHG-016) and equipment specification PCI-ET-14 (CHG-023).
+- `sprinklers.demand` also publishes the remote sprinkler flow and the K-factor; 220 tests pass.

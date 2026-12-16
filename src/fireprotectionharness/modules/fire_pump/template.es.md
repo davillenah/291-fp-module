@@ -12,6 +12,8 @@ Presión neta requerida: P_neta = P_rociadores + pérdidas − P_aspiración mí
 
 Una bomba listada entrega al menos el @@HEAD_OVERLOAD@@ % de su presión nominal al @@OVERLOAD@@ % de su caudal nominal. Entre el caudal nominal y ese punto se toma una recta, y la presión nominal mínima es la requerida dividida por la fracción garantizada a la demanda. A caudal nulo la presión no supera el @@SHUTOFF_RATIO@@ % de la nominal, más la aspiración máxima.
 
+Los diámetros mínimos de aspiración, descarga, válvula de alivio y medidor de caudal se toman de la tabla resumen de bombas centrífugas para la capacidad adoptada. La bomba jockey repone la fuga normal del sistema: su caudal no es menor que esa fuga ni que @@JOCKEY_MIN@@ L/min y, en un sistema solo aéreo, es menor que el caudal de un rociador. La jockey para a la presión a caudal nulo más la aspiración estática mínima, arranca @@JOCKEY_STEP@@ bar por debajo, y la bomba principal arranca @@PUMP_STEP@@ bar por debajo del arranque de la jockey.
+
 # Desarrollo del cálculo
 
 Presión en la descarga de la bomba: @@DISCHARGE@@ bar. Presión neta requerida: @@REQUIRED_NET@@ bar.
@@ -21,6 +23,10 @@ Presión en la descarga de la bomba: @@DISCHARGE@@ bar. Presión neta requerida:
 # Resultados
 
 @@SHUTOFF@@
+
+Accionamiento: @@DRIVER@@. @@ASSEMBLY@@
+
+@@JOCKEY@@ (@@LEAKAGE_SOURCE@@)
 
 # Conclusiones
 

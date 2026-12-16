@@ -1,0 +1,9 @@
+{
+ "max_static_bar": 0.6,
+ "static_source": "nivel máximo de la cisterna inventada del ejemplo",
+ "sprinkler_system": "wet",
+ "underground": [
+  {"id": "Tanque-Bomba", "nominal_mm": 200, "length_m": 15, "pumped": false},
+  {"id": "Anillo exterior", "nominal_mm": 150, "length_m": 120, "pumped": true}
+ ]
+}

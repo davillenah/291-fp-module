@@ -1,0 +1,19 @@
+{
+ "id": "nfpa-25",
+ "title": "NFPA 25, Standard for the Inspection, Testing, and Maintenance of Water-Based Fire Protection Systems, 2026 edition",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/NFPA-0025-2026-EN-v0.pdf",
+ "note": "Extracted on 2026-12-16 for the maintenance plan (CHG-016).",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Water spray, foam-water and water mist systems (chapters 10 to 12), obstruction investigation (chapter 14), impairments (chapter 15): not stored.",
+   "pages": []
+  },
+  {
+   "content": "Rows whose frequency is left to Chapter 13 are covered by the valves table; rows with no frequency of their own are not stored.",
+   "pages": []
+  }
+ ]
+}

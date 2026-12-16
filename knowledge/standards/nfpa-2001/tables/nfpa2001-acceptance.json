@@ -1,0 +1,64 @@
+{
+ "id": "nfpa2001-acceptance",
+ "title": "NFPA 2001 pipe pressure test, enclosure integrity and retention",
+ "source": {
+  "file": "library/standards/NFPA-2001-2025-EN-v0.pdf",
+  "pages": [
+   39,
+   49,
+   50
+  ],
+  "clause": "7.4.1, 10.4.14.1, 10.4.14.2, 10.5.3 and 10.6.5"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "acceptance",
+  "enclosure integrity",
+  "retention",
+  "clean agent",
+  "nfpa 2001"
+ ],
+ "grids": [
+  {
+   "name": "acceptance",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "pipe_test_bar",
+     2.76
+    ],
+    [
+     "pipe_hold_ratio",
+     0.8
+    ],
+    [
+     "pipe_hold_min",
+     10
+    ],
+    [
+     "retention_ratio",
+     0.85
+    ],
+    [
+     "retention_min",
+     10
+    ],
+    [
+     "standby_h",
+     24
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The pipe is pressurized with dry gas to at least 276 kPa (40 psi) and keeps 80 percent of it after 10 minutes (10.4.14.1, 10.4.14.2).",
+  "85 percent of the minimum design concentration is held at the highest height of protected content for 10 minutes (7.4.1), shown by an enclosure integrity test (10.5.3, Annex D).",
+  "Detection, signaling and actuation have a 24-hour minimum standby source (10.6.5).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

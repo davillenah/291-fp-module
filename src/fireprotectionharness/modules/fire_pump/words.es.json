@@ -5,5 +5,17 @@
  "none_fits": "Ninguna capacidad normalizada de la tabla cubre la demanda: corresponde una revisión individual de la autoridad o del laboratorio que lista la bomba, o varias bombas.",
  "shutoff_ok": "Con la bomba a caudal nulo, la presión en el sistema llega a lo sumo a {churn} bar, dentro de los {rating} bar de sus componentes ({source}).",
  "shutoff_fails": "Con la bomba a caudal nulo, la presión en el sistema puede llegar a {churn} bar y supera los {rating} bar de sus componentes ({source}): hace falta una válvula de alivio, componentes de mayor presión o un variador de velocidad.",
- "shutoff_blocker": "la presión a caudal nulo de la bomba supera la presión nominal de los componentes del sistema"
+ "shutoff_blocker": "la presión a caudal nulo de la bomba supera la presión nominal de los componentes del sistema",
+ "drivers": {
+  "electric": "motor eléctrico",
+  "diesel": "motor diésel"
+ },
+ "assembly": "Diámetros nominales mínimos del conjunto de bombeo para esa capacidad: aspiración **{suction} mm**, descarga **{discharge} mm**, válvula de alivio principal {relief} mm con descarga de {relief_discharge} mm y medidor de caudal {meter} mm.",
+ "no_assembly": "Sin capacidad adoptada no se fijan los diámetros del conjunto de bombeo.",
+ "jockey": "La bomba jockey repone al menos **{flow} L/min**, no menos que la fuga normal declarada de {leakage} L/min ni que el mínimo de la guía de la norma. Con una presión neta a caudal nulo de {churn} bar y una aspiración estática mínima de {static} bar, la jockey para a **{stop} bar** y arranca a **{start} bar**, y la bomba principal arranca a **{pump} bar**.",
+ "churn_certified": "La presión a caudal nulo es la de la curva certificada de la bomba.",
+ "churn_bound": "La presión a caudal nulo es el máximo que admite la norma; las presiones de regulación se ajustan con la curva certificada de la bomba que se compre.",
+ "jockey_small": "Su caudal es menor que el de un rociador ({sprinkler} L/min), de modo que la apertura de un rociador arranca la bomba principal.",
+ "jockey_large": "Su caudal no es menor que el de un rociador ({sprinkler} L/min): la apertura de un rociador podría no arrancar la bomba principal.",
+ "jockey_blocker": "la bomba jockey no es menor que el caudal de un rociador"
 }

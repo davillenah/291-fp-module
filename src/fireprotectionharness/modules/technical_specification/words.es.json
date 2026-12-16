@@ -1,0 +1,69 @@
+{
+ "headers": [
+  "Código",
+  "Equipo",
+  "Descripción",
+  "Listado exigido",
+  "Norma",
+  "Listado declarado",
+  "Valores de diseño",
+  "Verificación"
+ ],
+ "kinds": {
+  "sprinkler": "Rociador",
+  "alarm_valve": "Válvula de alarma",
+  "control_valve": "Válvula de control",
+  "hose_valve": "Válvula de manguera",
+  "fire_department_connection": "Conexión para bomberos",
+  "fire_pump": "Bomba de incendio",
+  "pump_controller": "Tablero de la bomba",
+  "diesel_engine": "Motor diésel",
+  "jockey_pump": "Bomba jockey",
+  "jockey_controller": "Tablero de la bomba jockey",
+  "backflow_preventer": "Dispositivo antirretorno",
+  "hydrant": "Hidrante",
+  "clean_agent_system": "Sistema de agente limpio",
+  "agent_valve": "Válvula de agente",
+  "discharge_nozzle": "Boquilla de descarga",
+  "detector": "Detector",
+  "control_panel": "Central de alarma",
+  "notification_appliance": "Aparato de notificación",
+  "tank": "Tanque de agua"
+ },
+ "requirements": {
+  "listed": "listado",
+  "listed for fire protection service": "listado para servicio contra incendio",
+  "listed for fire pump service": "listado para servicio de bomba de incendio",
+  "approved; listing not required": "aprobado; no requiere listado",
+  "listed; not required for fire pump service": "listado; no requiere listado para servicio de bomba de incendio",
+  "listed indicating valve": "válvula indicadora listada",
+  "listed and approved": "listado y aprobado",
+  "listed to UL 668": "listado según UL 668",
+  "listed (pre-engineered) or with listed components": "listado (preingenierizado) o con componentes listados",
+  "listed or approved for the intended use": "listado o aprobado para el uso previsto",
+  "listed for the intended use": "listado para el uso previsto",
+  "listed for the purpose": "listado para el uso",
+  "-": "no exige listado"
+ },
+ "values": {
+  "rated_l_min": "caudal L/min",
+  "rated_bar": "presión bar",
+  "k_factor": "K",
+  "capacity_m3": "capacidad m³",
+  "agent_kg": "agente kg"
+ },
+ "bounds": {
+  "min": "mín.",
+  "below": "menor que",
+  "equal": "igual a"
+ },
+ "ok": "cumple",
+ "fails": "no cumple los valores de diseño",
+ "unlisted": "falta el listado exigido",
+ "unknown": "tipo de equipo sin requisito cargado",
+ "tests_memo": "Los ensayos de aceptación, sus presiones, caudales y duraciones son los de la memoria de ensayos de aceptación del proyecto (PCI-MC-12). El contratista los ejecuta con instrumentos calibrados, con aviso previo a la autoridad y en presencia del representante del propietario.",
+ "tests_general": "El contratista ejecuta los ensayos de aceptación que exige cada norma, con instrumentos calibrados, con aviso previo a la autoridad y en presencia del representante del propietario.",
+ "all_ok": "Todos los equipos declarados tienen el listado exigido y cumplen los valores de diseño de las memorias.",
+ "some_fail": "No cumplen: {tags}. Se corrigen antes de emitir la especificación.",
+ "blocker": "el equipo {tag} no tiene el listado exigido, no es de un tipo conocido o no cumple los valores de diseño"
+}

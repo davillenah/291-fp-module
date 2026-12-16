@@ -1,0 +1,113 @@
+{
+ "id": "nfpa22-tank-capacity",
+ "title": "NFPA 22 tank net capacity, standard sizes and filling time",
+ "source": {
+  "file": "library/standards/NFPA-0022-2023-EN-v0.pdf",
+  "pages": [
+   11,
+   17
+  ],
+  "clause": "4.1.4, 4.1.6, 4.2.1.4 and 5.1.3.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "tank",
+  "capacity",
+  "standard size",
+  "refill",
+  "nfpa 22"
+ ],
+ "grids": [
+  {
+   "name": "standard_sizes",
+   "columns": [
+    "gal",
+    "m3"
+   ],
+   "rows": [
+    [
+     5000,
+     18.93
+    ],
+    [
+     10000,
+     37.85
+    ],
+    [
+     15000,
+     56.78
+    ],
+    [
+     20000,
+     75.7
+    ],
+    [
+     25000,
+     94.63
+    ],
+    [
+     30000,
+     113.55
+    ],
+    [
+     40000,
+     151.4
+    ],
+    [
+     50000,
+     189.25
+    ],
+    [
+     60000,
+     227.1
+    ],
+    [
+     75000,
+     283.88
+    ],
+    [
+     100000,
+     378.5
+    ],
+    [
+     150000,
+     567.75
+    ],
+    [
+     200000,
+     757.0
+    ],
+    [
+     300000,
+     1135.5
+    ],
+    [
+     500000,
+     1892.5
+    ]
+   ]
+  },
+  {
+   "name": "rules",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "max_fill_hours",
+     8
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The net capacity of a suction tank is the volume between the inlet of the overflow and the level of the vortex plate (4.1.4).",
+  "The net capacity plus the automatic refill meets the system demand for the design duration (4.1.6).",
+  "The water supply fills the minimum required fire protection volume in at most 8 hours (4.2.1.4).",
+  "Standard net capacities of steel tanks (5.1.3.1); other sizes are permitted (4.1.3).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

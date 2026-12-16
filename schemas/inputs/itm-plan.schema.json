@@ -1,0 +1,23 @@
+{
+ "title": "Inputs of itm-plan",
+ "type": "object",
+ "properties": {
+  "features": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "systems": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "features",
+  "systems"
+ ],
+ "additionalProperties": false
+}

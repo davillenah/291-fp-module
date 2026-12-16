@@ -1,0 +1,41 @@
+{
+ "id": "nfpa72-acceptance",
+ "title": "NFPA 72 initial acceptance test and record of completion",
+ "source": {
+  "file": "library/standards/NFPA-0072-2025-EN-v0.pdf",
+  "pages": [
+   61,
+   131
+  ],
+  "clause": "7.5.6 and 14.4.1"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "acceptance",
+  "record of completion",
+  "fire alarm",
+  "nfpa 72"
+ ],
+ "grids": [
+  {
+   "name": "acceptance",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "devices_tested_ratio",
+     1.0
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "All new systems are inspected and tested by Chapter 14, after notice to the authority (14.4.1.1, 14.4.1.2): every initiating device, appliance and relay is tested.",
+  "The installer completes the record of completion (7.5.6) and hands it to the authority and the owner.",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "nfpa13-listing",
+ "title": "NFPA 13 components that are listed",
+ "source": {
+  "file": "library/standards/NFPA-0013-2025-EN-v1.pdf",
+  "pages": [
+   57
+  ],
+  "clause": "7.1.1.2"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "listing",
+  "listed",
+  "sprinkler",
+  "nfpa 13"
+ ],
+ "grids": [
+  {
+   "name": "listing",
+   "columns": [
+    "kind",
+    "requirement",
+    "clause"
+   ],
+   "rows": [
+    [
+     "sprinkler",
+     "listed",
+     "7.1.1.2"
+    ],
+    [
+     "alarm_valve",
+     "listed",
+     "7.1.1.2"
+    ],
+    [
+     "control_valve",
+     "listed",
+     "7.1.1.2"
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "All materials and devices essential to successful system operation are listed, except those of 7.1.1.3 to 7.1.1.5 (7.1.1.2).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "itm-plan",
+  "version": "1.0.0",
+  "title": "Inspection, testing and maintenance plan (PCI-MC-13)",
+  "question": "What must be inspected, tested and maintained in each water-based system, and how often?",
+  "entry_point": "fireprotectionharness.modules.itm_plan.module:ItmPlanModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["13_Plan_de_Mantenimiento", "PCI-MC-13_Inspeccion_Prueba_y_Mantenimiento"],
+    "en": ["13_Maintenance_Plan", "FP-MC-13_Inspection_Testing_and_Maintenance"]
+  },
+  "requires": [],
+  "optional": ["pump.selection"],
+  "publishes": ["itm.plan"]
+}

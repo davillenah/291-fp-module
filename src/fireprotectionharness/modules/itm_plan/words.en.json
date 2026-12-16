@@ -1,0 +1,50 @@
+{
+ "systems": {
+  "sprinklers": "Sprinklers",
+  "standpipes": "Standpipes and hose",
+  "private_mains": "Private fire service main",
+  "fire_pump": "Fire pump",
+  "water_tank": "Water storage tank",
+  "valves": "Valves, valve components and trim"
+ },
+ "features": {
+  "wet": "wet system",
+  "dry": "dry system",
+  "antifreeze": "antifreeze",
+  "cooking": "commercial cooking",
+  "fast_response": "fast-response sprinklers",
+  "esfr": "ESFR or CMSA sprinklers",
+  "extra_high_solder": "extra-high temperature solder sprinklers",
+  "harsh": "harsh environments",
+  "hose": "hose",
+  "electric": "electric motor",
+  "diesel": "diesel engine",
+  "wood": "wood tank",
+  "unprotected_steel": "steel tank without corrosion protection",
+  "other_interior": "tank with interior protection",
+  "supervised_level": "level supervised to a constantly attended location",
+  "unsupervised_level": "unsupervised level",
+  "escf": "coated fabric tank",
+  "backflow": "backflow preventer",
+  "unsupervised_valves": "valves not locked or supervised",
+  "locked_valves": "locked or supervised valves",
+  "supervised_valves": "electrically supervised valves",
+  "hose_valves": "hose valves",
+  "pressure_reducing": "pressure-reducing valves"
+ },
+ "no_features": "none",
+ "headers": [
+  "Activity",
+  "Item",
+  "Frequency",
+  "Clause",
+  "Record"
+ ],
+ "activities": {
+  "inspection": "Inspection",
+  "test": "Test",
+  "maintenance": "Maintenance"
+ },
+ "items": {},
+ "frequencies": {}
+}

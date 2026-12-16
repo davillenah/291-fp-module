@@ -1,0 +1,78 @@
+{
+ "id": "nfpa20-acceptance",
+ "title": "NFPA 20 field acceptance test",
+ "source": {
+  "file": "library/standards/NFPA-0020-2025-EN-v0.pdf",
+  "pages": [
+   153,
+   154,
+   157,
+   158
+  ],
+  "clause": "14.2.6.3, 14.2.7.2, 14.2.7.3 and 14.2.11"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "acceptance",
+  "field test",
+  "fire pump",
+  "controller",
+  "nfpa 20"
+ ],
+ "grids": [
+  {
+   "name": "flow_points",
+   "columns": [
+    "point",
+    "flow_ratio"
+   ],
+   "rows": [
+    [
+     "churn",
+     0
+    ],
+    [
+     "rated",
+     1.0
+    ],
+    [
+     "peak",
+     1.5
+    ]
+   ]
+  },
+  {
+   "name": "controller",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "automatic_starts",
+     6
+    ],
+    [
+     "manual_starts",
+     6
+    ],
+    [
+     "electric_run_min",
+     5
+    ],
+    [
+     "total_run_min",
+     60
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The pump performs at minimum (churn), rated and peak loads (14.2.6.3.1); where the supply cannot give 150 percent, it is tested at the greater of 100 percent or the system demand (14.2.6.3.4).",
+  "No fewer than six automatic and six manual operations; an electric-driven pump runs at least 5 minutes at full speed in each (14.2.7.2, 14.2.7.3).",
+  "The pump runs not less than 1 hour in total during the tests (14.2.11).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

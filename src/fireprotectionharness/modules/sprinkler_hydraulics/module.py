@@ -46,7 +46,9 @@ class SprinklerHydraulicsModule(Module):
 
     def outputs(self, p, r):
         return [Output("sprinklers.demand", dict(flow_l_min=r["path"]["flow_l_min"], pressure_bar=r["path"]["pressure_bar"],
-                                                 operating=r["path"]["operating"]), "-", "calculated"),
+                                                 operating=r["path"]["operating"], remote_l_min=r["remote"]["flow_l_min"],
+                                                 k_factor=p.k_factor),
+                       "-", "calculated"),
                 Output("water.demand", dict(flow_l_min=r["demand_l_min"], duration_min=r["duration_min"],
                                             volume_m3=r["volume_m3"], inside_hose_l_min=p.inside_hose_l_min), "-", "calculated")]
 

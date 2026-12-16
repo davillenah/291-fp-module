@@ -1,0 +1,211 @@
+{
+ "id": "nfpa20-pump-data",
+ "title": "NFPA 20 summary of centrifugal fire pump data, metric (Table 4.28(b))",
+ "source": {
+  "file": "library/standards/NFPA-0020-2025-EN-v0.pdf",
+  "pages": [
+   46,
+   47
+  ],
+  "clause": "4.28 and Table 4.28(b)"
+ },
+ "read_from": "page text",
+ "status": "pending review",
+ "keywords": [
+  "fire pump",
+  "suction",
+  "discharge",
+  "relief valve",
+  "pipe size",
+  "nfpa 20"
+ ],
+ "grids": [
+  {
+   "name": "sizes",
+   "columns": [
+    "l_min",
+    "suction_mm",
+    "discharge_mm",
+    "relief_valve_mm",
+    "relief_discharge_mm",
+    "meter_mm"
+   ],
+   "rows": [
+    [
+     95,
+     25,
+     25,
+     19,
+     25,
+     32
+    ],
+    [
+     189,
+     38,
+     32,
+     32,
+     38,
+     50
+    ],
+    [
+     379,
+     50,
+     50,
+     38,
+     50,
+     65
+    ],
+    [
+     568,
+     65,
+     65,
+     50,
+     65,
+     75
+    ],
+    [
+     757,
+     75,
+     75,
+     50,
+     65,
+     75
+    ],
+    [
+     946,
+     85,
+     75,
+     50,
+     65,
+     85
+    ],
+    [
+     1136,
+     100,
+     100,
+     65,
+     85,
+     85
+    ],
+    [
+     1514,
+     100,
+     100,
+     75,
+     125,
+     100
+    ],
+    [
+     1703,
+     125,
+     125,
+     75,
+     125,
+     100
+    ],
+    [
+     1892,
+     125,
+     125,
+     75,
+     125,
+     125
+    ],
+    [
+     2839,
+     150,
+     150,
+     100,
+     150,
+     125
+    ],
+    [
+     3785,
+     200,
+     150,
+     100,
+     200,
+     150
+    ],
+    [
+     4731,
+     200,
+     200,
+     150,
+     200,
+     150
+    ],
+    [
+     5677,
+     200,
+     200,
+     150,
+     200,
+     200
+    ],
+    [
+     7570,
+     250,
+     250,
+     150,
+     250,
+     200
+    ],
+    [
+     9462,
+     250,
+     250,
+     150,
+     250,
+     200
+    ],
+    [
+     11355,
+     300,
+     300,
+     200,
+     300,
+     200
+    ],
+    [
+     13247,
+     300,
+     300,
+     200,
+     300,
+     250
+    ],
+    [
+     15140,
+     350,
+     300,
+     200,
+     350,
+     250
+    ],
+    [
+     17032,
+     400,
+     350,
+     200,
+     350,
+     250
+    ],
+    [
+     18925,
+     400,
+     350,
+     200,
+     350,
+     250
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The sizes are minimum nominal pipe sizes (4.28); the suction sizes give at most 4.6 m/s at 150 percent of rated flow in most cases (note c).",
+  "Each row was checked against the same row of the US customary Table 4.28(a).",
+  "Read on 2026-12-16 from the page text of the 2025-2026 library files; a licensed professional still approves it."
+ ]
+}

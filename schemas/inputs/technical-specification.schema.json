@@ -1,0 +1,63 @@
+{
+ "title": "Inputs of technical-specification",
+ "type": "object",
+ "properties": {
+  "equipment": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "agent_kg": {
+      "type": "number"
+     },
+     "capacity_m3": {
+      "type": "number"
+     },
+     "description": {
+      "type": "string"
+     },
+     "enclosure": {
+      "type": "string"
+     },
+     "k_factor": {
+      "type": "number"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "listing": {
+      "type": "string"
+     },
+     "rated_bar": {
+      "type": "number"
+     },
+     "rated_l_min": {
+      "type": "number"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "description",
+     "kind",
+     "listing",
+     "tag"
+    ]
+   }
+  },
+  "site": {
+   "type": "string"
+  },
+  "warranty_months": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "equipment",
+  "site",
+  "warranty_months"
+ ],
+ "additionalProperties": false
+}
