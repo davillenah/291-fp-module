@@ -1,0 +1,15 @@
+{
+ "id": "nfpa-2001",
+ "title": "NFPA 2001, Standard on Clean Agent Fire Extinguishing Systems, 2025 edition (halocarbon total flooding)",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/NFPA-2001-2025-EN-v0.pdf",
+ "note": "Extracted on 2026-12-16 for the clean agent memo (EP-004). The agent constants (specific volume, extinguishing concentration) come from the listing of each agent and system, declared by the project.",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Inert gas quantity (7.3.2), exposure limits of Tables 1.5.1.2 (NOAEL/LOAEL), the agent specific volume tables of Annex A, enclosure integrity (Annex D) and the retention time calculation: not stored.",
+   "pages": []
+  }
+ ]
+}

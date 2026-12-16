@@ -1,0 +1,116 @@
+{
+ "id": "nfpa2001-tee-factor",
+ "title": "NFPA 2001 design factors for piping tees, halocarbon (Table 7.3.3.1)",
+ "source": {
+  "file": "library/standards/NFPA-2001-2025-EN-v0.pdf",
+  "pages": [
+   45
+  ],
+  "clause": "7.3.3.1"
+ },
+ "read_from": "page text of Table 7.3.3.1",
+ "status": "pending review",
+ "keywords": [
+  "clean agent",
+  "tee",
+  "design factor",
+  "nfpa 2001"
+ ],
+ "grids": [
+  {
+   "name": "tees",
+   "columns": [
+    "tees",
+    "factor"
+   ],
+   "rows": [
+    [
+     0,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ],
+    [
+     2,
+     0.0
+    ],
+    [
+     3,
+     0.0
+    ],
+    [
+     4,
+     0.0
+    ],
+    [
+     5,
+     0.01
+    ],
+    [
+     6,
+     0.02
+    ],
+    [
+     7,
+     0.03
+    ],
+    [
+     8,
+     0.04
+    ],
+    [
+     9,
+     0.05
+    ],
+    [
+     10,
+     0.06
+    ],
+    [
+     11,
+     0.07
+    ],
+    [
+     12,
+     0.07
+    ],
+    [
+     13,
+     0.08
+    ],
+    [
+     14,
+     0.09
+    ],
+    [
+     15,
+     0.09
+    ],
+    [
+     16,
+     0.1
+    ],
+    [
+     17,
+     0.11
+    ],
+    [
+     18,
+     0.11
+    ],
+    [
+     19,
+     0.12
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Applies where a single agent supply protects several hazards; not for systems that pass a discharge test (7.3.3.1.3).",
+  "Rows 0 to 4 share the factor 0.00 of the 0-4 band.",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

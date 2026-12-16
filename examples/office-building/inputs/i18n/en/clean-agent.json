@@ -1,0 +1,30 @@
+{
+ "agent": {
+  "name": "Halocarbon agent of the example",
+  "source": "invented example values, not a real agent"
+ },
+ "enclosures": [
+  {
+   "id": "Server room",
+   "volume_m3": 150,
+   "min_temp_c": 18,
+   "max_temp_c": 30,
+   "altitude_m": 30,
+   "hazard": "class_a",
+   "actuation": "automatic",
+   "tees": 0,
+   "occupied": true
+  },
+  {
+   "id": "Electrical room",
+   "volume_m3": 96,
+   "min_temp_c": 10,
+   "max_temp_c": 40,
+   "altitude_m": 30,
+   "hazard": "class_a",
+   "actuation": "automatic",
+   "tees": 0,
+   "occupied": false
+  }
+ ]
+}

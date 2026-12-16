@@ -17,3 +17,5 @@
   rated, 5.79 bar minimum rated net pressure, shutoff 8.71 bar within the 12.1 bar rating.
 - Portable extinguishers PCI-MC-08 by NFPA 10 (2026), CHG-012. Office example: one 3-A per floor (837 m2 each), the generator
   room with 20-B at 12 m.
+- Clean agent PCI-MC-09 by NFPA 2001 (2025), CHG-013. Office example: server room 120.0 kg at 5.40 % (5.63 % at 30 C), electrical
+  room 79.3 kg.

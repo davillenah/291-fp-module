@@ -1,0 +1,94 @@
+{
+ "title": "Inputs of clean-agent",
+ "type": "object",
+ "properties": {
+  "agent": {
+   "type": "object",
+   "properties": {
+    "class_a_ec_pct": {
+     "type": "number"
+    },
+    "heptane_mec_pct": {
+     "type": "number"
+    },
+    "k1": {
+     "type": "number"
+    },
+    "k2": {
+     "type": "number"
+    },
+    "name": {
+     "type": "string"
+    },
+    "noael_pct": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "class_a_ec_pct",
+    "heptane_mec_pct",
+    "k1",
+    "k2",
+    "name",
+    "noael_pct",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "enclosures": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "actuation": {
+      "type": "string"
+     },
+     "altitude_m": {
+      "type": "number"
+     },
+     "hazard": {
+      "type": "string"
+     },
+     "id": {
+      "type": "string"
+     },
+     "max_temp_c": {
+      "type": "number"
+     },
+     "min_temp_c": {
+      "type": "number"
+     },
+     "occupied": {
+      "type": "boolean"
+     },
+     "tees": {
+      "type": "number"
+     },
+     "volume_m3": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "actuation",
+     "altitude_m",
+     "hazard",
+     "id",
+     "max_temp_c",
+     "min_temp_c",
+     "occupied",
+     "tees",
+     "volume_m3"
+    ]
+   }
+  }
+ },
+ "required": [
+  "agent",
+  "enclosures"
+ ],
+ "additionalProperties": false
+}

@@ -11,7 +11,8 @@
   "cause-and-effect",
   "sprinkler-hydraulics",
   "fire-pump",
-  "extinguishers"
+  "extinguishers",
+  "clean-agent"
  ],
  "publish": {},
  "synthetic_data": true

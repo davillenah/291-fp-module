@@ -1,0 +1,14 @@
+{
+  "id": "clean-agent",
+  "version": "1.0.0",
+  "title": "Clean agent total flooding quantity (PCI-MC-09)",
+  "question": "How much halocarbon clean agent does every protected enclosure need, and what concentration does it reach at the highest temperature?",
+  "entry_point": "fireprotectionharness.modules.clean_agent.module:CleanAgentModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["09_Agente_Limpio", "PCI-MC-09_Cantidad_de_Agente_Limpio"],
+    "en": ["09_Clean_Agent", "FP-MC-09_Clean_Agent_Quantity"]
+  },
+  "requires": [],
+  "publishes": ["clean_agent.quantities"]
+}

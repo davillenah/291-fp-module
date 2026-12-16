@@ -1,0 +1,92 @@
+{
+ "id": "nfpa2001-altitude",
+ "title": "NFPA 2001 atmospheric correction factors (Table 7.3.3.3)",
+ "source": {
+  "file": "library/standards/NFPA-2001-2025-EN-v0.pdf",
+  "pages": [
+   46,
+   47
+  ],
+  "clause": "7.3.3.3"
+ },
+ "read_from": "page text of Table 7.3.3.3",
+ "status": "pending review",
+ "keywords": [
+  "clean agent",
+  "altitude",
+  "correction",
+  "nfpa 2001"
+ ],
+ "grids": [
+  {
+   "name": "altitude",
+   "columns": [
+    "altitude_km",
+    "factor"
+   ],
+   "rows": [
+    [
+     -0.92,
+     1.11
+    ],
+    [
+     -0.61,
+     1.07
+    ],
+    [
+     -0.3,
+     1.04
+    ],
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.3,
+     0.96
+    ],
+    [
+     0.61,
+     0.93
+    ],
+    [
+     0.91,
+     0.89
+    ],
+    [
+     1.22,
+     0.86
+    ],
+    [
+     1.52,
+     0.82
+    ],
+    [
+     1.83,
+     0.78
+    ],
+    [
+     2.13,
+     0.75
+    ],
+    [
+     2.45,
+     0.72
+    ],
+    [
+     2.74,
+     0.69
+    ],
+    [
+     3.05,
+     0.66
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The design quantity is adjusted where the ambient pressure differs more than 11 percent from sea level, about 915 m (7.3.3.3).",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

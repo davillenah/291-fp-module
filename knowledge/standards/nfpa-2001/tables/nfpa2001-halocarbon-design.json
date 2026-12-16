@@ -1,0 +1,64 @@
+{
+ "id": "nfpa2001-halocarbon-design",
+ "title": "NFPA 2001 halocarbon total flooding: safety factors and retention",
+ "source": {
+  "file": "library/standards/NFPA-2001-2025-EN-v0.pdf",
+  "pages": [
+   40,
+   41,
+   42,
+   47
+  ],
+  "clause": "7.2.2.1.2, 7.2.2.2, 7.3.1 and 7.4.1"
+ },
+ "read_from": "page text and the page image of Equation 7.3.1",
+ "status": "pending review",
+ "keywords": [
+  "clean agent",
+  "halocarbon",
+  "safety factor",
+  "total flooding",
+  "nfpa 2001"
+ ],
+ "grids": [
+  {
+   "name": "design",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "safety_factor_class_a_automatic",
+     1.2
+    ],
+    [
+     "safety_factor_class_a_manual",
+     1.3
+    ],
+    [
+     "safety_factor_class_b",
+     1.3
+    ],
+    [
+     "retention_fraction",
+     0.85
+    ],
+    [
+     "retention_min",
+     10
+    ]
+   ]
+  }
+ ],
+ "formulas": [
+  "W = V / s * C / (100 - C)",
+  "C = 100 * W * s / (V + W * s)"
+ ],
+ "notes": [
+  "The Class A design concentration is the greater of the extinguishing concentration times the factor and the heptane minimum extinguishing concentration (7.2.2.1.2).",
+  "s is the specific volume of the superheated vapour at 1 atm and the minimum anticipated temperature (7.3.1).",
+  "85 percent of the design concentration is held at the highest protected content for 10 minutes or until trained personnel respond (7.4.1).",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

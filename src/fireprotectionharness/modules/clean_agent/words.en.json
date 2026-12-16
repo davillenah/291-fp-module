@@ -1,0 +1,19 @@
+{
+ "dash": "–",
+ "complies": "complies",
+ "fails": "fails",
+ "not_occupied": "not occupied",
+ "headers": [
+  "Enclosure",
+  "Net volume (m³)",
+  "Design concentration (%)",
+  "s at min. t (m³/kg)",
+  "Base quantity (kg)",
+  "Tee factor",
+  "Altitude factor",
+  "Design quantity (kg)",
+  "Concentration at max. t (%)",
+  "Exposure (≤ NOAEL)"
+ ],
+ "exposure_blocker": "in a normally occupied area, the concentration at the highest temperature exceeds the NOAEL of the agent"
+}

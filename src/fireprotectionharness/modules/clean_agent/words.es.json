@@ -1,0 +1,19 @@
+{
+ "dash": "–",
+ "complies": "cumple",
+ "fails": "no cumple",
+ "not_occupied": "no ocupado",
+ "headers": [
+  "Recinto",
+  "Volumen neto (m³)",
+  "Concentración de diseño (%)",
+  "s a t mín. (m³/kg)",
+  "Cantidad base (kg)",
+  "Factor por tes",
+  "Factor por altitud",
+  "Cantidad de diseño (kg)",
+  "Concentración a t máx. (%)",
+  "Exposición (≤ NOAEL)"
+ ],
+ "exposure_blocker": "en un área normalmente ocupada, la concentración a la temperatura máxima supera el NOAEL del agente"
+}

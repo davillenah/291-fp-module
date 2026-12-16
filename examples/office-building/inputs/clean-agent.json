@@ -1,0 +1,35 @@
+{
+ "agent": {
+  "name": "Agente halocarbonado del ejemplo",
+  "k1": 0.0664,
+  "k2": 0.000274,
+  "class_a_ec_pct": 4.5,
+  "heptane_mec_pct": 4.5,
+  "noael_pct": 10.0,
+  "source": "valores inventados del ejemplo, no de un agente real"
+ },
+ "enclosures": [
+  {
+   "id": "Sala de servidores",
+   "volume_m3": 150,
+   "min_temp_c": 18,
+   "max_temp_c": 30,
+   "altitude_m": 30,
+   "hazard": "class_a",
+   "actuation": "automatic",
+   "tees": 0,
+   "occupied": true
+  },
+  {
+   "id": "Sala eléctrica",
+   "volume_m3": 96,
+   "min_temp_c": 10,
+   "max_temp_c": 40,
+   "altitude_m": 30,
+   "hazard": "class_a",
+   "actuation": "automatic",
+   "tees": 0,
+   "occupied": false
+  }
+ ]
+}
