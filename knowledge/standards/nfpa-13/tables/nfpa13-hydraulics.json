@@ -1,0 +1,47 @@
+{
+ "id": "nfpa13-hydraulics",
+ "title": "NFPA 13 friction loss formula in SI units and minimum sprinkler pressure",
+ "source": {
+  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "pages": [
+   713,
+   724
+  ],
+  "clause": "28.2.2.1.2 and 28.2.4.11.1"
+ },
+ "read_from": "page image of the formula 28.2.2.1.2 and page text of 28.2.4.11.1",
+ "status": "pending review",
+ "keywords": [
+  "hazen williams",
+  "friction",
+  "minimum pressure",
+  "nfpa 13"
+ ],
+ "grids": [
+  {
+   "name": "hydraulics",
+   "columns": [
+    "name",
+    "value"
+   ],
+   "rows": [
+    [
+     "hw_si_constant",
+     605000.0
+    ],
+    [
+     "min_sprinkler_pressure_bar",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "formulas": [
+  "pm = hw_si_constant * Q**1.85 / (C**1.85 * d**4.87)"
+ ],
+ "notes": [
+  "pm = 6.05 x 10^5 x Qm^1.85 / (C^1.85 x dm^4.87), bar per m, with Qm in L/min and dm the actual internal diameter in mm.",
+  "A higher minimum pressure in the listing of the sprinkler governs (28.2.4.11.2).",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

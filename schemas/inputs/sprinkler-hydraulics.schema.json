@@ -1,0 +1,111 @@
+{
+ "title": "Inputs of sprinkler-hydraulics",
+ "type": "object",
+ "properties": {
+  "critical_path": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "equivalent_length_m": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "internal_diameter_mm": {
+      "type": "number"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "pipe": {
+      "type": "string"
+     },
+     "rise_m": {
+      "type": "number"
+     },
+     "sprinklers": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "equivalent_length_m",
+     "id",
+     "internal_diameter_mm",
+     "length_m",
+     "pipe",
+     "rise_m",
+     "sprinklers"
+    ]
+   }
+  },
+  "design_area_280": {
+   "type": "boolean"
+  },
+  "hazard": {
+   "type": "string"
+  },
+  "inside_hose_l_min": {
+   "type": "number"
+  },
+  "sprinkler": {
+   "type": "object",
+   "properties": {
+    "coverage_m2": {
+     "type": "number"
+    },
+    "k_factor": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "coverage_m2",
+    "k_factor",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "supervised": {
+   "type": "boolean"
+  },
+  "supply": {
+   "type": "object",
+   "properties": {
+    "flow_l_min": {
+     "type": "number"
+    },
+    "residual_bar": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    },
+    "static_bar": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "flow_l_min",
+    "residual_bar",
+    "source",
+    "static_bar"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "critical_path",
+  "design_area_280",
+  "hazard",
+  "inside_hose_l_min",
+  "sprinkler",
+  "supervised",
+  "supply"
+ ],
+ "additionalProperties": false
+}

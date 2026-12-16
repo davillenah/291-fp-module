@@ -1,0 +1,14 @@
+{
+  "id": "sprinkler-hydraulics",
+  "version": "1.0.0",
+  "title": "Sprinkler hydraulics, density/area method (PCI-MC-06)",
+  "question": "What flow and pressure does the sprinkler system need at its supply, how much water for how long, and can the supply give it?",
+  "entry_point": "fireprotectionharness.modules.sprinkler_hydraulics.module:SprinklerHydraulicsModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["06_Rociadores", "PCI-MC-06_Calculo_Hidraulico_de_Rociadores"],
+    "en": ["06_Sprinklers", "FP-MC-06_Sprinkler_Hydraulic_Calculation"]
+  },
+  "requires": [],
+  "publishes": ["sprinklers.demand", "water.demand"]
+}

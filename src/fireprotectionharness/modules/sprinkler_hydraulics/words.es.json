@@ -1,0 +1,28 @@
+{
+ "hazards": {
+  "light": "Riesgo leve",
+  "ordinary_1": "Riesgo ordinario, grupo 1",
+  "ordinary_2": "Riesgo ordinario, grupo 2",
+  "extra_1": "Riesgo extra, grupo 1",
+  "extra_2": "Riesgo extra, grupo 2"
+ },
+ "path_headers": [
+  "Tramo",
+  "Caudal (L/min)",
+  "Diámetro interior (mm)",
+  "C",
+  "Longitud con accesorios (m)",
+  "Pérdida (bar/100 m)",
+  "Fricción (bar)",
+  "Desnivel (bar)",
+  "Presión aguas arriba (bar)",
+  "Velocidad (m/s)"
+ ],
+ "supervised": "Los dispositivos de flujo y de supervisión están supervisados eléctricamente y monitoreados en un lugar atendido permanentemente, por lo que se adopta la duración menor.",
+ "not_supervised": "Los dispositivos de flujo y de supervisión no se declaran supervisados y monitoreados en un lugar atendido permanentemente, por lo que se adopta la duración mayor.",
+ "supply_open": "La fuente de agua queda a definir: falta el ensayo de presión estática, presión residual y caudal, con su fuente.",
+ "supply_ok": "Según el ensayo de la fuente ({static} bar estática, {residual} bar residual con {flow} L/min; {source}), a la demanda total de {demand} L/min la fuente da {available} bar, frente a los {required} bar que necesitan los rociadores: sobra un margen de {margin} bar.",
+ "supply_fails": "Según el ensayo de la fuente ({static} bar estática, {residual} bar residual con {flow} L/min; {source}), a la demanda total de {demand} L/min la fuente da {available} bar, menos que los {required} bar que necesitan los rociadores: faltan {margin} bar.",
+ "path_incomplete": "El recorrido crítico declarado abarca {operating} rociadores y el área de diseño requiere {required}: falta declarar el resto de los rociadores que operan.",
+ "supply_short": "la fuente de agua no da la presión que necesitan los rociadores a la demanda total"
+}

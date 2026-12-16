@@ -1,0 +1,19 @@
+{
+ "id": "nfpa-13",
+ "title": "NFPA 13, Standard for the Installation of Sprinkler Systems, 2025 edition (hydraulic design values)",
+ "issuer": "NFPA",
+ "jurisdiction": "United States",
+ "source_file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+ "note": "Extracted on 2026-12-16 for the sprinkler hydraulics (EP-004). Tables the PDF cuts at the right margin were completed from the Word version of the same file, NFPA-0013-2025-EN-v0.docx, kept by the owner next to the PDF.",
+ "status": "pending review",
+ "pending": [
+  {
+   "content": "Room design method (19.2.3.3), special design areas (19.2.3.4), storage chapters 20 to 25 and the sprinkler spacing and coverage tables of chapters 9 to 11: not stored.",
+   "pages": []
+  },
+  {
+   "content": "Fittings equivalent lengths (Table 28.2.3.1.1) and the adjustment factors for C and steel schedule: not stored; the project declares the equivalent length of each segment.",
+   "pages": []
+  }
+ ]
+}

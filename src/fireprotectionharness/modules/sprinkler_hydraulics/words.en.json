@@ -1,0 +1,28 @@
+{
+ "hazards": {
+  "light": "Light hazard",
+  "ordinary_1": "Ordinary hazard, group 1",
+  "ordinary_2": "Ordinary hazard, group 2",
+  "extra_1": "Extra hazard, group 1",
+  "extra_2": "Extra hazard, group 2"
+ },
+ "path_headers": [
+  "Segment",
+  "Flow (L/min)",
+  "Internal diameter (mm)",
+  "C",
+  "Length with fittings (m)",
+  "Loss (bar/100 m)",
+  "Friction (bar)",
+  "Elevation (bar)",
+  "Upstream pressure (bar)",
+  "Velocity (m/s)"
+ ],
+ "supervised": "The waterflow and supervisory devices are electrically supervised and monitored at a constantly attended location, so the lower duration is adopted.",
+ "not_supervised": "The waterflow and supervisory devices are not declared supervised and monitored at a constantly attended location, so the higher duration is adopted.",
+ "supply_open": "The water supply is to be defined: the test of static pressure, residual pressure and flow, with its source, is missing.",
+ "supply_ok": "By the test of the supply ({static} bar static, {residual} bar residual at {flow} L/min; {source}), at the total demand of {demand} L/min the supply gives {available} bar, against the {required} bar the sprinklers need: a margin of {margin} bar remains.",
+ "supply_fails": "By the test of the supply ({static} bar static, {residual} bar residual at {flow} L/min; {source}), at the total demand of {demand} L/min the supply gives {available} bar, less than the {required} bar the sprinklers need: {margin} bar are missing.",
+ "path_incomplete": "The declared critical path takes {operating} sprinklers and the design area requires {required}: the rest of the operating sprinklers are still to be declared.",
+ "supply_short": "the water supply does not give the pressure the sprinklers need at the total demand"
+}

@@ -1,0 +1,82 @@
+{
+ "hazard": "ordinary_1",
+ "design_area_280": false,
+ "supervised": true,
+ "inside_hose_l_min": 190,
+ "sprinkler": {
+  "k_factor": 80,
+  "coverage_m2": 12,
+  "source": "hoja de datos inventada del ejemplo"
+ },
+ "critical_path": [
+  {
+   "id": "R1-R2",
+   "length_m": 3.6,
+   "equivalent_length_m": 0.6,
+   "internal_diameter_mm": 26.6,
+   "pipe": "black_steel_wet",
+   "rise_m": 0,
+   "sprinklers": 1
+  },
+  {
+   "id": "R2-R3",
+   "length_m": 3.6,
+   "equivalent_length_m": 0,
+   "internal_diameter_mm": 26.6,
+   "pipe": "black_steel_wet",
+   "rise_m": 0,
+   "sprinklers": 1
+  },
+  {
+   "id": "R3-R4",
+   "length_m": 3.6,
+   "equivalent_length_m": 0,
+   "internal_diameter_mm": 35.1,
+   "pipe": "black_steel_wet",
+   "rise_m": 0,
+   "sprinklers": 1
+  },
+  {
+   "id": "R4-R5",
+   "length_m": 3.6,
+   "equivalent_length_m": 0,
+   "internal_diameter_mm": 35.1,
+   "pipe": "black_steel_wet",
+   "rise_m": 0,
+   "sprinklers": 1
+  },
+  {
+   "id": "R5-R6",
+   "length_m": 3.6,
+   "equivalent_length_m": 0,
+   "internal_diameter_mm": 40.9,
+   "pipe": "black_steel_wet",
+   "rise_m": 0,
+   "sprinklers": 1
+  },
+  {
+   "id": "R6-B2",
+   "length_m": 3.0,
+   "equivalent_length_m": 2.4,
+   "internal_diameter_mm": 62.7,
+   "pipe": "black_steel_wet",
+   "rise_m": 0,
+   "sprinklers": 6
+  },
+  {
+   "id": "B2-BASE",
+   "length_m": 30.0,
+   "equivalent_length_m": 6.1,
+   "internal_diameter_mm": 77.9,
+   "pipe": "black_steel_wet",
+   "rise_m": 6.0,
+   "sprinklers": 0
+  }
+ ],
+ "supply": {
+  "static_bar": 7.0,
+  "residual_bar": 5.5,
+  "flow_l_min": 2500,
+  "source": "ensayo de caudal inventado del ejemplo"
+ }
+}

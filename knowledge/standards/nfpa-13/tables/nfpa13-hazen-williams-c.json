@@ -1,0 +1,77 @@
+{
+ "id": "nfpa13-hazen-williams-c",
+ "title": "NFPA 13 Hazen-Williams C values (Table 28.2.4.8.1)",
+ "source": {
+  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "pages": [
+   723
+  ],
+  "clause": "28.2.4.8.1"
+ },
+ "read_from": "page text of Table 28.2.4.8.1",
+ "status": "pending review",
+ "keywords": [
+  "hazen williams",
+  "friction",
+  "c factor",
+  "pipe",
+  "nfpa 13"
+ ],
+ "grids": [
+  {
+   "name": "c",
+   "columns": [
+    "pipe",
+    "value"
+   ],
+   "rows": [
+    [
+     "unlined_cast_or_ductile_iron",
+     100
+    ],
+    [
+     "black_steel_dry",
+     100
+    ],
+    [
+     "black_steel_wet",
+     120
+    ],
+    [
+     "galvanized_steel_dry",
+     100
+    ],
+    [
+     "galvanized_steel_wet",
+     120
+    ],
+    [
+     "plastic_listed",
+     150
+    ],
+    [
+     "cement_lined_iron",
+     140
+    ],
+    [
+     "copper_brass_stainless",
+     150
+    ],
+    [
+     "asbestos_cement",
+     140
+    ],
+    [
+     "concrete",
+     140
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "Dry systems using nitrogen, vacuum or a vapour corrosion inhibitor take 120 (table footnotes b to d).",
+  "The authority having jurisdiction may allow other C values (footnote a).",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}

@@ -10,3 +10,6 @@
 - Open items logged as CHG-001 to CHG-008; findings FND-001 to FND-003.
 - NFPA 72 (2025) in the library: stored values checked with file, page and clause, four tables added (CHG-002).
   NFPA 10, 13, 14, 20, 22, 24, 25, 92, 101, 170 and 2001 copied to the private library for the suppression work.
+- First suppression memo PCI-MC-06, sprinkler hydraulics by the density/area method of NFPA 13 (2025), with its tables
+  stored with file and page (EP-004, CHG-010). In the office example: 1,344 L/min at 4.27 bar, 2,294 L/min total for
+  60 min (137.6 m3), supply margin 1.45 bar.

@@ -8,7 +8,8 @@
   "detector-layout",
   "loop-and-battery",
   "audibility",
-  "cause-and-effect"
+  "cause-and-effect",
+  "sprinkler-hydraulics"
  ],
  "publish": {},
  "synthetic_data": true

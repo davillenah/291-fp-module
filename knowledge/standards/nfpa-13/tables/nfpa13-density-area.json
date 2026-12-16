@@ -1,0 +1,75 @@
+{
+ "id": "nfpa13-density-area",
+ "title": "NFPA 13 density/area criteria (Table 19.2.3.1.1)",
+ "source": {
+  "file": "library/standards/NFPA-0013-2025-EN-v0.pdf",
+  "pages": [
+   414
+  ],
+  "clause": "19.2.3.1.1"
+ },
+ "read_from": "page text for the first column; the column of the 280 m2 design area is cut off on the page and was read from the Word version of the same file, NFPA-0013-2025-EN-v0.docx, kept by the owner next to the PDF",
+ "status": "pending review",
+ "keywords": [
+  "density",
+  "area",
+  "hazard",
+  "sprinkler",
+  "nfpa 13"
+ ],
+ "grids": [
+  {
+   "name": "criteria",
+   "columns": [
+    "hazard",
+    "density_mm_min",
+    "area_m2",
+    "density_280_mm_min",
+    "area_280_m2"
+   ],
+   "rows": [
+    [
+     "light",
+     4.1,
+     140,
+     2.9,
+     280
+    ],
+    [
+     "ordinary_1",
+     6.1,
+     140,
+     4.9,
+     280
+    ],
+    [
+     "ordinary_2",
+     8.1,
+     140,
+     6.9,
+     280
+    ],
+    [
+     "extra_1",
+     12.2,
+     230,
+     11.4,
+     280
+    ],
+    [
+     "extra_2",
+     16.3,
+     230,
+     15.5,
+     280
+    ]
+   ]
+  }
+ ],
+ "formulas": [],
+ "notes": [
+  "The 280 m2 columns apply where 19.2.3.1.5 requires a 3000 ft2 design area.",
+  "Densities in mm/min are L/min per m2.",
+  "Verified on 2026-12-16 against the 2025 edition (EP-004); a licensed professional still approves it."
+ ]
+}
