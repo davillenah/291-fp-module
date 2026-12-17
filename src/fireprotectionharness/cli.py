@@ -12,6 +12,8 @@ from fireprotectionharness.core.handover import write_handover
 from fireprotectionharness.core.language import DEFAULT, LANGUAGES
 from fireprotectionharness.core import questionnaire, scaffold
 from fireprotectionharness.core.pipeline import STATUS_FILE, Pipeline
+from fireprotectionharness.core.project import add_import
+from fireprotectionharness.core.show import SUBJECTS, read as read_subject
 from fireprotectionharness.core.project import DEFAULT_SYSTEM, SYSTEM_TYPES, Project
 from fireprotectionharness.core.registry import Registry
 from fireprotectionharness.core.schema import infer
@@ -69,11 +71,18 @@ def _add_questionnaire(commands):
     steps = form.add_subparsers(dest="action", required=True)
     steps.add_parser("add", help="record the questions of the council").add_argument("file")
     steps.add_parser("build", help="write the HTML form").add_argument("--lang", default=DEFAULT, choices=sorted(LANGUAGES))
-    steps.add_parser("apply", help="copy the saved answers into the inputs")
+    applying = steps.add_parser("apply", help="copy the saved answers into the inputs")
+    applying.add_argument("--answers", help="file with the answers to save first (given by whoever collected them)")
     steps.add_parser("status", help="count the questions still open")
 
 
 def _add_project_files(commands):
+    showing = commands.add_parser("show", help="print, as JSON, what this harness knows about a project (read-only)")
+    showing.add_argument("project", help="project directory")
+    showing.add_argument("what", choices=SUBJECTS)
+    imported = commands.add_parser("import", help="list an envelope from another discipline under the imports of this project")
+    imported.add_argument("project", help="project directory")
+    imported.add_argument("envelope", help="envelope file to list")
     handoff = commands.add_parser("handoff", help="write the design data requested by another harness")
     handoff.add_argument("project", help="project directory, already run")
     handoff.add_argument("--profile", required=True, help="name of a file in handoffs/")
@@ -152,6 +161,14 @@ def _run(arguments):
     print(f"Build directory: {project.build_path}")
 
 
+def _show(arguments):
+    print(json.dumps(read_subject(arguments.what, arguments.project), ensure_ascii=False, indent=1))
+
+
+def _import(arguments):
+    print("imported" if add_import(arguments.project, arguments.envelope) else "already imported")
+
+
 def _handoff(arguments):
     project = Project.load(arguments.project)
     print(f"written: {write_handover(project, PROFILES / f'{arguments.profile}.json')}")
@@ -219,7 +236,7 @@ def _questionnaire(arguments):
     elif arguments.action == "build":
         print(f"form: {questionnaire.build(folder, arguments.lang, project.id)}")
     elif arguments.action == "apply":
-        print(f"applied {len(questionnaire.apply(folder))} answers; run the project again")
+        print(f"applied {len(questionnaire.apply(folder, read_json(arguments.answers) if arguments.answers else None))} answers; run the project again")
     else:
         counts = questionnaire.counts(folder)
         print(f"open {counts[questionnaire.OPEN]}, applied {counts[questionnaire.APPLIED_STATUS]}")
@@ -307,7 +324,7 @@ def _knowledge(arguments):
         print(f"saved {entry.id}")
 
 
-HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "new": _new, "simulate": _simulate, "status": _status,
+HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "import": _import, "show": _show, "new": _new, "simulate": _simulate, "status": _status,
             "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
             "council": _council, "questionnaire": _questionnaire}
 
